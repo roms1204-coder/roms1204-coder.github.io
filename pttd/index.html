@@ -163,6 +163,22 @@
     border-radius:999px;padding:3px 9px}
   .xnote{margin-top:14px;font-size:12.5px;color:var(--ink-mute)}
 
+  /* ---------- 재활 3종 잠금 카드 ---------- */
+  .lockgrid{display:grid;gap:16px;margin-top:18px;align-items:start}
+  @media (min-width:860px){.lockgrid{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:18px}}
+  .peek{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(30,43,39,.04)}
+  .peek-wrap{position:relative}
+  .peek-wrap img{display:block;width:100%;height:auto}
+  .peek-tag{position:absolute;left:11px;bottom:11px;font-size:10.5px;font-weight:800;color:var(--teal);
+    background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:999px;padding:4px 9px}
+  .peek figcaption{padding:13px 15px 16px}
+  .peek h3{font-size:14.5px;letter-spacing:-.03em}
+  .peek p{margin-top:6px;font-size:12.5px;line-height:1.62;color:var(--ink-soft)}
+  .pdf-card .lockline{margin-top:8px;font-size:13px;line-height:1.66;color:#D8E8E0}
+  .pdf-card .lockline b{color:#fff;font-weight:800}
+
+
   /* ---------- sections ---------- */
   .section{padding:clamp(26px,4.6vw,44px) 0}
   .sec-head{margin-bottom:18px}
@@ -772,32 +788,34 @@
   <section class="section" id="exercise">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-kicker">무료로 공개한 운동 1가지</div>
-        <h2>그림 그대로 따라 하는 재활</h2>
-        <p>통증이 3점(0~10) 아래로 내려온 뒤부터 시작합니다. 통증이 늘지 않는 범위에서만 하고,
-          다음 날 아침 통증이 2점 이상 오르면 세트를 줄이세요.</p>
+        <div class="sec-kicker">PDF에서만 공개되는 부분</div>
+        <h2>집에서 따라 하는 재활 3종</h2>
+        <p>밴드 편심성 내번 · 숏풋 · 벽 짚고 힐레이즈. 세 동작 모두 통증이 3점(0~10) 아래로 내려온 뒤에 시작하고,
+          다음 날 아침 통증이 2점 이상 오르면 양을 줄입니다. 어떤 자세인지만 그림으로 열어 두었습니다.</p>
       </div>
-      <div class="xgrid">
-        <figure class="xcard">
-          <a href="figs/fig4-eccentric.jpg" target="_blank" rel="noopener"><img src="figs/fig4-eccentric.jpg" alt="의자에 앉아 탄력밴드를 발 볼에 걸고 발목을 안쪽으로 당기는 편심성 내번 운동 3단계" width="1520" height="504"><span class="zoom">크게 보기</span></a>
+      <div class="lockgrid">
+        <figure class="xcard peek">
+          <div class="peek-wrap">
+            <img src="figs/fig4-eccentric-pose.jpg" alt="의자에 앉아 탄력밴드를 발 볼에 걸고 다리를 뻗은 편심성 내번 자세 그림" width="790" height="504" loading="lazy">
+            <span class="peek-tag">자세 그림 맛보기</span>
+          </div>
           <figcaption>
-            <h3>① 밴드 편심성 내번</h3>
-            <p>의자에 앉아 다리를 뻗고 밴드를 발 볼에 걸어 의자 다리에 감아 고정합니다. 발목을 안쪽으로 당겨 10초 유지한 뒤, 4초에 걸쳐 천천히 놓습니다. 하루 4분.</p>
-            <div class="meta"><span>15회 × 3세트</span><span>하루 1~2회</span></div>
+            <h3>① 밴드 편심성 내번 — 자세만</h3>
+            <p>어떤 자세로 앉는지 그림으로만 보여 드립니다. 밴드를 어디에 걸고 몇 초 유지한 뒤 몇 초에 걸쳐 놓는지,
+              몇 회·몇 세트인지는 가이드에만 적어 두었습니다.</p>
           </figcaption>
         </figure>
-        <div class="pdf-card teaser">
+        <div class="pdf-card teaser locked">
           <span class="pdf-badge">
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.6" rx="1.8"/><path d="M5.6 7V5.1a2.4 2.4 0 014.8 0V7"/></svg>
-            PDF에서만 열리는 부분
+            잠금 · PDF에서만
           </span>
-          <h3>나머지 재활 2종은 홈케어 가이드에서</h3>
-          <p>무료 페이지에는 가장 먼저 익히는 ① 밴드 편심성 내번만 그림과 세트까지 열어 두었습니다. ② 숏풋 · ③ 벽 짚고 힐레이즈는 그림·단계·세트/횟수를 3,000원 홈케어 가이드 PDF에서 확인하실 수 있습니다.</p>
+          <h3>재활 3종 그림과 세트 처방은 홈케어 가이드에서</h3>
+          <p class="lockline">집에서 따라 하는 재활 3종(밴드 편심성 내번 · 숏풋 · 벽 짚고 힐레이즈) 그림과 구체적 방법·4주 세트 처방은 3,000원 홈케어 가이드 PDF에서만 공개됩니다</p>
           <ul>
-            <li>② 숏풋 — 발가락은 펴고 아치만 올리기 (그림 · 단계 · 세트)</li>
-            <li>③ 벽 짚고 힐레이즈 3단계 (그림 · 단계 · 세트)</li>
-            <li>4주 주차별 진행표 — 언제 세트를 늘릴지</li>
-            <li>신발·인솔 고르는 기준 5가지</li>
+            <li>3동작 도해 — 밴드 위치·발가락 모양·벽 짚는 자세까지</li>
+            <li>세트·횟수·유지 시간과 4주 주차별 진행표</li>
+            <li>4주 기록표 — 언제 늘리고 언제 멈추는지</li>
           </ul>
           <div class="pdf-foot">
             <a class="btn" href="https://www.groble.im/products/da4XsY" target="_blank" rel="noopener">홈케어 가이드 PDF에서 보기 · 3,000원</a>
@@ -980,7 +998,7 @@ const SITE_CONFIG = {
       title: '아치를 받쳐 주는 두 가지',
       intro: '인솔은 아치를 대신 버텨 주는 장치이고, 밴드는 그 버팀을 다시 내 발로 옮기는 도구입니다. 둘을 함께 쓸 때 효과가 더 컸습니다(인솔 연구 4편).',
       p1: { tag: '아치 지지', name: '아치 서포트 기능성 인솔', desc: '주상골 아래를 단단히 받치고 뒤꿈치를 감싸는 형태. 첫 3일은 1~2시간씩.', price: '약 9,900원' },
-      p2: { tag: '운동 도구', name: '루프 밴드(발목 고리형)', desc: '발 앞쪽에 걸고 편심성 내번 15회 × 3세트. 4초에 걸쳐 천천히 놓는 구간이 핵심입니다.', price: '약 12,900원' }
+      p2: { tag: '운동 도구', name: '루프 밴드(발목 고리형)', desc: '발 앞쪽에 걸고 발목을 안쪽으로 쓰는 힘을 만드는 도구입니다. 세트·횟수와 유지 시간은 홈케어 가이드에 정리되어 있습니다.', price: '약 12,900원' }
     },
     C: {
       title: '부하를 나눠 주는 도구',
