@@ -390,6 +390,8 @@
   .disclaimer{font-size:11.5px;color:#6C6252;line-height:1.72;background:rgba(255,255,255,.5);border:1px solid #E3D9C7;border-radius:12px;padding:13px 14px}
   .disclaimer b{color:#4A4131}
   .foot-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11px;color:#8A7F6B}
+  /* 모바일 고정 CTA가 푸터 마지막 줄을 가리지 않도록 하단 여백 확보 */
+  @media (max-width:899px){.site-foot{padding-bottom:96px}}
 
   .sticky-cta{
     position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
