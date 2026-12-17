@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>허리 디스크 수술 후 홈케어 자가 점검 | 다정한 하루</title>
+<meta name="description" content="허리 디스크 수술(디스크만 덜어내는 수술) 후 집에서 하는 회복 점검. 5문항으로 지금 상태를 확인하고 오늘 할 운동 하나를 안내합니다. 참고용 정보이며 의학적 판단을 대신하지 않습니다." />
+<meta name="theme-color" content="#1E3350" />
+<link rel="canonical" href="https://roms1204-coder.github.io/lumbar-discectomy/" />
+<meta name="google-adsense-account" content="ca-pub-7978295697158447" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
+<meta property="og:title" content="허리 디스크 수술 후 홈케어 자가 점검" />
+<meta property="og:description" content="5문항으로 지금 상태를 확인하고, 오늘 할 운동을 시작하세요." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --ivory:#FBF7F0; --cream:#F3EADC; --sand:#E4D6C3; --navy:#1E3350; --navy-soft:#41597A;
+    --terra:#B9633F; --terra-soft:#E9C8B6; --green:#4C6B52; --green-soft:#DCE5DA;
+    --red:#A8402F; --red-soft:#F3DAD2; --ink:#3A3A38; --ink-soft:#5C5C58; --white:#fff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--ivory); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:16px; line-height:1.7; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
+  a{color:var(--terra)}
+
+  header.site{padding:22px 0 6px}
+  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
+  .brand span{font-size:13px; color:var(--navy-soft)}
+  .brand .dot{color:var(--sand)}
+
+  .hero{padding:26px 0 6px}
+  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
+  h1{font-size:30px; line-height:1.32; color:var(--navy); margin:10px 0 12px; letter-spacing:-.02em}
+  h1 em{font-style:normal; color:var(--terra)}
+  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 18px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
+        border-radius:999px; padding:6px 13px}
+
+  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
+               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(30,51,80,.03)}
+  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em}
+  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
+          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
+          vertical-align:2px; font-weight:700}
+  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
+
+  /* 안전 신호 */
+  .flags{display:grid; gap:10px}
+  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
+        padding:13px 14px; background:var(--ivory); cursor:pointer; transition:border-color .15s, background .15s}
+  .flag:hover{border-color:var(--terra-soft)}
+  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
+              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer}
+  .flag input:checked{background:var(--red); border-color:var(--red)}
+  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
+              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .flag.on{background:var(--red-soft); border-color:#E2B7A9}
+  .flag .txt{font-size:14.5px; line-height:1.55}
+  .flag .txt b{color:var(--navy); font-weight:600}
+
+  .alert{display:none; border:1px solid #E2B7A9; background:var(--red-soft); border-radius:var(--radius);
+         padding:20px; margin:16px 0}
+  .alert.show{display:block}
+  .alert h2{color:var(--red); margin-bottom:8px}
+  .alert h2 .num{background:var(--red)}
+  .alert p{font-size:15px; margin:0 0 10px}
+  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
+  .alert li{margin:4px 0}
+  .alert .urgent{font-weight:700; color:var(--red)}
+
+  /* 문항 */
+  .q{padding:16px 0; border-bottom:1px solid #EFE7DA}
+  .q:last-of-type{border-bottom:0}
+  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
+  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
+  .opts{display:grid; gap:8px}
+  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
+       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer; transition:.15s}
+  .opt:hover{border-color:var(--terra-soft)}
+  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
+             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative}
+  .opt input:checked{border-color:var(--terra); border-width:5.5px}
+  .opt.on{border-color:var(--terra); background:#fff}
+
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
+       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
+       transition:transform .06s, filter .15s; text-decoration:none}
+  .btn:hover{filter:brightness(1.07)}
+  .btn:active{transform:translateY(1px)}
+  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand)}
+  .btn.terra{background:var(--terra)}
+  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
+  .hint.show{display:block}
+
+  /* 결과 */
+  .result{display:none}
+  .result.show{display:block}
+  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
+                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto}
+  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
+  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
+  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
+  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
+  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
+  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
+  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
+           padding:12px 14px; font-size:14px; margin:6px 0 0}
+  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
+  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
+             padding:12px 14px; margin-top:12px}
+  .func-note.show{display:block}
+
+  /* 맛보기 운동 */
+  .ex{display:grid; gap:14px}
+  .ex .figure{border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
+  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
+  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
+  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
+       border-radius:50%; background:var(--terra-soft); color:#7A3A21; font-size:12px; font-weight:700;
+       display:flex; align-items:center; justify-content:center}
+  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
+  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px; color:var(--ink-soft)}
+
+  /* 판매 영역 */
+  .sales{display:block}
+  .sales.hide{display:none}
+  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
+  .banner .kicker{font-size:12.5px; color:#AFC0D6; letter-spacing:.04em; margin-bottom:6px}
+  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.35; letter-spacing:-.01em}
+  .banner p{margin:0 0 14px; font-size:14px; color:#DCE3EC}
+  .banner .price{font-weight:800; color:#fff}
+  .banner .btn{background:var(--terra)}
+  .banner .soon{font-size:12.5px; color:#AFC0D6; margin-top:10px}
+  .items{display:grid; gap:12px; margin:14px 0 6px}
+  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px}
+  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
+  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
+  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
+             padding:3px 9px; white-space:nowrap}
+  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
+  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
+  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
+             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
+  .ad-note{font-size:12px; color:#8C8479; margin:10px 0 0}
+
+  /* 근거 */
+  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
+
+  /* 모달 */
+  .modal{position:fixed; inset:0; background:rgba(24,32,44,.55); display:none; z-index:50;
+         padding:16px; overflow-y:auto}
+  .modal.open{display:block}
+  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
+                padding:22px 20px 26px; position:relative}
+  .modal h2{font-size:19px; margin-bottom:4px}
+  .modal .sub{margin-bottom:16px}
+  .paper{border-bottom:1px solid #EDE3D5; padding:14px 0}
+  .paper:last-of-type{border-bottom:0}
+  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
+  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
+  .paper .meta{font-size:12.5px; color:#8C8479; margin-bottom:7px}
+  .paper p{font-size:14px; margin:0 0 8px}
+  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
+  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
+         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer; line-height:1}
+  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
+
+  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8C8479}
+  footer.site strong{color:var(--navy)}
+  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
+              color:#5C5C58; margin:16px 0 0}
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .ex{grid-template-columns:1fr 1fr; align-items:start}
+    .items{grid-template-columns:1fr 1fr}
+    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
+    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
+    .banner .txt{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand">
+      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
+    </div>
+  </header>
+
+  <!-- 안전 신호 안내 (조건 충족 시 노출) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
+    <p>아래 항목 중 하나라도 해당한다면, <b>오늘 운동은 멈추고</b> 수술한 병원(신경외과 · 정형외과)에 연락하세요.
+       이 안내는 회복을 돕기 위한 참고 정보이며, 의료진의 확인을 대신하지 않습니다.</p>
+    <ul>
+      <li><b>소변 · 대변</b> 조절이 달라졌거나, 소변이 잘 안 나오고 잔뇨감이 있습니다.</li>
+      <li><b>안장 부위(회음부)</b> 감각이 둔하거나 이상합니다.</li>
+      <li><b>발목이 안 올라가고</b> 걸을 때 발끝이 끌립니다.</li>
+      <li><b>양쪽 다리</b>가 함께 저리거나 힘이 빠집니다.</li>
+      <li>절개 부위가 <b>빨갛고 뜨거우며 진물</b>이 나오거나 열이 납니다.</li>
+      <li><b>앉으면 심해지고 누우면 나아지는 두통</b>이 있고, 목이 뻣뻣합니다.</li>
+    </ul>
+    <p class="urgent">소변이 거의 나오지 않거나 다리 힘이 빠지는 느낌이 점점 심해지면, 그 자리에서 119 또는 응급실로 가세요.</p>
+    <p style="margin-bottom:0">상태를 확인하고 병원에서 허락을 받은 뒤, 아래 점검과 운동을 다시 시작하시면 됩니다.</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">허리 디스크 수술 후 홈케어</div>
+    <h1>디스크를 덜어낸 허리,<br /><em>다시 움직이는 12주</em></h1>
+    <p class="lead">5문항으로 지금 상태를 확인하고, 오늘 할 운동 하나를 바로 시작하세요.
+       집에서 하는 회복 루틴을 순서대로 안내합니다.</p>
+    <div class="chips">
+      <span class="chip">5문항 점검</span>
+      <span class="chip">유형별 실행표</span>
+      <span class="chip">안전 신호 6가지</span>
+    </div>
+  </section>
+
+  <!-- 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2><span class="num">1</span>먼저 안전 신호를 확인해 주세요</h2>
+    <p class="sub">아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 운동을 멈추고 병원에 먼저 연락합니다.</p>
+    <div class="flags" id="flags">
+      <label class="flag"><input type="checkbox" data-flag="1" />
+        <span class="txt"><b>소변 · 대변 조절이 달라졌다</b> — 소변이 잘 안 나오고 힘이 없다, 잔뇨감, 실금</span></label>
+      <label class="flag"><input type="checkbox" data-flag="2" />
+        <span class="txt"><b>안장 부위(회음부) 감각이 이상하다</b> — 앉아 있을 때 감각이 둔하거나 저리다</span></label>
+      <label class="flag"><input type="checkbox" data-flag="3" />
+        <span class="txt"><b>발목이 안 올라가고 발끝이 끌린다</b> — 발등 감각이 저리고 걸을 때 발이 걸린다</span></label>
+      <label class="flag"><input type="checkbox" data-flag="4" />
+        <span class="txt"><b>양쪽 다리가 함께</b> 저리거나 힘이 빠진다</span></label>
+      <label class="flag"><input type="checkbox" data-flag="5" />
+        <span class="txt">절개 부위가 <b>빨갛고 뜨겁고 진물</b>이 나며, 열이 나거나 밤에도 아프다</span></label>
+      <label class="flag"><input type="checkbox" data-flag="6" />
+        <span class="txt"><b>앉으면 심해지고 누우면 나아지는 두통</b>이 있고, 목이 뻣뻣하거나 맑은 액이 난다</span></label>
+    </div>
+  </section>
+
+  <!-- 5문항 -->
+  <section class="card" id="checkCard">
+    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <p class="sub">오늘 내 몸 상태에 가장 가까운 답을 하나씩 골라 주세요. 5번은 점수보다 해당 여부가 중요합니다.</p>
+    <form id="quiz" novalidate>
+      <div class="q">
+        <div class="qt"><span class="n">1</span><span>수술한 지 얼마나 되었나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="a" /><span>2주 이내</span></label>
+          <label class="opt"><input type="radio" name="q1" value="b" /><span>2~6주</span></label>
+          <label class="opt"><input type="radio" name="q1" value="c" /><span>6주 이후</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">2</span><span>다리로 저리거나 당기는 느낌은 수술 전과 비교해 어떤가요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="a" /><span>없거나 줄었다</span></label>
+          <label class="opt"><input type="radio" name="q2" value="b" /><span>비슷하거나 가끔 있다</span></label>
+          <label class="opt"><input type="radio" name="q2" value="c" /><span>오히려 더 심해졌다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">3</span><span>누워서 숨을 내쉬며 아랫배에 살짝 힘을 주면, 허리가 흔들리지 않게 5초 유지되나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="a" /><span>잘 된다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="b" /><span>조금 흔들리지만 된다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="c" /><span>잘 안 되고 허리가 꺾인다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">4</span><span>앉았다 일어서기나 계단에서 허리가 흔들리거나 다리에 힘이 빠지나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="a" /><span>아니다, 안정적이다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="b" /><span>가끔 그렇다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="c" /><span>자주 그렇고 난간이 필요하다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">5</span><span>소변 · 대변 조절이 달라졌거나, 안장 부위 감각이 이상하거나, 발목이 안 올라가나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="a" /><span>아니다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="b" /><span>애매하다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="c" /><span>그렇다</span></label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <button type="submit" class="btn" id="checkBtn">내 유형 확인하기</button>
+        <p class="hint" id="hint">아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2><span class="num">3</span>지금 나에게 맞는 실행</h2>
+    <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">A</div>
+      <div class="name"><span id="rTypeName">병원 먼저 확인형</span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div style="margin-top:18px">
+      <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
+    </div>
+  </section>
+
+  <!-- 무료 맛보기: 한 동작만 -->
+  <section class="card">
+    <h2><span class="num">4</span>오늘 바로 해 볼 운동 하나</h2>
+    <p class="sub">가장 먼저 익히는 동작입니다. 누워서, 숨만으로 할 수 있습니다.</p>
+    <div class="ex">
+      <figure class="figure" style="margin:0">
+        <img src="./assets/core-breath.png" alt="무릎을 굽히고 누워 아랫배에 손을 얹은 채 숨을 내쉬며 복압을 조절하는 모습" width="760" height="476" loading="lazy" />
+        <figcaption>무릎 굽혀 누워 아랫배에 손을 얹고, 숨을 내쉬며 살짝 단단해지게.</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">
+          <li>무릎을 굽히고 눕습니다. 허리 아래가 바닥에 편하게 닿게 합니다.</li>
+          <li>한 손을 아랫배에 얹고, 코로 숨을 들이쉽니다.</li>
+          <li>입으로 천천히 숨을 내쉬면서 <b>아랫배가 살짝 단단해지게</b> 합니다. 5초 유지.</li>
+          <li>숨을 참지 않습니다. 허리가 뜨거나 꺾이면 힘을 줄입니다.</li>
+        </ol>
+        <div class="dose"><b>얼마나 자주</b> · 10회 × 3세트, 하루 2회</div>
+      </div>
+    </div>
+    <div class="locked">
+      걷기 · 브리징 · 올바른 들기까지 <b>네 동작의 그림과 순서</b>, 그리고 <b>4~12주 진행표</b>는
+      홈케어 안내서(PDF)에 담았습니다. 시기별 실행 표와 안전 신호 체크리스트도 함께 들어 있습니다.
+    </div>
+  </section>
+
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  <div class="sales" id="salesArea">
+    <div class="banner" id="grobleBanner">
+      <div class="txt">
+        <div class="kicker">홈케어 안내서 · PDF</div>
+        <h3>디스크를 덜어낸 허리, 다시 움직이는 12주</h3>
+        <p>5문항 점검의 유형별 실행표, 1단계부터 4단계까지 실행 키트, 4~12주 진행표,
+           그림으로 보는 운동 네 가지, 피해야 할 동작, 안전 신호 체크리스트까지
+           <span class="price" id="groblePrice">3,000원</span></p>
+      </div>
+      <div>
+        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+        <div class="soon" id="grobleSoon"></div>
+      </div>
+    </div>
+
+    <h2 style="margin:26px 0 4px; font-size:17px">회복에 도움이 되는 준비물</h2>
+    <p class="sub" style="margin-bottom:4px">집에서 바로 쓸 수 있는 것만 골랐습니다.</p>
+    <div class="items" id="itemList"></div>
+    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
+  </div>
+
+  <!-- 근거 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
+      근거 논문 보기
+    </button>
+  </div>
+
+  <div class="disclaimer">
+    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
+    수술한 병원에서 받은 안내와 담당 의료진의 지시가 이 페이지보다 언제나 우선합니다.
+    통증 · 저림 · 상처 상태가 평소와 다르면 운동을 멈추고 병원에 먼저 연락하세요.
+    이 페이지는 나사를 넣어 척추를 고정하는 유합술이 아닌, 튀어나온 디스크 조각만 덜어내는 수술 뒤의 회복을 다룹니다.
+  </div>
+
+  <footer class="site">
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">자가체크 도구</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">문의</a></nav>
+    <strong>다정한 하루</strong> · 물리치료사 미캔러<br />
+    허리 디스크 수술 후 홈케어 안내서 · 참고용 정보<br />
+    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </footer>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">어려운 말은 일상어로 풀어 적었습니다. 원문은 각 링크에서 확인할 수 있습니다.</p>
+
+    <div class="paper">
+      <div class="kind">가장 최근의 임상지침</div>
+      <h3>2025 한국형 허리 디스크(신경근병증) 진료지침 — 핵심질문 4-2</h3>
+      <div class="meta">Neurospine 2025;22(2):366-383 · 논문 번호 40625002</div>
+      <p>“수술받은 환자에게 코어 안정화 · 강화 운동을 권고하는가”에 <b>권고등급 A, 근거수준 moderate</b>로 답했습니다.
+         수술군에서 통증(VAS SMD −0.50, −1.19~0.18)은 유의하지 않았지만, <b>3개월 내 기능(ODI −1.32, −2.06~−0.59)</b>,
+         Schober 1.77, 손끝-바닥 −2.00은 유의했습니다. 4–12개월 ODI는 −0.41로 유의하지 않았습니다.
+         이 페이지의 “운동은 통증보다 기능을 먼저 올린다”는 안내가 여기에 근거합니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40625002/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">55개 무작위 연구 정리</div>
+      <h3>디스크 수술 후 물리치료 — 55개 무작위 연구, 4,311명</h3>
+      <div class="meta">Brain Spine 2025;5:104238 · 논문 번호 40165991</div>
+      <p>물리치료는 통증 · 기능 · 삶의 질에 유효했지만, <b>활동 제한은 뚜렷한 이득이 없었습니다</b>.
+         감독 여부는 결과가 엇갈렸고, <b>신경가동술이 포함된 운동은 예외적으로 추가 이득이 없었습니다</b>.
+         도수 · 침 · 교육 · 행동요법 병용은 이득이 있을 수 있다고 정리했습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40165991/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">활동 제한 비교 (2026)</div>
+      <h3>미세현미경 디스크 수술 후 활동 제한 — 200명 무작위 연구</h3>
+      <div class="meta">Spine (Phila Pa 1976) 2026;51(13):901-909 · 논문 번호 42023774</div>
+      <p>2주 동안 앉기 · 들기 · 격한 활동을 제한한 군과 <b>아무 제한을 두지 않은 군</b>의 1년 복합 결과가
+         41.6% vs 36.4%(p=0.45), 재발 10.1% vs 14.1%, 재수술 2.9% vs 5.5%로 차이가 없었고,
+         <b>제한을 지킨 비율은 10%</b>였습니다. 2주 vs 6주 제한을 비교한 연구(논문 번호 27807771)도
+         재발 11% vs 7%(p=0.52)로 같았습니다. 이 페이지가 “오래 눕히지 않는다”고 말하는 이유입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/42023774/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">Cochrane 체계적 문헌고찰</div>
+      <h3>디스크 수술 후 재활 — 22개 무작위 연구, 2,503명</h3>
+      <div class="meta">Cochrane Database Syst Rev 2014;2014(3):CD003007 · 논문 번호 24627325</div>
+      <p>수술 직후(<b>즉시</b>) 시작하는 재활은 대조군보다 낫지 않았고, <b>4–6주에 시작한 운동</b>이
+         무치료보다 통증 −0.90 · 기능 −0.67(표준화 평균차)로 좋았습니다. <b>고강도 운동이 저강도보다</b> 우세했고
+         (통증 −10.67), 감독 여부는 차이가 없었습니다. 재수술이 늘지도 않았습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/24627325/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">수술 후 운동 효과 종합</div>
+      <h3>디스크 수술 후 운동이 통증 · 기능에 미치는 효과 — 메타분석</h3>
+      <div class="meta">Am J Phys Med Rehabil 2025;104(6):511-518 · 논문 번호 39774110</div>
+      <p>통증은 단기 −1.14, 장기 −0.99로 좋아졌고, <b>기능은 단기 −5.00으로 뚜렷이 좋아졌지만 장기에는 −0.80으로
+         차이가 사라졌습니다</b>. “3개월까지는 올리고, 그 뒤로는 유지”라는 안내의 근거입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/39774110/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">운동 형태 비교</div>
+      <h3>수술 6주 후 굴곡형 vs 신전형 운동 — 90명 무작위 연구</h3>
+      <div class="meta">Neurol Res 2023;45(1):28-40 · 논문 번호 36039973</div>
+      <p>수술 6주 후 8주간 시행했을 때 <b>신전 중심 운동이 굴곡 중심보다 통증 · 기능에서 우세</b>했습니다
+         (p&lt;0.001). 복귀율은 차이가 없었습니다. 이 페이지가 “허리보다 엉덩이로 들기”와 신전 기반 부하를
+         권하는 배경입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/36039973/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">수술이 남기는 근육 변화</div>
+      <h3>미세침습 디스크 수술 후 다열근 위축 · 지방 침윤</h3>
+      <div class="meta">Int J Spine Surg 2015;9:25 · 논문 번호 26196032</div>
+      <p>수술한 쪽 깊은 허리근(다열근)의 단면적이 하방 추간판 레벨에서 −18.6%, 하방 추골경 레벨에서 −13.0%
+         감소했습니다. 코어 운동이 “하면 좋은 것”이 아니라 <b>줄어든 근육을 채우는 일</b>인 이유입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/26196032/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">보조기 · 복직</div>
+      <h3>요추 수술 후 보조기 효과 / 수술 후 조기 복직</h3>
+      <div class="meta">Arch Orthop Trauma Surg 2024;144(4):1523-1533 (논문 번호 38363322) ·
+        Brain Spine 2026;6:105917 (논문 번호 41704281)</div>
+      <p>보조기는 통증 · 기능 · 재원기간에서 차이가 없고 <b>창상감염률만 낮았습니다</b>(10편, 2,646명).
+         619명 전향 코호트에서는 4주를 넘겨 하루 8시간 이상 착용한 경우 기능 점수가 더 나빴습니다(인과 아님).
+         조기 직업 복귀는 <b>열등한 결과를 낳지 않았고 재발 위험 증가의 증거도 없었습니다</b>.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/38363322/" target="_blank" rel="noopener nofollow">보조기 원문</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/41704281/" target="_blank" rel="noopener nofollow">복직 원문</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">안전 신호</div>
+      <h3>마미증후군 선별 도구(SuCESS) · 국제 적신호 틀 · 재발 위험인자</h3>
+      <div class="meta">Bone Joint J 2026;108-B(3):416-424 (41763246) · JOSPT 2020;50(7):350-372 (32438853) ·
+        Neurospine 2026;23(1):42-58 (41666860)</div>
+      <p>SuCESS는 3점 이상에서 <b>민감도 100% · 음성 예측도 100%</b>(특이도 54%)로 마미증후군을 배제하는 데 강했습니다.
+         국제 적신호 틀은 “대부분 적신호의 확인 정확도에 대한 고품질 근거는 없다”고 밝히며 증상 조합 · 경과 · 맥락으로
+         판단하도록 설계했습니다. 재발은 12.9%(51편, 52,479명)였고, 위험인자로 체질량지수 · 당뇨 · Modic 변화 ·
+         시상가동범위 증가가 확인됐습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/41763246/" target="_blank" rel="noopener nofollow">SuCESS</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/32438853/" target="_blank" rel="noopener nofollow">적신호 틀</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/41666860/" target="_blank" rel="noopener nofollow">재발 위험</a>
+    </div>
+
+    <p class="note">논문의 효과 크기와 함께 근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)을 같이 보아야 합니다.
+      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 담당 의료진의 몫입니다.</p>
+  </div>
+</div>
+
+<script>
+/* ──────────────────────────────────────────────────────────────
+   배포 경로 슬러그: /lumbar-discectomy
+   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
+   · groble.url      : 그로블 상품 주소 (비워 두면 버튼이 안내 문구로 바뀝니다)
+   · coupang[].url   : 쿠팡 파트너스 링크 (비워 두면 '준비 중'으로 표시)
+   · visible         : false 로 바꾸면 해당 영역이 화면에서 사라집니다
+   ────────────────────────────────────────────────────────────── */
+const SITE_CONFIG = {
+  groble: {
+    url: "https://www.groble.im/products/VAWpLk",   // 그로블 상품 (2026-12-17 발행)
+    label: "안내서 보기",
+    price: "3,000원",
+    visible: true
+  },
+  coupang: [
+    {
+      id: "yoga-mat",
+      name: "두꺼운 요가매트 (10mm 이상 NBR)",
+      tag: "바닥 운동",
+      desc: "브리징 · 데드버그처럼 바닥에 누워 하는 동작에서 무릎과 엉덩이가 아프지 않게 받쳐 줍니다. 10mm 이상 두께의 NBR 소재를 권합니다.",
+      why: "바닥 운동은 2주 이후부터 시작하는데, 얇은 매트에서는 엉덩이 · 무릎 통증 때문에 자세가 흐트러지기 쉽습니다.",
+      url: "https://link.coupang.com/a/jyypuGTq1s",
+      visible: true
+    },
+    {
+      id: "lumbar-cushion",
+      name: "의자용 요추 지지 쿠션 (허리 쿠션)",
+      tag: "앉을 때",
+      desc: "의자에 앉을 때 허리 굴곡을 줄여 주는 쿠션입니다. 20~30분마다 일어나는 습관과 함께 쓰면 좋습니다.",
+      why: "앉을 때 디스크 압력이 눕거나 서 있을 때보다 큽니다. 오래 앉는 시간을 나누는 것이 우선이고, 쿠션은 그다음을 돕습니다.",
+      url: "https://link.coupang.com/a/jyyq4WJ2nA",
+      visible: true
+    }
+  ],
+  adNote: "이 영역은 구매 링크가 포함된 제휴 광고입니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 구매자에게 추가 비용은 없으며, 가격과 조건은 판매처에서 확인해 주세요."
+};
+
+/* ── 점수 계산 (이 부분만 따로 시험할 수 있게 분리) ── */
+// >>>SCORING-START
+const ANSWER_SCORES = {
+  q1: { a: { irr: 2 }, b: { irr: 1 }, c: {} },
+  q2: { a: {},          b: { irr: 2 }, c: { red: 1 } },
+  q3: { a: {},          b: { ctrl: 2 }, c: { ctrl: 3 } },
+  q4: { a: {},          b: { func: 2 }, c: { func: 3 } },
+  q5: { a: {},          b: { red: 1 },  c: { red: 1 } }
+};
+
+const PHASE_SCORE = { q1: { a: 2, b: 1, c: 0 } };
+
+function computeResult(answers) {
+  const total = { irr: 0, ctrl: 0, func: 0, red: 0 };
+  ["q1", "q2", "q3", "q4", "q5"].forEach(function (key) {
+    const pick = answers[key];
+    if (!pick) return;
+    const add = (ANSWER_SCORES[key] || {})[pick] || {};
+    Object.keys(add).forEach(function (k) { total[k] += add[k]; });
+  });
+  let type;
+  if (total.red > 0) type = "A";
+  else if (total.irr >= 1 || total.ctrl >= 3) type = "B";
+  else type = "C";
+  const phase = (PHASE_SCORE.q1[answers.q1] || 0);
+  return { type: type, scores: total, phase: phase, red: total.red > 0, needFunction: total.func >= 4 };
+}
+// <<<SCORING-END
+
+const TYPE_INFO = {
+  A: {
+    badge: "A",
+    color: "#A8402F",
+    name: "병원 먼저 확인형",
+    desc: "다리 저림이 다시 심해졌거나, 안전 신호가 의심되는 상태",
+    lines: [
+      "<b>오늘은 운동을 멈추고</b> 수술한 병원(신경외과 · 정형외과)에 먼저 연락하세요. 스스로 판단해 참지 마세요.",
+      "소변 · 대변 조절 변화, 안장 부위 감각 저하, 발목이 안 올라가는 증상은 <b>바로 연락</b>이 원칙입니다.",
+      "연락하는 동안에는 누워서 편한 자세를 유지하고, 무거운 것을 들지 않습니다. 걷기는 화장실 정도만.",
+      "병원에서 허락을 받은 뒤, 남은 통증에 맞춰 조절형이나 근력형으로 다시 시작합니다."
+    ],
+    warn: "다리 힘이 빠지는 느낌이 점점 심해지거나 소변이 거의 나오지 않으면, 그 자리에서 119 또는 응급실로 가세요."
+  },
+  B: {
+    badge: "B",
+    color: "#1E3350",
+    name: "조절 · 이동 우선형",
+    desc: "수술 초기이거나, 코어 조절과 일상 동작이 아직 불안정한 상태",
+    lines: [
+      "지금은 <b>운동을 많이 하는 것보다 조절을 배우는 것</b>이 먼저입니다. 강한 복압 · 강한 신전은 아직 이릅니다.",
+      "<b>짧게 자주 걷기</b>(3~5분씩 하루 5~10회)와 <b>숨 내쉬며 아랫배 힘주기</b>(5초 × 10회)를 매일 합니다.",
+      "앉아 있는 시간은 20~30분마다 끊어 2~3분 걷습니다. 오래 앉아 굽히는 자세가 가장 불리합니다.",
+      "통증 3/10 이하, 다음날 아침에 남는 통증이 없으면 세트를 하나 늘립니다. 늘리는 폭은 작게."
+    ],
+    warn: "다리 저림이 새로 생기거나 범위가 넓어지면 운동을 줄이고 병원에 알리세요."
+  },
+  C: {
+    badge: "C",
+    color: "#4C6B52",
+    name: "움직임 · 근력 재건형",
+    desc: "6주 이후로, 조절은 되지만 힘과 지구력이 부족한 상태",
+    lines: [
+      "이제 <b>점진적 근력</b>이 중심입니다. 엉덩이 · 하체 · 허리 신전을 주 2~3회, 조금씩 무겁게.",
+      "힙 힌지(엉덩이를 뒤로 빼며 접기)를 먼저 익히고, 그다음 가벼운 무게로 데드리프트 · 스쿼트를 더합니다.",
+      "걷기 · 자전거 · 수영으로 주 150분을 채웁니다. 12주까지 근력을 올리고, 그 뒤로는 <b>유지</b>가 목표입니다.",
+      "무거운 들기 · 비틀기는 6~8주 이후부터 단계적으로. 통증이 24시간 넘게 남으면 한 단계 낮춥니다."
+    ],
+    warn: "새로운 방사통이 생기거나 운동 후 통증이 24시간 이상 남으면 한 단계 낮추고, 이어지면 병원에 알리세요."
+  }
+};
+
+/* ── 화면 ── */
+(function () {
+  const flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
+  const alertBox = document.getElementById("redAlert");
+  const salesArea = document.getElementById("salesArea");
+  const resultCard = document.getElementById("resultCard");
+  const hint = document.getElementById("hint");
+  const quiz = document.getElementById("quiz");
+  let resultType = null;
+
+  function anyFlag() { return flagBoxes.some(function (b) { return b.checked; }); }
+
+  function refreshSales() {
+    // 안전 신호가 켜져 있거나 결과가 A형이면 판매 · 제휴 영역을 숨긴다
+    const hide = anyFlag() || resultType === "A";
+    salesArea.classList.toggle("hide", hide);
+  }
+
+  function refreshFlags() {
+    flagBoxes.forEach(function (b) {
+      b.closest(".flag").classList.toggle("on", b.checked);
+    });
+    const on = anyFlag();
+    const wasOn = alertBox.classList.contains("show");
+    alertBox.classList.toggle("show", on);
+    if (on) {
+      resultCard.classList.remove("show");
+      resultType = null;
+      if (!wasOn) alertBox.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    refreshSales();
+  }
+
+  flagBoxes.forEach(function (b) { b.addEventListener("change", refreshFlags); });
+
+  document.querySelectorAll(".opt input").forEach(function (r) {
+    r.addEventListener("change", function () {
+      const group = quiz.querySelectorAll('input[name="' + r.name + '"]');
+      group.forEach(function (g) { g.closest(".opt").classList.toggle("on", g.checked); });
+    });
+  });
+
+  function readAnswers() {
+    const answers = {};
+    ["q1", "q2", "q3", "q4", "q5"].forEach(function (k) {
+      const el = quiz.querySelector('input[name="' + k + '"]:checked');
+      if (el) answers[k] = el.value;
+    });
+    return answers;
+  }
+
+  quiz.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (anyFlag()) {
+      alertBox.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    const answers = readAnswers();
+    if (Object.keys(answers).length < 5) {
+      hint.classList.add("show");
+      return;
+    }
+    hint.classList.remove("show");
+    renderResult(computeResult(answers));
+  });
+
+  function renderResult(res) {
+    resultType = res.type;
+    const info = TYPE_INFO[res.type];
+    document.getElementById("rTypeBadge").textContent = info.badge;
+    document.getElementById("rTypeBadge").style.background = info.color;
+    document.getElementById("rTypeName").textContent = info.name;
+    document.getElementById("rTypeDesc").textContent = info.desc;
+    document.getElementById("rScores").innerHTML =
+      '<span class="score">시기 ' + res.phase + "점</span>" +
+      '<span class="score">다리 신호 ' + (res.red ? "주의" : "없음") + "</span>" +
+      '<span class="score">코어 조절 ' + res.scores.ctrl + "점</span>" +
+      '<span class="score">일상 동작 ' + res.scores.func + "점</span>";
+    document.getElementById("rDo").innerHTML = info.lines.map(function (l) {
+      return "<li>" + l + "</li>";
+    }).join("");
+    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 알리세요</b> · " + info.warn;
+    const fn = document.getElementById("rFunc");
+    if (res.needFunction) {
+      fn.innerHTML = "<b>일상 동작 연습을 조금 더하세요.</b> 난간을 잡고 계단 오르내리기를 하루 5분, " +
+        "의자에서 일어났다 앉기를 8~10회 두 번 더해 보세요.";
+      fn.classList.add("show");
+    } else {
+      fn.classList.remove("show");
+    }
+    resultCard.classList.add("show");
+    refreshSales();
+    resultCard.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    quiz.reset();
+    document.querySelectorAll(".opt").forEach(function (o) { o.classList.remove("on"); });
+    resultCard.classList.remove("show");
+    resultType = null;
+    refreshSales();
+    document.getElementById("checkCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  /* 판매 영역 그리기 */
+  (function renderSales() {
+    const g = SITE_CONFIG.groble;
+    const banner = document.getElementById("grobleBanner");
+    if (!g || g.visible === false) {
+      banner.style.display = "none";
+    } else {
+      document.getElementById("groblePrice").textContent = g.price || "";
+      const btn = document.getElementById("grobleBtn");
+      const soon = document.getElementById("grobleSoon");
+      if (g.url) {
+        btn.textContent = g.label || "안내서 보기";
+        btn.href = g.url;
+      } else {
+        btn.removeAttribute("href");
+        btn.style.opacity = ".55";
+        btn.style.cursor = "default";
+        btn.textContent = g.label || "안내서 보기";
+        soon.textContent = "판매 링크를 준비 중입니다.";
+      }
+    }
+
+    const list = document.getElementById("itemList");
+    const items = (SITE_CONFIG.coupang || []).filter(function (i) { return i.visible !== false; });
+    if (!items.length) {
+      document.getElementById("adNote").style.display = "none";
+    }
+    list.innerHTML = items.map(function (it) {
+      const link = it.url
+        ? '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>'
+        : '<a class="go" style="opacity:.55;cursor:default">판매 링크 준비 중</a>';
+      return '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
+        "<p>" + it.desc + "</p>" +
+        '<div class="why"><b style="color:#1E3350">왜 추천하나요</b> · ' + it.why + "</div>" +
+        link + "</div>";
+    }).join("");
+    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
+  })();
+
+  /* 근거 모달 */
+  const modal = document.getElementById("evidenceModal");
+  document.getElementById("openEvidence").addEventListener("click", function () {
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeModal() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  document.getElementById("closeEvidence").addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
