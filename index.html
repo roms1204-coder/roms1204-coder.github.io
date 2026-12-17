@@ -133,7 +133,7 @@
 <div class="wrap">
   <span class="eyebrow">현직 물리치료사 · 무료 교육용 도구</span>
   <h1>아픈 부위를 고르거나,<br><span class="thin">증상으로 바로 찾아보세요</span></h1>
-  <p class="lead"><b>3분 자가체크 8종</b>을 부위별로 모았습니다. 로그인·설치 없이 바로 확인하고, 필요하면 <b>14쪽 홈케어 PDF</b>로 이어서 볼 수 있어요. 결과는 진단이 아니라 병원 가기 전 정리해 두는 참고 자료입니다.</p>
+  <p class="lead"><b>3분 자가체크 9종</b>을 부위별로 모았습니다. 로그인·설치 없이 바로 확인하고, 필요하면 <b>14쪽 홈케어 PDF</b>로 이어서 볼 수 있어요. 결과는 진단이 아니라 병원 가기 전 정리해 두는 참고 자료입니다.</p>
 
   <div class="searchwrap" id="searchwrap">
     <div class="searchbox">
@@ -144,18 +144,19 @@
       <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
     <div class="parts" role="group" aria-label="부위별 파트">
-      <button class="part" data-region="all" aria-pressed="true">전체 <span class="n">8</span></button>
+      <button class="part" data-region="all" aria-pressed="true">전체 <span class="n">9</span></button>
       <button class="part" data-region="wrist" aria-pressed="false">✋ 손목·손가락 <span class="n">2</span></button>
       <button class="part" data-region="foot" aria-pressed="false">🦶 발목·발 <span class="n">1</span></button>
       <button class="part" data-region="lowback" aria-pressed="false">🦴 허리·골반 <span class="n">1</span></button>
       <button class="part" data-region="neck" aria-pressed="false">🦒 목·어깨 <span class="n">2</span></button>
       <button class="part" data-region="knee" aria-pressed="false">🦵 무릎 <span class="n">2</span></button>
+      <button class="part" data-region="elbow" aria-pressed="false">💪 팔꿈치·팔 <span class="n">1</span></button>
     </div>
   </div>
 
   <div class="listhead">
     <h2 id="listTitle">전체 도구</h2>
-    <p class="cnt" id="listCount">8개</p>
+    <p class="cnt" id="listCount">9개</p>
   </div>
 
   <div id="list">
@@ -255,11 +256,23 @@
       </div>
     </article>
 
+    <!-- 💪 팔꿈치·팔 (테니스 엘보) -->
+    <article class="card" data-region="elbow"
+      data-keywords="팔꿈치 팔꿈치통증 테니스엘보 테니스 엘보 외측상과 엘보우 물건 쥘때 아픈 팔꿈치 악수 통증 공구 마우스 주방일 아이 안기 전완 바깥쪽 찌릿 시큰 뻐근 팔꿈치 스트랩 엘보밴드 팔꿈치 재활 팔꿈치 운동 홈케어 손목 신전">
+      <div class="top"><span class="reg">💪 팔꿈치·팔</span><span class="tag">테니스 엘보</span></div>
+      <h3 data-label="물건만 쥐어도 팔꿈치 바깥쪽이 찌릿할 때 · 3분 확인">물건만 쥐어도 팔꿈치 바깥쪽이 찌릿할 때 · 3분 확인</h3>
+      <p class="sym" data-label="물건을 쥐거나 악수할 때 팔꿈치 바깥쪽이 아프다면. 5문항으로 아픈 자리와 팔·손 저림, 먼저 진료받을 신호, 오늘부터 해도 되는 움직임과 피해야 할 습관을 정리합니다.">물건을 쥐거나 악수할 때 팔꿈치 바깥쪽이 아프다면. 5문항으로 아픈 자리와 팔·손 저림, 먼저 진료받을 신호, 오늘부터 해도 되는 움직임과 피해야 할 습관을 정리합니다.</p>
+      <div class="acts">
+        <a class="act go" href="/tennis-elbow/">3분 자가체크 바로가기 →</a>
+        <a class="act pdf" href="https://www.groble.im/products/JWAakR">14쪽 홈케어 PDF <span class="p">3,000원</span></a>
+      </div>
+    </article>
+
     <!-- 검색 결과 없음 -->
     <div class="empty hidden" id="empty">
       <p class="em">🔎</p>
       <p id="emptyMsg">해당하는 도구가 아직 없어요.</p>
-      <p class="sub">지금은 손목·손가락, 발목·발, 허리·골반, 목·어깨(어깨·목), 무릎 도구를 제공하고 있습니다.</p>
+      <p class="sub">지금은 손목·손가락, 팔꿈치·팔, 발목·발, 허리·골반, 목·어깨(어깨·목), 무릎 도구를 제공하고 있습니다.</p>
       <div class="sugg" id="sugg">
         <button type="button" data-try="손목">손목</button>
         <button type="button" data-try="엄지">엄지</button>
@@ -282,6 +295,7 @@
       <a href="/neck/">목 통증(경부통) 3분 자가체크</a>
       <a href="/koa/">무릎 골관절염 3분 자가체크</a>
       <a href="/tkr/">무릎 인공관절 수술(TKR) 12주 홈케어</a>
+      <a href="/tennis-elbow/">팔꿈치(테니스 엘보) 3분 자가체크</a>
     </div>
     <p>© 2026 다정한 하루 · 무단 복제 및 재배포 금지</p>
   </footer>
@@ -296,7 +310,8 @@
  {"@type":"ListItem","position":5,"name":"팔 들 때 찌릿한 어깨 — 회전근개 3분 확인","url":"https://roms1204-coder.github.io/rcrsp/"},
  {"@type":"ListItem","position":6,"name":"계단 내려갈 때 시큰한 무릎 — 무릎 골관절염 3분 확인","url":"https://roms1204-coder.github.io/koa/"},
  {"@type":"ListItem","position":7,"name":"목이 뻐근하고 돌리기 힘들 때 — 비특이적 경부통 3분 확인","url":"https://roms1204-coder.github.io/neck/"},
- {"@type":"ListItem","position":8,"name":"무릎 인공관절 수술(TKR) 12주 홈케어 — 수술 후 자가 점검","url":"https://roms1204-coder.github.io/tkr/"}
+ {"@type":"ListItem","position":8,"name":"무릎 인공관절 수술(TKR) 12주 홈케어 — 수술 후 자가 점검","url":"https://roms1204-coder.github.io/tkr/"},
+ {"@type":"ListItem","position":9,"name":"물건만 쥐어도 찌릿한 팔꿈치 — 테니스 엘보 3분 확인","url":"https://roms1204-coder.github.io/tennis-elbow/"}
 ]}
 </script>
 
@@ -312,7 +327,7 @@
   var listCount = document.getElementById('listCount');
   var searchwrap = document.getElementById('searchwrap');
   var region = 'all';
-  var REGION_NAME = {all:'전체 도구', wrist:'✋ 손목·손가락', foot:'🦶 발목·발', lowback:'🦴 허리·골반', neck:'🦒 목·어깨', knee:'🦵 무릎'};
+  var REGION_NAME = {all:'전체 도구', wrist:'✋ 손목·손가락', foot:'🦶 발목·발', lowback:'🦴 허리·골반', neck:'🦒 목·어깨', knee:'🦵 무릎', elbow:'💪 팔꿈치·팔'};
 
   function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
   function tokens(s){ return (s||'').toLowerCase().split(/\s+/).filter(Boolean); }
