@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>족저근막염 자가 점검 — 아침 첫 발이 아픈 발바닥 | 다정한 하루</title>
+<meta name="description" content="아침 첫 발이 가장 아픈 발바닥 통증. 5문항으로 지금 내 상태를 확인하고, 일어나기 전에 하는 스트레칭 한 동작을 바로 시작하세요. 참고용 정보이며 의학적 판단을 대신하지 않습니다." />
+<meta name="theme-color" content="#152B47" />
+<link rel="canonical" href="https://roms1204-coder.github.io/plantar-fasciitis/" />
+<meta name="google-adsense-account" content="ca-pub-7978295697158447" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
+<meta property="og:title" content="아침 첫 발이 가장 아픈 발바닥, 오늘 아침 1분부터" />
+<meta property="og:description" content="5문항으로 지금 내 상태를 확인하고, 일어나기 전에 할 동작 하나를 시작하세요." />
+<meta property="og:type" content="article" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --ivory:#FBF8F3; --cream:#F3EBDD; --sand:#E3D5C2; --navy:#152B47; --navy-soft:#3D5473;
+    --terra:#B65C43; --terra-soft:#E8C6B4; --green:#4C6B52; --green-soft:#DDE5DB;
+    --red:#A23F2E; --red-soft:#F2D9D1; --ink:#33332F; --ink-soft:#5A5A54; --white:#fff;
+    --radius:16px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    --ease-soft:cubic-bezier(.4,0,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--ivory); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:16px; line-height:1.72;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
+  a{color:var(--terra)}
+  ::selection{background:var(--terra-soft); color:var(--navy)}
+
+  /* ── 머리글 ── */
+  header.site{padding:22px 0 6px}
+  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
+  .brand span{font-size:13px; color:var(--navy-soft)}
+  .brand .dot{color:var(--sand)}
+
+  /* ── 히어로 ── */
+  .hero{padding:26px 0 6px}
+  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
+  h1{font-size:30px; line-height:1.34; color:var(--navy); margin:10px 0 12px; letter-spacing:-.025em}
+  h1 em{font-style:normal; color:var(--terra)}
+  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 18px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
+        border-radius:999px; padding:6px 13px; transition:border-color .3s var(--ease), color .3s var(--ease)}
+  .chip:hover{border-color:var(--terra-soft); color:var(--navy)}
+
+  /* ── 카드 ── */
+  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
+               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(21,43,71,.03)}
+  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em}
+  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
+          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
+          vertical-align:2px; font-weight:700}
+  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
+
+  /* ── 안전 신호 ── */
+  .flags{display:grid; gap:10px}
+  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
+        padding:13px 14px; background:var(--ivory); cursor:pointer;
+        transition:border-color .28s var(--ease), background .28s var(--ease), transform .28s var(--ease-out)}
+  .flag:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
+              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer;
+              transition:background .2s var(--ease), border-color .2s var(--ease)}
+  .flag input:checked{background:var(--red); border-color:var(--red)}
+  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
+              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .flag.on{background:var(--red-soft); border-color:#DFB5A7}
+  .flag .txt{font-size:14.5px; line-height:1.58}
+  .flag .txt b{color:var(--navy); font-weight:600}
+  .flag .txt small{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+
+  /* ── 경고 패널 ── */
+  .alert{display:none; border:1px solid #DFB5A7; background:var(--red-soft); border-radius:var(--radius);
+         padding:20px; margin:16px 0}
+  .alert.show{display:block; animation:rise .5s var(--ease-out) both}
+  .alert h2{color:var(--red); margin-bottom:8px}
+  .alert h2 .num{background:var(--red)}
+  .alert p{font-size:15px; margin:0 0 10px}
+  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
+  .alert li{margin:4px 0}
+  .alert .urgent{font-weight:700; color:var(--red)}
+
+  /* ── 문항 ── */
+  .q{padding:16px 0; border-bottom:1px solid #F0E7DA}
+  .q:last-of-type{border-bottom:0}
+  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
+  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
+  .opts{display:grid; gap:8px}
+  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
+       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer;
+       transition:border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease-out)}
+  .opt:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
+             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative;
+             transition:border-width .18s var(--ease), border-color .18s var(--ease)}
+  .opt input:checked{border-color:var(--terra); border-width:5.5px}
+  .opt.on{border-color:var(--terra); background:#fff}
+
+  /* ── 버튼 ── */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
+       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
+       text-decoration:none; transition:transform .22s var(--ease-out), filter .25s var(--ease), box-shadow .25s var(--ease)}
+  .btn:hover{filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 6px 16px rgba(21,43,71,.14)}
+  .btn:active{transform:translateY(0) scale(.995); box-shadow:none}
+  .btn:focus-visible{outline:2.5px solid var(--terra); outline-offset:3px}
+  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand); box-shadow:none}
+  .btn.secondary:hover{filter:none; border-color:var(--terra-soft); box-shadow:0 4px 12px rgba(21,43,71,.07)}
+  .btn.terra{background:var(--terra)}
+  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
+  .hint.show{display:block; animation:rise .3s var(--ease-out) both}
+
+  /* ── 결과 ── */
+  .result{display:none}
+  .result.show{display:block; animation:rise .55s var(--ease-out) both}
+  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
+                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto;
+                transition:background .4s var(--ease)}
+  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
+  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
+  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
+  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
+  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
+  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
+  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
+           padding:12px 14px; font-size:14px; margin:6px 0 0}
+  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
+  .callout:empty{display:none}
+  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
+             padding:12px 14px; margin-top:12px}
+  .func-note.show{display:block; animation:rise .45s var(--ease-out) both}
+
+  /* ── 맛보기 동작 ── */
+  .ex{display:grid; gap:14px}
+  .ex .figure{margin:0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
+  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
+  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
+  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
+       border-radius:50%; background:var(--terra-soft); color:#7C3E28; font-size:12px; font-weight:700;
+       display:flex; align-items:center; justify-content:center}
+  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
+  .caution{font-size:13.5px; color:var(--ink-soft); margin-top:9px}
+  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px;
+          color:var(--ink-soft); background:var(--ivory)}
+  .locked b{color:var(--navy)}
+
+  /* ── 판매 영역 ── */
+  .sales{display:block}
+  .sales.hide{display:none}
+  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
+  .banner .kicker{font-size:12.5px; color:#A9BDD4; letter-spacing:.04em; margin-bottom:6px}
+  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.38; letter-spacing:-.01em}
+  .banner p{margin:0 0 14px; font-size:14px; color:#DAE2EB}
+  .banner .price{font-weight:800; color:#fff}
+  .banner .btn{background:var(--terra)}
+  .banner .soon{font-size:12.5px; color:#A9BDD4; margin-top:10px}
+  .items{display:grid; gap:12px; margin:14px 0 6px}
+  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px;
+        transition:border-color .3s var(--ease), transform .3s var(--ease-out), box-shadow .3s var(--ease)}
+  .item:hover{border-color:var(--terra-soft); transform:translateY(-2px); box-shadow:0 8px 20px rgba(21,43,71,.06)}
+  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
+  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
+  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
+             padding:3px 9px; white-space:nowrap}
+  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
+  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
+  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
+             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
+  .item a.go:hover{border-bottom-color:var(--terra)}
+  .item a.go.wait{opacity:.55; cursor:default; border-bottom-color:var(--sand)}
+  .ad-note{font-size:12px; color:#8B8378; margin:10px 0 0}
+
+  /* ── 근거 ── */
+  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
+
+  /* ── 모달 ── */
+  .modal{position:fixed; inset:0; background:rgba(20,28,40,.55); display:none; z-index:50;
+         padding:16px; overflow-y:auto; opacity:0; transition:opacity .32s var(--ease)}
+  .modal.open{display:block; opacity:1}
+  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
+                padding:22px 20px 26px; position:relative;
+                transform:translateY(14px) scale(.99); opacity:0;
+                transition:transform .42s var(--ease-out), opacity .42s var(--ease-out)}
+  .modal.open .sheet{transform:none; opacity:1}
+  .modal h2{font-size:19px; margin-bottom:4px}
+  .modal .sub{margin-bottom:16px}
+  .paper{border-bottom:1px solid #EFE5D7; padding:14px 0}
+  .paper:last-of-type{border-bottom:0}
+  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
+  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
+  .paper .meta{font-size:12.5px; color:#8B8378; margin-bottom:7px}
+  .paper p{font-size:14px; margin:0 0 8px}
+  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
+  .paper a:hover{border-bottom-color:var(--terra)}
+  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
+         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer;
+         line-height:1; transition:transform .25s var(--ease-out), border-color .25s var(--ease)}
+  .close:hover{transform:rotate(90deg); border-color:var(--terra-soft)}
+  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
+
+  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8B8378}
+  footer.site strong{color:var(--navy)}
+  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
+              color:#5A5A54; margin:16px 0 0}
+
+  @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .ex{grid-template-columns:1fr 1fr; align-items:start}
+    .items{grid-template-columns:1fr 1fr}
+    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
+    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
+    .banner .txt{flex:1}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important; animation-delay:0ms !important;
+      transition-duration:.001ms !important; transition-delay:0ms !important}
+    .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
+    .modal .sheet{transform:none; opacity:1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand">
+      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
+    </div>
+  </header>
+
+  <!-- 안전 신호 안내 (하나라도 해당하면 노출) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
+    <p>아래 항목 중 하나라도 해당한다면 <b>오늘은 스트레칭도 잠시 미루고</b>, 정형외과나 재활의학과에 먼저 가 보세요.
+       같은 &lsquo;뒤꿈치 통증&rsquo;이라도 원인이 다르면 해야 할 일이 정반대가 됩니다.</p>
+    <ul>
+      <li>밤에 가만히 있어도 <b>뼈가 욱신거리고</b>, 뒤꿈치 옆면을 누르면 아프며 <b>발에 체중을 싣기 어렵습니다.</b></li>
+      <li>발바닥이 <b>저리거나 화끈거리고</b>, 발가락이나 발등 감각이 둔해졌습니다.</li>
+      <li><b>양쪽 뒤꿈치</b>가 함께 아프고 아침에 몸이 뻣뻣하며, 허리 · 눈 · 피부에 염증 증상이 있습니다.</li>
+      <li>갑자기 <b>&ldquo;퍽&rdquo; 소리</b>와 함께 찢어지는 통증이 있었고, 발을 디디지 못할 만큼 아프거나 부었습니다.</li>
+      <li>뒤꿈치가 <b>빨갛고 뜨거우며</b> 부었거나, 열이 나거나 상처에서 진물이 납니다.</li>
+      <li>발에 <b>힘이 빠지거나 발끝이 끌리고</b>, 당뇨가 있는데 발 감각이 둔해졌습니다.</li>
+    </ul>
+    <p class="urgent">발을 디디지 못할 만큼 아프거나 발이 붓고 열이 나면, 그날 안에 진료를 받으세요.</p>
+    <p style="margin-bottom:0">병원에서 원인을 확인하고 허락을 받은 뒤, 아래 점검과 스트레칭을 다시 시작하시면 됩니다.</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">족저근막염 · 발바닥 뒤꿈치 통증</div>
+    <h1>아침 첫 발이 가장 아픈 발바닥,<br /><em>오늘 아침 1분부터</em></h1>
+    <p class="lead">5문항으로 지금 내 상태를 확인하고, 일어나기 전에 할 동작 하나를 바로 시작하세요.
+       집에서 하는 순서를 차근차근 안내합니다.</p>
+    <div class="chips">
+      <span class="chip">5문항 점검</span>
+      <span class="chip">유형별 우선순위</span>
+      <span class="chip">안전 신호 6가지</span>
+    </div>
+  </section>
+
+  <!-- 1. 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2><span class="num">1</span>먼저 안전 신호를 확인해 주세요</h2>
+    <p class="sub">아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 스트레칭을 멈추고 병원에 먼저 가는 편이 안전합니다.</p>
+    <div class="flags" id="flags">
+      <label class="flag"><input type="checkbox" data-flag="1" />
+        <span class="txt"><b>밤에 가만히 있어도 뒤꿈치가 욱신거린다</b>
+          <small>뒤꿈치 옆면을 누르면 아프고, 발에 체중을 싣기 어렵다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="2" />
+        <span class="txt"><b>발바닥이 저리거나 화끈거린다</b>
+          <small>발가락 · 발등 감각이 둔해지거나, 전기가 오는 느낌이 있다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="3" />
+        <span class="txt"><b>양쪽 뒤꿈치가 함께 아프고 아침에 몸이 뻣뻣하다</b>
+          <small>허리 · 눈 · 피부에 염증이 있거나, 다른 관절도 함께 아프다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="4" />
+        <span class="txt"><b>갑자기 &ldquo;퍽&rdquo; 소리와 함께 찢어지는 통증이 있었다</b>
+          <small>그 뒤로 발을 디디지 못하거나, 발바닥이 붓고 멍이 들었다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="5" />
+        <span class="txt"><b>뒤꿈치가 빨갛고 뜨겁고 부었다</b>
+          <small>열이 나거나, 상처 · 물집에서 진물이 난다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="6" />
+        <span class="txt"><b>발에 힘이 빠지거나 발끝이 끌린다</b>
+          <small>당뇨가 있는데 발 감각이 둔해졌거나, 걸을 때 발이 걸린다</small></span></label>
+    </div>
+  </section>
+
+  <!-- 2. 5문항 -->
+  <section class="card" id="checkCard">
+    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <p class="sub">오늘 내 발에 가장 가까운 답을 하나씩 골라 주세요. 5번은 점수보다 해당 여부가 중요합니다.</p>
+    <form id="quiz" novalidate>
+      <div class="q">
+        <div class="qt"><span class="n">1</span><span>아침에 일어나 첫발을 디딜 때 통증은 어떤가요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="a" /><span>거의 없다</span></label>
+          <label class="opt"><input type="radio" name="q1" value="b" /><span>몇 걸음 걸으면 괜찮아진다</span></label>
+          <label class="opt"><input type="radio" name="q1" value="c" /><span>찌르듯 아파서 절뚝인다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">2</span><span>이 통증이 시작된 지 얼마나 되었나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="a" /><span>6주 이내</span></label>
+          <label class="opt"><input type="radio" name="q2" value="b" /><span>6주 ~ 3개월</span></label>
+          <label class="opt"><input type="radio" name="q2" value="c" /><span>3개월 이상</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">3</span><span>하루 중 언제 가장 아픈가요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="a" /><span>아침이 가장 아프고, 활동하면 줄어든다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="b" /><span>하루 종일 비슷하다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="c" /><span>오래 걷거나 선 뒤에 더 아프고, 다음 날 아침에 심하다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">4</span><span>벽을 짚고 한 발로 뒤꿈치를 들면 어떻게 되나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="a" /><span>잘 들리고 아프지 않다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="b" /><span>들리지만 뒤꿈치가 아프다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="c" /><span>잘 안 들리거나 종아리가 당겨서 힘들다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">5</span><span>발바닥이 저리거나 화끈거리거나, 밤에 가만히 있어도 아픈 날이 있나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="a" /><span>아니다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="b" /><span>가끔 그렇다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="c" /><span>자주 그렇다</span></label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <button type="submit" class="btn" id="checkBtn">내 유형 확인하기</button>
+        <p class="hint" id="hint">아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2><span class="num">3</span>지금 나에게 맞는 순서</h2>
+    <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">B</div>
+      <div class="name"><span id="rTypeName">통증 낮추기 우선형</span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="callout" id="rNerve"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div style="margin-top:18px">
+      <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
+    </div>
+  </section>
+
+  <!-- 4. 무료 맛보기: 한 동작만 -->
+  <section class="card" id="exCard">
+    <h2><span class="num">4</span>오늘 아침 바로 해 볼 동작 하나</h2>
+    <p class="sub">일어나기 전, 침대에서 하는 스트레칭입니다. 발바닥 줄을 미리 늘려 두면 첫발의 &lsquo;찌릿&rsquo;이 줄어듭니다.</p>
+    <div class="ex">
+      <figure class="figure">
+        <img src="./assets/towel-stretch.png" alt="침대 끝에 앉아 수건을 발 앞부분에 걸고 두 손으로 당겨 발바닥을 늘리는 모습" width="666" height="654" loading="lazy" />
+        <figcaption>수건을 발가락 바로 아래에 걸고, 발바닥이 뒤꿈치 쪽에서 당겨지게.</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">
+          <li>침대 끝에 앉아 한쪽 다리를 뻗습니다. 반대쪽 다리는 편하게 굽혀 둡니다.</li>
+          <li>수건 가운데를 <b>발 앞부분(발가락 바로 아래)</b>에 걸고 두 손으로 잡습니다.</li>
+          <li>발가락 전체를 몸 쪽으로 젖히며, <b>발바닥이 뒤꿈치 쪽에서 당겨지게</b> 합니다. 발목은 세우지 말고 중립으로.</li>
+          <li>당긴 채로 <b>30초</b>, 숨을 천천히 내쉬며 유지합니다. 같은 쪽을 3회.</li>
+          <li>반대쪽도 같은 방법으로. <b>침대에서 내려서기 전에</b> 끝냅니다.</li>
+        </ol>
+        <div class="dose"><b>얼마나</b> · 30초 × 3회, 아침 기상 직후 + 하루 1~2회 더</div>
+        <p class="caution">발가락 끝만 세게 당기면 발가락 관절이 아플 수 있습니다. <b>발바닥 전체가 당기는 느낌</b>이 기준입니다.
+          발가락을 꺾는 것이 아니라, 발바닥 앞부분부터 천천히 몸 쪽으로 끌어온다고 생각하세요.
+          찌르는 통증이 7점(10점 만점)을 넘으면 범위를 줄이고, 위의 안전 신호를 다시 확인해 주세요.</p>
+      </div>
+    </div>
+    <div class="locked">
+      이 한 동작만으로는 부족합니다. <b>고부하 뒤꿈치 들기</b>, <b>벽 종아리 스트레칭</b>, <b>단계적 보행</b>과
+      <b>6~12주 진행표</b>는 홈케어 안내서(PDF)에 그림과 함께 담았습니다.
+      언제 무엇을 얼마나 늘리는지, 다음 날 아침에 더 아프면 어떻게 줄이는지까지 들어 있습니다.
+    </div>
+  </section>
+
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  <div class="sales" id="salesArea">
+    <div class="banner" id="grobleBanner">
+      <div class="txt">
+        <div class="kicker">홈케어 안내서 · PDF</div>
+        <h3>아침 첫 발이 아픈 발바닥, 6~12주 홈케어</h3>
+        <p>5문항 점검의 유형별 실행표, 1단계부터 4단계까지 그 주에 더하는 동작, 6~12주 진행표,
+           그림으로 보는 운동 네 가지, 신발 · 바닥 관리, 안전 신호 체크리스트까지
+           <span class="price" id="groblePrice">3,000원</span></p>
+      </div>
+      <div>
+        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+        <div class="soon" id="grobleSoon"></div>
+      </div>
+    </div>
+
+    <h2 style="margin:26px 0 4px; font-size:17px">홈케어에 도움이 되는 준비물</h2>
+    <p class="sub" style="margin-bottom:4px">집에서 바로 쓸 수 있는 것만 골랐습니다. 비싼 것보다 꾸준히 쓰는 것이 낫습니다.</p>
+    <div class="items" id="itemList"></div>
+    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
+  </div>
+
+  <!-- 근거 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
+      근거 논문 보기
+    </button>
+  </div>
+
+  <div class="disclaimer">
+    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
+    같은 발바닥 통증이라도 원인이 다르면 해야 할 일이 달라지므로, 원인 확인과 판단은 의료진의 몫입니다.
+    통증이 갑자기 심해지거나 붓고 열이 나면 운동을 멈추고 진료를 받으세요.
+    임신 중이거나, 당뇨 · 말초혈관질환 · 신경 손상이 있거나, 최근 발 수술을 받으셨다면 시작 전에 병원에 확인해 주세요.
+  </div>
+
+  <footer class="site">
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">자가체크 도구</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">문의</a></nav>
+    <strong>다정한 하루</strong> · 물리치료사 미캔러<br />
+    족저근막염 홈케어 안내 · 참고용 정보<br />
+    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </footer>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">어려운 말은 일상어로 풀었습니다. 숫자와 논문 번호는 여기에만 모아 두었으니, 필요할 때 원문을 확인하세요.</p>
+
+    <div class="paper">
+      <div class="kind">가장 최근의 임상지침</div>
+      <h3>족저 뒤꿈치 통증 · 족저근막염 임상진료지침 (2023 개정판)</h3>
+      <div class="meta">J Orthop Sports Phys Ther 2023;53(12):CPG1-CPG39 · 논문 번호 38037331</div>
+      <p>미국 정형외과 · 스포츠물리치료학회가 2012년 이후 연구 64편과 체계적 문헌고찰 126편을 검토해 13개 권고를 냈습니다.
+         <b>스트레칭 · 테이핑 · 도수치료에 가장 높은 등급(A)</b>을 주었고, <b>깔창을 단독으로 쓰지 말 것(B)</b>,
+         <b>스트레칭 효과를 높이기 위한 초음파는 쓰지 말 것(A)</b>을 함께 적었습니다.
+         &ldquo;무엇을 더 하느냐&rdquo;보다 &ldquo;무엇을 빼느냐&rdquo;가 이 질환 지침의 특징입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">지침 · 전문가 · 환자가 같은 곳을 가리킨 정리</div>
+      <h3>족저 뒤꿈치 통증 관리: 체계적 고찰과 전문가 · 환자 의견을 합친 실제 지침</h3>
+      <div class="meta">Br J Sports Med 2021;55(19):1106-1118 · 논문 번호 33785535</div>
+      <p>무작위 연구 51편(4,351명)에 전문가 14인 인터뷰와 환자 40명 설문을 더했습니다.
+         세 갈래가 <b>일치해서 꼽은 핵심 3종은 테이핑 · 족저근막 스트레칭 · 개별 교육</b>이었습니다.
+         스트레칭의 첫발 통증 개선 효과는 SMD 1.21(0.78~1.63)로, 이 주제에서 보고된 가장 큰 단일 효과크기였습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/33785535/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">스트레칭 비교 무작위 연구</div>
+      <h3>족저근막에 특이적인 스트레칭이 아킬레스 스트레칭보다 나은가 (2년 추적)</h3>
+      <div class="meta">J Bone Joint Surg Am 2003;85(7):1270-1277 (논문 번호 12851352) · 2006;88(8):1775-1781 (16882901)</div>
+      <p>101명을 무작위로 나누어 8주간 비교했고, 아침 첫발 통증에서 <b>족저근막 특이적 스트레칭이 우수</b>했습니다(p=0.006).
+         2년 추적(66명)에서는 94%가 통증 감소, 92%가 만족을 보고했습니다. 이 페이지가 &ldquo;일어나기 전 스트레칭&rdquo;을
+         가장 먼저 두는 이유입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/12851352/" target="_blank" rel="noopener nofollow">2003년 원문</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/16882901/" target="_blank" rel="noopener nofollow">2006년 추적</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">부하(근력) 운동 무작위 연구</div>
+      <h3>수건을 밑에 둔 뒤꿈치 들기: 3개월에는 앞서고, 1년에는 비슷해짐</h3>
+      <div class="meta">Scand J Med Sci Sports 2015;25(3):e292-e300 · 논문 번호 25145882</div>
+      <p>초음파로 확인한 환자 48명을 12개월 추적했습니다. 3개월째 기능 점수가 고부하군에서 <b>29점 더 좋았고</b>
+         (95% 신뢰구간 6~52, 효과크기 0.81), 첫발 통증도 2.6점 더 줄었습니다. 다만 <b>1 · 6 · 12개월에는 차이가 사라졌습니다</b>.
+         그래서 &ldquo;빨리 좋아지려면 부하, 오래 가려면 꾸준히&rdquo;로 설명합니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/25145882/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">깔창 정리</div>
+      <h3>족저 뒤꿈치 통증에 깔창은 얼마나 도움이 되나</h3>
+      <div class="meta">Br J Sports Med 2018;52(5):322-328 · 논문 번호 28935689</div>
+      <p>무작위 연구 19편, 1,660명을 정리했습니다. 깔창은 <b>단기(0~6주)에는 효과가 뚜렷하지 않았고</b>,
+         중기(7~12주)에 통증 감소 SMD −0.27(−0.48~−0.06)을 보였습니다. <b>맞춤 깔창과 기성 깔창의 차이는 모든 시점에서 없었습니다.</b>
+         그래서 이 페이지는 비싼 맞춤깔창을 먼저 사라고 하지 않습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/28935689/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">2026년 네트워크 메타분석</div>
+      <h3>가정운동에 무엇을 더할 때 더 좋아지는가 (24개 무작위 연구, 1,240명)</h3>
+      <div class="meta">Phys Ther 2026;106(6) · 논문 번호 42176209</div>
+      <p>비교의 공통 바탕이 &lsquo;가정운동 단독&rsquo;이었습니다. 여기에 <b>건침(−1.26) · 저출력 레이저(−1.54) · 도수치료(−1.02)</b>를
+         더했을 때 단기 통증이 더 좋아졌고, <b>건침만 중기까지 효과가 이어졌습니다</b>. 즉 &ldquo;운동을 빼고 다른 것만&rdquo;이 아니라
+         &ldquo;운동에 무엇을 얹느냐&rdquo;의 결과입니다. 운동 자체가 무의미하다는 뜻이 아닙니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/42176209/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">주사(스테로이드) 정리</div>
+      <h3>스테로이드 주사의 이득과 해악 — Cochrane 체계적 고찰 (39연구, 2,492명)</h3>
+      <div class="meta">Cochrane Database Syst Rev 2017;6(6):CD009348 · 논문 번호 28602048</div>
+      <p>1개월 미만 통증은 평균 6.4점(0~10점 척도) 낮아졌지만, 이는 임상적으로 의미 있는 차이(8점)에 못 미치는 수준이었고
+         <b>1~6개월에는 차이가 없었습니다</b>. 같은 고찰에서 족저근막 파열과 주사 부위 감염이 드물게 보고되었습니다.
+         &ldquo;한 번의 선택은 가능하지만, 반복은 위험&rdquo;으로 이해하시면 됩니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/28602048/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <p class="note">효과 크기와 함께 <b>근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)</b>을 같이 보아야 합니다.
+      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 의료진의 몫입니다.</p>
+  </div>
+</div>
+
+<script>
+/* ──────────────────────────────────────────────────────────────
+   배포 경로 슬러그: /plantar-fasciitis
+   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
+   · groble.url      : 그로블 상품 주소 (비워 두면 버튼이 &lsquo;준비 중&rsquo;으로 표시)
+   · coupang[].url   : 쿠팡 파트너스 링크 (채우면 &lsquo;쿠팡에서 가격 보기 →&rsquo;가 활성화)
+   · visible         : false 로 바꾸면 해당 영역이 화면에서 사라집니다
+   ────────────────────────────────────────────────────────────── */
+var SITE_CONFIG = {
+  slug: "/plantar-fasciitis",
+  groble: {
+    url: "https://www.groble.im/products/ZrB3hC",
+    label: "안내서 보기",
+    price: "3,000원",
+    visible: true
+  },
+  coupang: [
+    {
+      id: "arch-insole",
+      name: "아치 지지 · 뒤꿈치 쿠션 기성 깔창",
+      tag: "걷기 보조",
+      desc: "발바닥 아치를 받쳐 주고 뒤꿈치 충격을 조금 덜어 주는 기성 깔창입니다. 얇고 딱딱한 신발에 넣어 씁니다.",
+      why: "깔창은 단독으로 쓰기보다 스트레칭 · 운동과 함께 쓸 때 의미가 있었고, 비싼 맞춤깔창이 기성품보다 낫다는 근거도 없었습니다. 걷는 동안 통증을 덜어 주는 보조용으로 생각하세요.",
+      url: "https://link.coupang.com/a/jyGlVy8W0O",
+      visible: true
+    },
+    {
+      id: "massage-ball",
+      name: "라크로스 마사지볼 (발바닥 이완용)",
+      tag: "발바닥 이완",
+      desc: "의자에 앉아 발바닥 밑에 두고 천천히 굴리며 발바닥과 아치 주변을 풀어 줍니다. 단단한 공보다 무르게 눌리는 공이 시작하기 편합니다.",
+      why: "손으로 발바닥을 누르기 어려운 분이 스스로 이완하는 데 씁니다. 다만 이것도 스트레칭과 운동을 대신하지는 못합니다.",
+      url: "https://link.coupang.com/a/jyGoc85Gfs",
+      visible: true
+    }
+  ],
+  adNote: "이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요."
+};
+
+/* ══════════ 판정 로직 (화면과 분리 · 전수 시험 대상) ══════════ */
+// >>>LOGIC-START
+var ANSWER_SCORES = {
+  q1: { a: 0, b: 1, c: 2 },   // 아침 첫발 통증
+  q2: { a: 0, b: 1, c: 2 },   // 지속 기간
+  q3: { a: 0, b: 1, c: 2 },   // 하루 중 통증 양상
+  q4: { a: 0, b: 1, c: 2 },   // 한 발 뒤꿈치 들기
+  q5: { a: 0, b: 1, c: 2 }    // 신경 증상(저림 · 밤 통증)
+};
+
+var PHASE_TEXT = {
+  a: "지금은 1단계 (0~6주)에 맞는 내용을 보세요",
+  b: "지금은 1단계에서 2단계로 넘어가는 구간(6~12주)입니다",
+  c: "지금은 2단계 후반 · 3단계(12주 이후) 구간입니다"
+};
+
+function computeResult(answers) {
+  var s = { morning: 0, duration: 0, pattern: 0, heel: 0, nerve: 0 };
+  var keys = ["q1", "q2", "q3", "q4", "q5"];
+  var fields = ["morning", "duration", "pattern", "heel", "nerve"];
+  for (var i = 0; i < keys.length; i++) {
+    var pick = answers[keys[i]];
+    var add = ANSWER_SCORES[keys[i]];
+    s[fields[i]] = (pick && typeof add[pick] === "number") ? add[pick] : 0;
+  }
+  s.total = s.morning + s.duration + s.pattern + s.heel;
+
+  var type;
+  if (s.nerve >= 2) {
+    type = "A";                                  // 저림 · 밤 통증이 잦음 → 병원 먼저
+  } else if (s.nerve === 1 && s.total >= 4) {
+    type = "A";                                  // 가끔 저림 + 다른 신호가 겹침 → 병원 먼저
+  } else if (s.morning === 2) {
+    type = "B";                                  // 첫발 통증이 심함 → 통증 낮추기 우선
+  } else if (s.duration <= 1) {
+    type = "B";                                  // 3개월 이내 → 통증 낮추기 우선
+  } else if (s.heel === 2 && s.pattern === 2) {
+    type = "B";                                  // 들기 힘들고 활동 후 악화 → 한 단계 낮춤
+  } else {
+    type = "C";                                  // 부하를 늘리는 단계
+  }
+
+  return {
+    type: type,
+    scores: s,
+    red: s.nerve > 0,
+    nerve: s.nerve,
+    phase: PHASE_TEXT[answers.q2] || PHASE_TEXT.a,
+    needLoadCare: (s.heel + s.pattern) >= 3
+  };
+}
+
+/* 결과 A형이거나 안전 신호가 켜져 있으면 판매 · 제휴 영역을 숨긴다 */
+function shouldHideSales(isRedFlag, resultType) {
+  return isRedFlag === true || resultType === "A";
+}
+// <<<LOGIC-END
+
+var TYPE_INFO = {
+  A: {
+    badge: "A",
+    color: "#A23F2E",
+    name: "병원 먼저 확인형",
+    desc: "저림 · 밤 통증 · 체중부하 불가처럼 다른 원인을 먼저 확인해야 하는 상태",
+    lines: [
+      "<b>오늘은 스트레칭도 잠시 미루고</b> 정형외과나 재활의학과에 먼저 가 보세요. 참고 버티는 것이 가장 나쁩니다.",
+      "가서 말할 것: <b>언제부터 아팠는지 · 아침에 심한지 · 저리거나 화끈거리는지 · 밤에도 아픈지 · 양쪽인지</b>를 그대로 말하면 됩니다.",
+      "진료 전에는 오래 서 있거나 많이 걷는 일을 줄이고, 아픈 발에 체중이 실리는 시간을 나눠 주세요.",
+      "원인을 확인하고 허락을 받은 뒤, 이 페이지의 점검을 다시 해 보시면 됩니다."
+    ],
+    warn: "발을 디디지 못할 만큼 아프거나, 붓고 열이 나거나, 발에 힘이 빠지면 그날 안에 진료를 받으세요."
+  },
+  B: {
+    badge: "B",
+    color: "#152B47",
+    name: "통증 낮추기 우선형",
+    desc: "아침 첫발이 심하거나 시작한 지 얼마 안 된 상태 — 통증을 낮추면서 움직임을 유지합니다",
+    lines: [
+      "<b>아침 첫발 전 스트레칭</b>(아래 4번)을 매일 먼저 하세요. 일어나기 전에 끝내는 것이 핵심입니다.",
+      "<b>통증 3점(10점 만점) 이하</b>에서 움직입니다. 그 이상이면 범위를 줄이는 것이지 참고 더 하는 것이 아닙니다.",
+      "딱딱한 슬리퍼 · 얇은 바닥 대신 <b>쿠션이 있는 신발</b>로 바꾸고, 서서 일하는 시간은 짧게 나눕니다.",
+      "다음 날 아침이 더 아프면 <b>그 전날 한 양이 너무 많았던 것</b>입니다. 한 단계 줄여서 다시 시작하세요."
+    ],
+    warn: "저림이 새로 생기거나 범위가 넓어지면 운동을 멈추고 안전 신호를 다시 확인하세요."
+  },
+  C: {
+    badge: "C",
+    color: "#4C6B52",
+    name: "부하 늘리기 단계",
+    desc: "아침 통증이 견딜 만하고 오래된 상태 — 조직에 부하를 넣어 버티는 힘을 만드는 단계",
+    lines: [
+      "이제 <b>점진적 부하</b>가 중심입니다. 격일로 조금씩 늘리되, 같은 무게에서 3번 편해지면 다음 단계로 갑니다.",
+      "구체적인 동작과 세트 · 횟수, 주 단위로 무엇을 늘리는지는 안내서 <b>2단계 · 3단계 실행표</b>에 그림과 함께 있습니다.",
+      "<b>운동 중 통증 3점 이하 · 다음 날 아침 악화 없음</b>이 올려도 되는 신호입니다. 하나라도 어긋나면 한 단계 낮춥니다.",
+      "12주 이후에도 한 주에 2~3회는 유지하세요. 꾸준한 부하가 재발을 막는 쪽입니다."
+    ],
+    warn: "운동 후 통증이 24시간 넘게 남거나 발바닥이 붓으면 한 단계 낮추고, 이어지면 진료를 받으세요."
+  }
+};
+
+/* ══════════ 화면 ══════════ */
+(function () {
+  var flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
+  var alertBox = document.getElementById("redAlert");
+  var salesArea = document.getElementById("salesArea");
+  var resultCard = document.getElementById("resultCard");
+  var hint = document.getElementById("hint");
+  var quiz = document.getElementById("quiz");
+  var resultType = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { reduceMotion = false; }
+
+  function scrollTo(el) {
+    if (!el || !el.scrollIntoView) return;
+    try { el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+
+  function anyFlag() {
+    var on = false;
+    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) { on = true; } }
+    return on;
+  }
+
+  function refreshSales() {
+    var hide = shouldHideSales(anyFlag(), resultType);
+    salesArea.classList.toggle("hide", hide);
+  }
+
+  function refreshFlags() {
+    for (var i = 0; i < flagBoxes.length; i++) {
+      var box = flagBoxes[i];
+      var label = box.closest ? box.closest(".flag") : null;
+      if (label) label.classList.toggle("on", box.checked);
+    }
+    var on = anyFlag();
+    var wasOn = alertBox.classList.contains("show");
+    alertBox.classList.toggle("show", on);
+    if (on) {
+      resultCard.classList.remove("show");
+      resultType = null;
+      if (!wasOn) scrollTo(alertBox);
+    }
+    refreshSales();
+  }
+
+  for (var f = 0; f < flagBoxes.length; f++) {
+    flagBoxes[f].addEventListener("change", refreshFlags);
+  }
+
+  var allRadios = document.querySelectorAll(".opt input");
+  for (var r = 0; r < allRadios.length; r++) {
+    allRadios[r].addEventListener("change", function () {
+      var group = quiz.querySelectorAll('input[name="' + this.name + '"]');
+      for (var g = 0; g < group.length; g++) {
+        var box = group[g].closest ? group[g].closest(".opt") : null;
+        if (box) box.classList.toggle("on", group[g].checked);
+      }
+    });
+  }
+
+  function readAnswers() {
+    var answers = {};
+    var keys = ["q1", "q2", "q3", "q4", "q5"];
+    for (var k = 0; k < keys.length; k++) {
+      var el = quiz.querySelector('input[name="' + keys[k] + '"]:checked');
+      if (el) answers[keys[k]] = el.value;
+    }
+    return answers;
+  }
+
+  quiz.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (anyFlag()) { scrollTo(alertBox); return; }
+    var answers = readAnswers();
+    if (!answers.q1 || !answers.q2 || !answers.q3 || !answers.q4 || !answers.q5) {
+      hint.classList.add("show");
+      return;
+    }
+    hint.classList.remove("show");
+    renderResult(computeResult(answers));
+  });
+
+  function renderResult(res) {
+    resultType = res.type;
+    var info = TYPE_INFO[res.type];
+    var badge = document.getElementById("rTypeBadge");
+    badge.textContent = info.badge;
+    badge.style.background = info.color;
+    document.getElementById("rTypeName").textContent = info.name;
+    document.getElementById("rTypeDesc").textContent = info.desc;
+    document.getElementById("resultSub").textContent = res.phase;
+    document.getElementById("rScores").innerHTML =
+      '<span class="score">아침 통증 ' + res.scores.morning + "점</span>" +
+      '<span class="score">지속 기간 ' + res.scores.duration + "점</span>" +
+      '<span class="score">뒤꿈치 들기 ' + res.scores.heel + "점</span>" +
+      '<span class="score">' + (res.red ? "신경 증상 있음" : "신경 증상 없음") + "</span>";
+    var items = [];
+    for (var i = 0; i < info.lines.length; i++) {
+      items.push("<li>" + info.lines[i] + "</li>");
+    }
+    document.getElementById("rDo").innerHTML = items.join("");
+    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 알리세요</b> · " + info.warn;
+    var nerveEl = document.getElementById("rNerve");
+    if (res.nerve === 1 && res.type !== "A") {
+      nerveEl.innerHTML = "<b>가끔 저리다고 답하셨습니다.</b> 지금은 통증 조절부터 시작하지만, " +
+        "진료를 받게 되면 &lsquo;가끔 발바닥이 저린다&rsquo;는 점을 꼭 말씀하세요. 저림이 잦아지거나 범위가 넓어지면 " +
+        "운동을 멈추고 먼저 확인하세요.";
+    } else {
+      nerveEl.innerHTML = "";
+    }
+    var fn = document.getElementById("rFunc");
+    if (res.type !== "A" && res.needLoadCare) {
+      fn.innerHTML = "<b>2주 기록을 먼저 만들면 판단이 쉬워집니다.</b> 하루에 걸은 시간과 다음 날 아침 첫발 통증을 " +
+        "같은 수첩에 적어 두세요. 늘려도 되는지, 줄여야 하는지가 숫자로 보입니다.";
+      fn.classList.add("show");
+    } else {
+      fn.classList.remove("show");
+      fn.innerHTML = "";
+    }
+    resultCard.classList.add("show");
+    refreshSales();
+    scrollTo(resultCard);
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    quiz.reset();
+    var opts = document.querySelectorAll(".opt");
+    for (var i = 0; i < opts.length; i++) { opts[i].classList.remove("on"); }
+    resultCard.classList.remove("show");
+    resultType = null;
+    refreshSales();
+    scrollTo(document.getElementById("checkCard"));
+  });
+
+  /* 판매 영역 그리기 */
+  (function renderSales() {
+    var g = SITE_CONFIG.groble;
+    var banner = document.getElementById("grobleBanner");
+    if (!g || g.visible === false) {
+      banner.style.display = "none";
+    } else {
+      document.getElementById("groblePrice").textContent = g.price || "";
+      var btn = document.getElementById("grobleBtn");
+      var soon = document.getElementById("grobleSoon");
+      if (g.url) {
+        btn.textContent = g.label || "안내서 보기";
+        btn.href = g.url;
+      } else {
+        btn.removeAttribute("href");
+        btn.style.opacity = ".55";
+        btn.style.cursor = "default";
+        btn.textContent = g.label || "안내서 보기";
+        soon.textContent = "판매 링크를 준비 중입니다.";
+      }
+    }
+
+    var list = document.getElementById("itemList");
+    var items = [];
+    for (var i = 0; i < (SITE_CONFIG.coupang || []).length; i++) {
+      if (SITE_CONFIG.coupang[i].visible !== false) items.push(SITE_CONFIG.coupang[i]);
+    }
+    if (!items.length) {
+      document.getElementById("adNote").style.display = "none";
+    }
+    var html = "";
+    for (var j = 0; j < items.length; j++) {
+      var it = items[j];
+      var link = it.url
+        ? '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>'
+        : '<a class="go wait">판매 링크 준비 중</a>';
+      html += '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
+        "<p>" + it.desc + "</p>" +
+        '<div class="why"><b style="color:#152B47">왜 추천하나요</b> · ' + it.why + "</div>" +
+        link + "</div>";
+    }
+    list.innerHTML = html;
+    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
+  })();
+
+  /* 근거 모달 */
+  var modal = document.getElementById("evidenceModal");
+  var lastFocus = null;
+  document.getElementById("openEvidence").addEventListener("click", function () {
+    lastFocus = this;
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeModal() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById("closeEvidence").addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
