@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>허벅지 뒤가 아플 때 — 햄스트링 좌상 자가 점검 | 다정한 하루</title>
+<meta name="description" content="허벅지 뒤 햄스트링이 찢어지듯 아프거나 앉았다 일어날 때 당기는 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해도 되는 동작 하나를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다." />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="현직 물리치료사" />
+<meta name="theme-color" content="#152B47" />
+<link rel="canonical" href="https://roms1204-coder.github.io/hamstring/" />
+<meta name="google-adsense-account" content="ca-pub-7978295697158447" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
+<meta property="og:type" content="article" />
+<meta property="og:title" content="허벅지 뒤가 아플 때 — 햄스트링 좌상 5문항 자가 점검" />
+<meta property="og:description" content="찢어진 허벅지 뒤 근육, 쉬기만 하면 더 오래 갑니다. 5문항으로 지금 상태와 오늘 할 동작 하나를 확인하세요." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://roms1204-coder.github.io/hamstring/" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --ivory:#FBF8F3; --cream:#F3EBDD; --sand:#E3D5C2; --navy:#152B47; --navy-soft:#3D5473;
+    --terra:#B65C43; --terra-soft:#E8C6B4; --green:#4C6B52; --green-soft:#DDE5DB;
+    --red:#A23F2E; --red-soft:#F2D9D1; --ink:#33332F; --ink-soft:#5A5A54; --white:#fff;
+    --radius:16px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    --ease-soft:cubic-bezier(.4,0,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--ivory); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:16px; line-height:1.72;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
+  a{color:var(--terra)}
+  ::selection{background:var(--terra-soft); color:var(--navy)}
+
+  /* ── 머리글 ── */
+  header.site{padding:22px 0 6px}
+  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
+  .brand span{font-size:13px; color:var(--navy-soft)}
+  .brand .dot{color:var(--sand)}
+
+  /* ── 히어로 ── */
+  .hero{padding:26px 0 6px}
+  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
+  h1{font-size:30px; line-height:1.34; color:var(--navy); margin:10px 0 12px; letter-spacing:-.025em}
+  h1 em{font-style:normal; color:var(--terra)}
+  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 18px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
+        border-radius:999px; padding:6px 13px; transition:border-color .3s var(--ease), color .3s var(--ease)}
+  .chip:hover{border-color:var(--terra-soft); color:var(--navy)}
+
+  /* ── 카드 ── */
+  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
+               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(21,43,71,.03)}
+  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em}
+  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
+          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
+          vertical-align:2px; font-weight:700}
+  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
+
+  /* ── 안전 신호 ── */
+  .flags{display:grid; gap:10px}
+  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
+        padding:13px 14px; background:var(--ivory); cursor:pointer;
+        transition:border-color .28s var(--ease), background .28s var(--ease), transform .28s var(--ease-out)}
+  .flag:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
+              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer;
+              transition:background .2s var(--ease), border-color .2s var(--ease)}
+  .flag input:checked{background:var(--red); border-color:var(--red)}
+  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
+              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .flag.on{background:var(--red-soft); border-color:#DFB5A7}
+  .flag .txt{font-size:14.5px; line-height:1.58}
+  .flag .txt b{color:var(--navy); font-weight:600}
+  .flag .txt small{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+
+  /* ── 경고 패널 ── */
+  .alert{display:none; border:1px solid #DFB5A7; background:var(--red-soft); border-radius:var(--radius);
+         padding:20px; margin:16px 0}
+  .alert.show{display:block; animation:rise .5s var(--ease-out) both}
+  .alert h2{color:var(--red); margin-bottom:8px}
+  .alert h2 .num{background:var(--red)}
+  .alert p{font-size:15px; margin:0 0 10px}
+  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
+  .alert li{margin:4px 0}
+  .alert .urgent{font-weight:700; color:var(--red)}
+
+  /* ── 문항 ── */
+  .q{padding:16px 0; border-bottom:1px solid #F0E7DA}
+  .q:last-of-type{border-bottom:0}
+  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
+  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
+  .opts{display:grid; gap:8px}
+  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
+       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer;
+       transition:border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease-out)}
+  .opt:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
+             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative;
+             transition:border-width .18s var(--ease), border-color .18s var(--ease)}
+  .opt input:checked{border-color:var(--terra); border-width:5.5px}
+  .opt.on{border-color:var(--terra); background:#fff}
+
+  /* ── 버튼 ── */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
+       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
+       text-decoration:none; transition:transform .22s var(--ease-out), filter .25s var(--ease), box-shadow .25s var(--ease)}
+  .btn:hover{filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 6px 16px rgba(21,43,71,.14)}
+  .btn:active{transform:translateY(0) scale(.995); box-shadow:none}
+  .btn:focus-visible{outline:2.5px solid var(--terra); outline-offset:3px}
+  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand); box-shadow:none}
+  .btn.secondary:hover{filter:none; border-color:var(--terra-soft); box-shadow:0 4px 12px rgba(21,43,71,.07)}
+  .btn.terra{background:var(--terra)}
+  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
+  .hint.show{display:block; animation:rise .3s var(--ease-out) both}
+
+  /* ── 결과 ── */
+  .result{display:none}
+  .result.show{display:block; animation:rise .55s var(--ease-out) both}
+  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
+                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto;
+                transition:background .4s var(--ease)}
+  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
+  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
+  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
+  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
+  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
+  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
+  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
+           padding:12px 14px; font-size:14px; margin:6px 0 0}
+  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
+  .callout:empty{display:none}
+  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
+             padding:12px 14px; margin-top:12px}
+  .func-note.show{display:block; animation:rise .45s var(--ease-out) both}
+
+  /* ── 맛보기 동작 ── */
+  .ex{display:grid; gap:14px}
+  .ex .figure{margin:0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
+  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
+  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
+  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
+       border-radius:50%; background:var(--terra-soft); color:#7C3E28; font-size:12px; font-weight:700;
+       display:flex; align-items:center; justify-content:center}
+  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
+  .caution{font-size:13.5px; color:var(--ink-soft); margin-top:9px}
+  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px;
+          color:var(--ink-soft); background:var(--ivory)}
+  .locked b{color:var(--navy)}
+
+  /* ── 판매 영역 ── */
+  .sales{display:block}
+  .sales.hide{display:none}
+  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
+  .banner .kicker{font-size:12.5px; color:#A9BDD4; letter-spacing:.04em; margin-bottom:6px}
+  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.38; letter-spacing:-.01em}
+  .banner p{margin:0 0 14px; font-size:14px; color:#DAE2EB}
+  .banner .price{font-weight:800; color:#fff}
+  .banner .btn{background:var(--terra)}
+  .banner .soon{font-size:12.5px; color:#A9BDD4; margin-top:10px}
+  .items{display:grid; gap:12px; margin:14px 0 6px}
+  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px;
+        transition:border-color .3s var(--ease), transform .3s var(--ease-out), box-shadow .3s var(--ease)}
+  .item:hover{border-color:var(--terra-soft); transform:translateY(-2px); box-shadow:0 8px 20px rgba(21,43,71,.06)}
+  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
+  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
+  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
+             padding:3px 9px; white-space:nowrap}
+  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
+  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
+  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
+             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
+  .item a.go:hover{border-bottom-color:var(--terra)}
+  .item a.go.wait{opacity:.55; cursor:default; border-bottom-color:var(--sand)}
+  .ad-note{font-size:12px; color:#8B8378; margin:10px 0 0}
+
+  /* ── 근거 ── */
+  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
+
+  /* ── 모달 ── */
+  .modal{position:fixed; inset:0; background:rgba(20,28,40,.55); display:none; z-index:50;
+         padding:16px; overflow-y:auto; opacity:0; transition:opacity .32s var(--ease)}
+  .modal.open{display:block; opacity:1}
+  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
+                padding:22px 20px 26px; position:relative;
+                transform:translateY(14px) scale(.99); opacity:0;
+                transition:transform .42s var(--ease-out), opacity .42s var(--ease-out)}
+  .modal.open .sheet{transform:none; opacity:1}
+  .modal h2{font-size:19px; margin-bottom:4px}
+  .modal .sub{margin-bottom:16px}
+  .paper{border-bottom:1px solid #EFE5D7; padding:14px 0}
+  .paper:last-of-type{border-bottom:0}
+  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
+  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
+  .paper .meta{font-size:12.5px; color:#8B8378; margin-bottom:7px}
+  .paper p{font-size:14px; margin:0 0 8px}
+  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
+  .paper a:hover{border-bottom-color:var(--terra)}
+  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
+         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer;
+         line-height:1; transition:transform .25s var(--ease-out), border-color .25s var(--ease)}
+  .close:hover{transform:rotate(90deg); border-color:var(--terra-soft)}
+  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
+
+  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8B8378}
+  footer.site strong{color:var(--navy)}
+  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
+              color:#5A5A54; margin:16px 0 0}
+
+  @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .ex{grid-template-columns:1fr 1fr; align-items:start}
+    .items{grid-template-columns:1fr 1fr}
+    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
+    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
+    .banner .txt{flex:1}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important; animation-delay:0ms !important;
+      transition-duration:.001ms !important; transition-delay:0ms !important}
+    .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
+    .modal .sheet{transform:none; opacity:1}
+  }
+
+  /* ── 해부 도해 카드 ── */
+  .anat{display:grid; grid-template-columns:1fr; gap:14px; align-items:start}
+  .anat figure{margin:0 auto; max-width:190px; width:100%}
+  .anat figure img{width:100%; height:auto; display:block; border-radius:10px; background:var(--white)}
+  .anat h2{margin-bottom:8px}
+  .anat p{font-size:14.5px; margin:0 0 9px; color:var(--ink)}
+  .anat p:last-child{margin-bottom:0}
+  .anat .small{font-size:12.5px; color:var(--ink-soft)}
+  @media (min-width:560px){
+    .anat{grid-template-columns:132px 1fr; gap:20px; align-items:center}
+    .anat figure{max-width:none; margin:0}
+  }
+
+  /* ── 해부 도해 카드 ── */
+  .anat{display:grid; grid-template-columns:1fr; gap:14px; align-items:start}
+  .anat figure{margin:0 auto; max-width:340px; width:100%}
+  .anat figure img{width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--sand); background:#fff}
+  .anat h2{margin-bottom:8px}
+  .anat p{font-size:14.5px; margin:0 0 9px; color:var(--ink)}
+  .anat p:last-child{margin-bottom:0}
+  .anat .small{font-size:12.5px; color:var(--ink-soft)}
+  .qfig{margin:10px 0 10px; max-width:330px}
+  .qfig img{width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--sand); background:#fff}
+  .qfig figcaption{font-size:12px; color:var(--ink-soft); margin-top:5px; line-height:1.5}
+  @media (min-width:560px){
+    .anat{grid-template-columns:300px 1fr; gap:22px; align-items:center}
+    .anat figure{max-width:none; margin:0}
+    .qfig{max-width:380px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand">
+      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
+    </div>
+  </header>
+
+  <!-- 안전 신호 안내 (하나라도 해당하면 노출) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
+    <p>아래 항목 중 하나라도 해당한다면 <b>오늘은 운동을 미루고</b> 정형외과나 재활의학과에 먼저 가 보세요.
+       같은 &lsquo;허벅지 뒤 통증&rsquo;이라도 원인이 다르면 해야 할 일이 정반대가 됩니다.</p>
+    <ul>
+      <li>다치던 순간 <b>&ldquo;뚝&rdquo; 소리</b>·찢어지는 느낌이 있었고, 그 뒤 <b>한 발로 체중을 못 싣거나</b> 걷기 힘들다.</li>
+      <li>허벅지 뒤에 <b>넓게 멍들었거나</b> 단단한 뭉침·큰 부종이 만져진다.</li>
+      <li>엉덩이뼈(<b>좌골결절</b>) 부분이 심하게 아프고 멍이 번지며 앉기 힘들다.</li>
+      <li>허리에서 엉덩이·허벅지 뒤·종아리로 <b>저리거나 감각이 둔하고</b> 발에 힘이 빠진다.</li>
+      <li>소변이나 대변을 참기 어렵다면 <b>지금 즉시 응급실</b>로 가세요. <b>양쪽 다리가 저리고 힘이 빠질 때</b>도 응급입니다.</li>
+      <li>부위가 <b>빨갛고 뜨겁고 부었거나</b> 열이 나고, 밤에 가만히 있어도 잠을 깰 만큼 아프다.</li>
+    </ul>
+    <p class="urgent">넓은 멍·부종과 함께 걷기 힘들거나, 허리에서 다리로 저림·힘이 빠짐이 있으면 그날 안에 진료를 받으세요.</p>
+    <p style="margin-bottom:0">병원에서 원인을 확인하고 허락을 받은 뒤, 아래 점검과 운동을 다시 시작하시면 됩니다.</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">햄스트링 좌상 · 허벅지 뒤 통증</div>
+    <h1>허벅지 뒤가 찢어졌을 때,<br /><em>쉬기만 하면 더 오래 갑니다</em></h1>
+    <p class="lead">뛰다가·공 차다가 허벅지 뒤가 당기거나 찢어지는 느낌이었던 분을 위한 5문항 점검입니다.
+       지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘 바로 해 볼 동작 하나를 시작하세요.</p>
+    <div class="chips">
+      <span class="chip">5문항 점검 · 3분</span>
+      <span class="chip">유형별 우선순위</span>
+      <span class="chip">안전 신호 6가지</span>
+      <span class="chip">무료 · 로그인 불필요</span>
+    </div>
+  </section>
+
+  <!-- 0. 왜 아픈가 -->
+  <section class="card">
+    <div class="anat">
+      <figure>
+        <img src="./assets/hamstring-anatomy.png" alt="뒤에서 본 허벅지 해부 도해. 좌골결절, 반건양근·반막양근(무릎 안쪽), 대퇴이두근(무릎 바깥쪽), 흔한 손상 부위인 근육-힘줄 이행부가 주황색으로 표시됨" width="1280" height="1152" loading="lazy" />
+      </figure>
+      <div>
+        <h2>아픈 곳은 뼈가 아니라 &lsquo;허벅지 뒤 가운데, 근육과 힘줄이 만나는 자리&rsquo;입니다</h2>
+        <p>허벅지 뒤를 지나는 <b>반건양근·반막양근(무릎 안쪽)</b>과 <b>대퇴이두근(무릎 바깥쪽)</b>을 합쳐 <b>햄스트링</b>이라고 합니다. 이 중 <b>대퇴이두근 긴갈래</b>가 좌상의 79~84%를 차지하고, 그림의 <b>주황색(근육-힘줄 이행부)</b>이 가장 흔히 다치는 자리입니다. 허벅지 뒤, 엉덩이 주름 바로 아래에서 무릎 뒤 사이의 중간쯤입니다.</p>
+        <p><b>쉬기만 하면 근육은 더 약해집니다.</b> 길게 늘인 채 천천히 힘을 쓰는 힘이 근육의 길이와 힘을 되돌리는 가장 확실한 자극입니다.</p>
+        <p class="small">※ 화면 오른쪽(바깥쪽)이 대퇴이두근, 왼쪽(안쪽)이 반건양근·반막양근입니다. 흔히 ‘허벅지 뒤 근육 찢어짐’이라고 부르는 상태이며, 대부분 근육 섬유가 부분적으로 찢어지는 좌상입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2><span class="num">1</span>먼저 안전 신호를 확인해 주세요</h2>
+    <p class="sub">아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 운동을 멈추고 병원에 먼저 가는 편이 안전합니다.</p>
+    <div class="flags" id="flags">
+      <label class="flag"><input type="checkbox" data-flag="1" />
+        <span class="txt"><b>다치던 순간 &ldquo;뚝&rdquo; 소리·찢어지는 느낌, 한 발로 체중을 못 싣는다</b>
+          <small>큰 근육 파열·근위 힘줄 견열(엉덩이 뼈에서 힘줄이 뼈째 떨어져 나감)을 확인해야 합니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="2" />
+        <span class="txt"><b>허벅지 뒤에 넓게 멍들었거나 단단한 뭉침·큰 부종이 만져진다</b>
+          <small>큰 파열·혈종일 수 있습니다 · 멍든 곳은 누르거나 굴리지 마세요</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="3" />
+        <span class="txt"><b>엉덩이뼈(좌골결절) 부분이 심하게 아프고 멍이 번지며 앉기 힘들다</b>
+          <small>근위 힘줄 견열·근위 힘줄병증을 확인해야 합니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="4" />
+        <span class="txt"><b>허리에서 엉덩이·허벅지 뒤·종아리로 저리거나 감각이 둔하고 발에 힘이 빠진다</b>
+          <small>허리 신경(좌골신경) 문제일 수 있습니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="5" />
+        <span class="txt"><b>부위가 빨갛고 뜨겁고 부었거나 열이 난다 · 밤에 가만히 있어도 잠을 깬다</b>
+          <small>감염이나 다른 원인을 확인해야 합니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="6" />
+        <span class="txt"><b>최근 항생제(플루오로퀴놀론계) 복용 뒤 생겼거나 양쪽 허벅지·다른 근육도 함께 아프다</b>
+          <small>약물 관련 근육·힘줄 문제일 수 있습니다</small></span></label>
+    </div>
+  </section>
+
+  <!-- 2. 5문항 -->
+  <section class="card" id="checkCard">
+    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <p class="sub">오늘 내 허벅지에 가장 가까운 답을 하나씩 골라 주세요. 2번·3번은 점수보다 해당 여부가 중요합니다.</p>
+    <form id="quiz" novalidate>
+      <div class="q">
+        <div class="qt"><span class="n">1</span><span>어떻게 아프게 됐나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="a" /><span>2주 이내 — 뛰다·공 차다 갑자기 아팠다(걸을 수는 있다)</span></label>
+          <label class="opt"><input type="radio" name="q1" value="b" /><span>몇 주 지났고 지금은 당기거나 힘이 덜 들어간다</span></label>
+          <label class="opt"><input type="radio" name="q1" value="c" /><span>한 달 넘게 서서히 또는 계속 아프다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">2</span><span>허벅지 뒤에 멍이나 부종이 있나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="a" /><span>없다</span></label>
+          <label class="opt"><input type="radio" name="q2" value="b" /><span>약간 붉거나 작은 멍이 있다</span></label>
+          <label class="opt"><input type="radio" name="q2" value="c" /><span>넓게 멍들었거나 단단히 붓고 뭉친 곳이 있다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">3</span><span>허리나 다리 아래로 저리거나 힘이 빠지나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="a" /><span>아니다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="b" /><span>가끔 저리거나 다리가 무거울 때가 있다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="c" /><span>자주 저리고 감각이 둔하거나 발에 힘이 빠진다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">4</span><span>앉아서 무릎을 펴거나 허리를 숙여 허벅지를 늘리면 어디가 아픈가요?</span></div>
+        <figure class="qfig">
+          <img src="./assets/hamstring-anatomy.png" alt="허벅지 뒤 해부 그림: 좌골결절, 반건양근·반막양근(안쪽), 대퇴이두근(바깥쪽), 흔한 손상 부위(근육-힘줄 이행부)" width="1280" height="1152" loading="lazy" />
+          <figcaption>그림 참고 — 허벅지 뒤 가운데(대퇴이두근·근육-힘줄 이행부) / 엉덩이 아래 깊은 곳(좌골결절)</figcaption>
+        </figure>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="a" /><span>허벅지 뒤 가운데가 당기고 아프다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="b" /><span>엉덩이 아래 깊은 곳(앉을 때 닿는 엉덩이 뼈 근처)이 아프다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="c" /><span>허벅지가 아닌 다른 곳이 아프거나 통증이 거의 없다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">5</span><span>지금 걷기·계단은?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="a" /><span>거의 불편 없이 가능</span></label>
+          <label class="opt"><input type="radio" name="q5" value="b" /><span>가능하지만 절뚝이거나 아프다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="c" /><span>한 발로 체중을 싣기 힘들다</span></label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <button type="submit" class="btn" id="checkBtn">내 유형 확인하기</button>
+        <p class="hint" id="hint">아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2><span class="num">3</span>지금 나에게 맞는 순서</h2>
+    <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">B</div>
+      <div class="name"><span id="rTypeName">보호·조절 단계</span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="callout" id="rNerve"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div style="margin-top:18px">
+      <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
+    </div>
+  </section>
+
+  <!-- 4. 무료 맛보기: 한 동작만 -->
+  <section class="card" id="exCard">
+    <h2><span class="num">4</span>오늘 바로 해 볼 동작 하나</h2>
+    <p class="sub">바닥에 누워 <b>무릎을 천천히 펴는 동작</b>입니다. 통증이 오기 직전에서 멈추는 것이 규칙입니다.</p>
+    <div class="ex">
+      <figure class="figure">
+        <img src="./assets/ex-extender.png" alt="바닥에 등을 대고 누워 한쪽 허벅지를 두 손으로 잡고 90도로 든 채, 무릎을 천천히 펴는 동작을 보여주는 그림" width="1234" height="616" />
+        <figcaption>그림은 <b>무릎을 천천히 펴는 순간</b>입니다. 발목은 힘을 빼고 발끝을 살짝 아래로 편안하게 둡니다.</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">
+          <li>바닥에 <b>등을 대고 누워</b> 숨을 고릅니다. 다친 쪽 무릎을 굽혀 발바닥을 바닥에 둡니다.</li>
+          <li>다친 쪽 <b>허벅지를 두 손으로 감싸</b> 허벅지가 바닥과 수직(90°)이 되게 듭니다.</li>
+          <li>숨을 내쉬며 <b>무릎을 아주 천천히 폅니다.</b> 허벅지 뒤가 당기기 시작해 통증이 되기 직전에서 멈춥니다.</li>
+          <li><b>1~2초 머문 뒤</b>, 천천히 무릎을 굽혀 처음 자리로 돌아옵니다.</li>
+          <li>반대쪽 다리로도 같은 동작을 합니다. 다친 쪽은 &lsquo;통증이 없는 범위&rsquo;가 기준입니다.</li>
+          <li>허벅지를 잡은 손으로 도와주세요. 엉덩이가 바닥에서 들리면 허리를 너무 굽힌 것입니다.</li>
+        </ol>
+        <div class="dose"><b>얼마나</b> · 하루 2번 · 3세트 × 12회 · 처음엔 통증이 느껴지기 직전 범위까지</div>
+        <p class="caution">처음에는 <b>통증이 느껴지기 직전 범위</b>까지만 하세요. 동작이 익숙해진 뒤에는 <b>통증 4 이하</b>의 불편함은 괜찮지만, 다음 날 아침 통증이 더 심해지면 범위·횟수를 20% 줄이세요. <b>5점 이상</b>이거나 다음 날 아침이 더 아프면 그 운동을 멈추세요.
+          엉덩이 아래 깊은 곳(앉을 때 바닥에 닿는 뼈 부위)이 찌릿하면 이 동작을 멈추고 진료를 받아 보세요.</p>
+      </div>
+    </div>
+    <div class="locked">
+      이 한 동작만으로는 부족합니다. <b>브릿지(엉덩이 들기)</b>, <b>Diver</b>, <b>Glider</b>, <b>노르딕 컬</b>까지 4단계,
+      <b>8주 진행표</b>, <b>달리기 복귀 3단계</b>, 통증 기록표는 홈케어 안내서(PDF)에 그림과 함께 담았습니다.
+      언제 무엇을 얼마나 올리는지, 다음 날 아침 더 아프면 어떻게 줄이는지까지 들어 있습니다.
+    </div>
+  </section>
+
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  <div class="sales" id="salesArea">
+    <div class="banner" id="grobleBanner">
+      <div class="txt">
+        <div class="kicker">홈케어 안내서 · PDF 14쪽</div>
+        <h3>허벅지 뒤 햄스트링 좌상, 8주 홈케어</h3>
+        <p>5문항 점검의 유형별 실행표, 1주 차부터 8주 차까지 그 주에 더하는 동작, 그림으로 보는 운동 다섯 가지,
+           달리기 복귀 3단계, 안전 신호 체크리스트까지
+           <span class="price" id="groblePrice">3,000원</span></p>
+      </div>
+      <div>
+        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+        <div class="soon" id="grobleSoon"></div>
+      </div>
+    </div>
+
+    <h2 style="margin:26px 0 4px; font-size:17px">홈케어에 도움이 되는 준비물</h2>
+    <p class="sub" style="margin-bottom:4px">집에서 바로 쓸 수 있는 것만 골랐습니다. 비싼 것보다 꾸준히 쓰는 것이 낫습니다.</p>
+    <div class="items" id="itemList"></div>
+    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
+  </div>
+
+  <!-- 근거 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
+      근거 논문 보기
+    </button>
+  </div>
+
+  <div class="disclaimer">
+    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
+    같은 허벅지 뒤 통증이라도 원인이 다르면 해야 할 일이 달라지므로, 원인 확인과 판단은 의료진의 몫입니다.
+    갑자기 &ldquo;뚝&rdquo; 소리와 함께 걷기 힘들거나, 허벅지 뒤에 넓게 멍이 들고 붓거나, 다리가 저리고 힘이 빠지면 운동을 멈추고 진료를 받으세요.
+    임신 중이거나, 출혈성 질환·항응고제를 복용 중이거나, 최근 허벅지·고관절 수술을 받으셨다면 시작 전에 병원에 확인해 주세요.
+  </div>
+
+  <footer class="site">
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">자가체크 도구</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">문의</a></nav>
+    <strong>다정한 하루</strong> · 물리치료사 미캔러<br />
+    햄스트링 좌상 홈케어 안내 · 참고용 정보<br />
+    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </footer>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">어려운 말은 일상어로 풀었습니다. 숫자와 논문 번호는 여기에만 모아 두었으니, 필요할 때 원문을 확인하세요.</p>
+
+    <div class="paper">
+      <div class="kind">가장 최근의 임상지침</div>
+      <h3>햄스트링 좌상 — 임상진료지침 2022</h3>
+      <div class="meta">J Orthop Sports Phys Ther 2022;52(3):CPG1–CPG44 · 논문 번호 35164536 · DOI 10.2519/jospt.2022.0301</div>
+      <p>미국정형외과·스포츠물리치료학회(APTA)가 선수들의 햄스트링 좌상에 대해 낸 지침입니다.
+         <b>진단은 활동 중 갑작스러운 허벅지 뒤 통증 + 늘이거나 힘을 줄 때 재현 + 촉진 압통 + 기능 상실</b>로 합니다.
+         검사는 무릎 굽힘 근력, 엉덩이를 90° 굴곡한 상태에서의 <b>무릎 신전 결손(능동 무릎 신전 검사, AKE)</b>,
+         압통 범위와 좌골결절까지의 거리, 보행·달리기·스프린트 기록을 포함합니다.
+         <b>중재는 다친 뒤 가능한 한 빨리, 통증이 허락하는 범위에서 길게 늘여 주는 신장성 운동을 포함한 점진적 부하(6~12회, 주 2~3회)</b>와
+         점진적 달리기·민첩성·몸통 안정화 운동입니다. 예방에는 <b>노르딕 햄스트링 운동</b>을 포함하라고 권합니다.
+         AKE 결손이 클수록 재활 기간이 길었습니다(15° 미만 25.9일, 16~25° 30.7일, 26~35° 75.0일).</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/35164536/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">임상 개념 정리</div>
+      <h3>햄스트링 좌상 재활 — 검사와 부하 진행의 실제</h3>
+      <div class="meta">J Athl Train 2022;57(2):125–135 · 논문 번호 35201301 · PMCID PMC8876884</div>
+      <p>가장 흔한 원인은 <b>전력질주 말기의 강한 신장</b>, 그다음이 공차기 같은 강한 늘이기이며, <b>대퇴이두근 긴갈래</b>가 가장 자주 다칩니다.
+         이전에 같은 부상을 당한 사람은 재발 위험이 <b>2.7배</b> 높습니다. 촉진은 엎드려 무릎을 편 자세에서 가장 아픈 곳과 범위를 보고,
+         앉아서 무릎을 펴는 각도(AKE)를 건강한 쪽과 비교합니다.
+         재활에서는 <b>통증 4 이하의 운동을 허용</b>하고, ‘천천히 미끄러지듯 늘여 주는’ 양측 운동에서 시작해 가동 범위가 편해지면 한쪽 → 노르딕으로 진행합니다.
+         엉덩이 펴기(브릿지 → 45° 엉덩이 펴기 → 루마니안 데드리프트)도 함께 합니다.
+         혈소판 풍부 혈장(PRP) 주사는 복귀 시간·재발을 줄이지 못했고, 도수치료는 근거가 아직 제한적입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/35201301/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">재활 프로토콜 비교 정리 (9개 무작위 연구)</div>
+      <h3>어떤 재활 방법이 복귀를 앞당기고 재발을 줄이는가</h3>
+      <div class="meta">J Bodyw Mov Ther 2025;44:820–832 · 논문 번호 40954668</div>
+      <p>햄스트링 좌상 재활을 다룬 9개 무작위 연구를 모았습니다. <b>길게 늘여 주는 L-protocol(Extender·Diver·Glider)이
+         기존 재활보다 복귀까지 평균 4.39일 짧았고(95% 신뢰구간 −5.67~−3.11), 재발 지표도 유의하게 낮췄습니다.</b>
+         통증 없는 재활(스트레칭+신장성 운동)이 냉요법보다 우수했습니다. 다만 연구 수가 적고 남성 위주이며 프로토콜이 달라,
+         모든 사람에게 그대로 적용할 수는 없습니다. 좌상의 재발률은 12~31%로 보고됩니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40954668/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">L-protocol 원 연구 (프로 축구·스프린터)</div>
+      <h3>L-protocol vs 기존 재활 — 복귀까지 걸린 날</h3>
+      <div class="meta">Br J Sports Med 2013;47(15):953–959 (논문 번호 23536466) · Br J Sports Med 2014;48(7):532–539 (논문 번호 24620041)</div>
+      <p>축구 선수 75명: L-protocol <b>28일</b> vs 기존 <b>51일</b>. 스프린터·점퍼 56명: <b>49일 vs 86일</b>로 L-protocol이 더 빨랐습니다.
+         공차기·스트레칭처럼 강하게 늘어날 때 다치는 ‘신장형’은 43일 vs 74일, 질주형은 23일 vs 41일이었습니다.
+         재발은 기존 재활군에서만 1건·2건이었습니다. 이 프로토콜은 <b>통증이 유발되지 않는 범위에서</b> 진행합니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/23536466/" target="_blank" rel="noopener nofollow">축구 연구</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/24620041/" target="_blank" rel="noopener nofollow">스프린터·점퍼 연구</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">노르딕 햄스트링 운동 메타분석</div>
+      <h3>노르딕 운동을 포함하면 햄스트링 부상이 절반으로</h3>
+      <div class="meta">Br J Sports Med 2019;53(21):1362–1370 · 논문 번호 30808663</div>
+      <p>운동선수 8,459명을 포함한 15개 연구를 모았습니다. 노르딕 햄스트링 운동을 포함한 예방 프로그램은
+         <b>햄스트링 부상 위험을 0.49배(95% 신뢰구간 0.32~0.74)로 낮췄습니다.</b> 무작위 연구 8편만 봐도 0.52(0.32~0.85)로 같았습니다.
+         다친 뒤에도 근육 섬유 길이와 신장성 근력을 되돌리는 핵심 단계로 쓰입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/30808663/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">신장성 훈련이 근육 구조에 미치는 영향 (10개 무작위 연구)</div>
+      <h3>천천히 늘여 주는 운동은 근육의 길이와 힘을 바꾼다</h3>
+      <div class="meta">J Athl Train 2020;55(5):501–514 · 논문 번호 32216654</div>
+      <p>건강한 성인을 대상으로 한 10개 연구를 모았습니다. 신장성 훈련은 대퇴이두근 긴갈래의
+         <b>근섬유 길이를 +1.97mm(95% 신뢰구간 1.48~2.46) 늘리고</b>, 근육 두께(+0.10)와 깃각(−2.36°)을 바꾸었으며,
+         신장성 근력은 동심성 훈련보다 크게(SMD 1.06), 평소 활동보다 크게(SMD 2.72) 향상되었습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/32216654/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <p class="note">효과 크기와 함께 <b>근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)</b>을 같이 보아야 합니다.
+      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 의료진의 몫입니다.</p>
+  </div>
+</div>
+
+<script>
+/* ──────────────────────────────────────────────────────────────
+   배포 경로 슬러그: /hamstring
+   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
+   · groble.url      : 그로블 상품 주소 (비워 두면 버튼이 '준비 중'으로 표시)
+   · coupang[].url   : 쿠팡 파트너스 링크 (채우면 '쿠팡에서 가격 보기 →'가 활성화)
+   · visible         : false 로 바꾸면 해당 영역이 화면에서 사라집니다
+   ────────────────────────────────────────────────────────────── */
+var SITE_CONFIG = {
+  slug: "/hamstring",
+  groble: {
+    url: "https://www.groble.im/products/QZ4CnF",
+    label: "안내서 보기",
+    price: "3,000원",
+    visible: true
+  },
+  coupang: [
+    {
+      id: "foam-roller",
+      name: "폼롤러 (허벅지·엉덩이 근육 이완용)",
+      tag: "운동 준비",
+      desc: "운동 전후 허벅지 뒤·엉덩이 근육 밑에 두고 천천히 굴려 뻣뻣함을 덜어 줍니다.",
+      why: "근육이 뻣뻣하면 무릎을 펴는 동작이 더 힘들고 통증이 커집니다. 통통한 근육 위주로 1~2분만 — 다친 자리·멍든 곳은 절대 직접 굴리지 마세요.",
+      url: "https://link.coupang.com/a/jzr3cX10Ca",
+      visible: true
+    },
+    {
+      id: "resistance-band",
+      name: "탄력 저항 밴드 (가벼운 강도 롱 밴드)",
+      tag: "단계별 힘 기르기",
+      desc: "브릿지·Diver에 무게를 더하거나, 노르딕 컬에서 발목을 고정할 때 씁니다.",
+      why: "무게는 ‘다음 날 아침 더 아프지 않은 가장 무거운 쪽’으로 정합니다. 가벼운 강도 1개면 충분하고 10~20%씩만 늘리세요.",
+      url: "https://link.coupang.com/a/juvnzsT6B2",
+      visible: true
+    }
+  ],
+  adNote: "이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요."
+};
+
+/* ══════════ 판정 로직 (화면과 분리 · 전수 시험 대상) ══════════ */
+// >>>LOGIC-START
+var ANSWER_SCORES = {
+  q1: { a: 2, b: 1, c: 0 },   // 시작: 2주 이내 급성 / 몇 주 지남 / 한 달 이상
+  q2: { a: 0, b: 1, c: 2 },   // 멍·부종: 없음 / 약간 / 넓은 멍·부종
+  q3: { a: 0, b: 1, c: 2 },   // 저림: 없음 / 가끔 / 자주·힘 빠짐
+  q4: { a: 0, b: 1, c: 2 },   // 늘릴 때 아픈 곳: 허벅지 뒤 가운데 / 엉덩이 아래 / 다른 곳
+  q5: { a: 0, b: 1, c: 2 }    // 걷기: 편함 / 절뚝 / 체중 싣기 힘듦
+};
+
+var PHASE_TEXT = {
+  a: "지금은 1단계(1주 차 · 보호와 통증 조절)부터 시작하시면 됩니다",
+  b: "지금은 2단계(2~4주 차 · 천천히 늘려 주기) 구간입니다",
+  c: "지금은 3단계 이후(5~8주 차 · Glider·노르딕으로 넘어가는) 구간입니다"
+};
+
+function computeResult(answers) {
+  var s = { onset: 0, bruise: 0, nerve: 0, stretch: 0, func: 0 };
+  var keys = ["q1", "q2", "q3", "q4", "q5"];
+  var fields = ["onset", "bruise", "nerve", "stretch", "func"];
+  for (var i = 0; i < keys.length; i++) {
+    var pick = answers[keys[i]];
+    var add = ANSWER_SCORES[keys[i]];
+    s[fields[i]] = (pick && typeof add[pick] === "number") ? add[pick] : 0;
+  }
+  s.total = s.onset + s.bruise + s.nerve + s.stretch + s.func;
+
+  var red = (s.bruise === 2) || (s.nerve === 2) ||
+            (s.onset === 2 && s.func === 2) ||
+            (s.onset === 2 && s.stretch === 1);
+
+  var type;
+  if (red) {
+    type = "A";                                   // 안전 신호 → 병원 먼저
+  } else if (s.onset >= 1 || s.func >= 1 || s.bruise === 1 || s.nerve === 1 || s.stretch === 1) {
+    type = "B";                                   // 보호·조절 단계
+  } else {
+    type = "C";                                   // 점진 부하 단계
+  }
+
+  return {
+    type: type,
+    scores: s,
+    red: red,
+    nerve: s.nerve,
+    phase: PHASE_TEXT[answers.q1] || PHASE_TEXT.a,
+    proximal: answers.q4 === "b",
+    offSpot: answers.q4 === "c",
+    needLoadCare: (s.func + s.onset) >= 3
+  };
+}
+
+/* 결과 A형이거나 안전 신호가 켜져 있으면 판매 · 제휴 영역을 숨긴다 */
+function shouldHideSales(isRedFlag, resultType) {
+  return isRedFlag === true || resultType === "A";
+}
+// <<<LOGIC-END
+
+var TYPE_INFO = {
+  A: {
+    badge: "A",
+    color: "#A23F2E",
+    name: "병원 먼저 확인형",
+    desc: "넓은 멍·부종, 저림·힘 빠짐, 급성 파열의 신호가 있는 상태",
+    lines: [
+      "<b>오늘은 운동을 미루고</b> 정형외과나 재활의학과에 먼저 가 보세요.",
+      "가서 말할 것: <b>언제 어떻게 다쳤는지 · 아픈 곳의 위치와 범위 · 멍·부종의 범위 · 걷기 가능한지 · 허리나 다리 저림이 있는지</b>를 그대로 말하면 됩니다.",
+      "진료 전에는 뛰기·빠르게 걷기·계단·스트레칭을 멈추고, 통증이 심하면 누워서 다리를 편 자세로 쉬며 체중을 싣지 않게 하세요.",
+      "원인을 확인하고 허락을 받은 뒤, 이 페이지의 점검과 운동을 다시 시작하시면 됩니다."
+    ],
+    warn: "허벅지 뒤에 넓은 멍·부종이 생기고 한 발로 체중을 못 싣거나, 허리에서 다리로 저림·힘이 빠짐이 있으면 그날 안에 진료를 받으세요."
+  },
+  B: {
+    badge: "B",
+    color: "#152B47",
+    name: "보호·조절 단계",
+    desc: "지금은 무리하지 않으면서 부하를 조금씩 넣어 시작하는 구간",
+    lines: [
+      "바닥에 등을 대고 누워 <b>무릎을 천천히 펴는 동작</b>(아래 4번)을 통증이 없는 범위에서 하루 2번, 3세트 × 12회 해 보세요.",
+      "처음에는 <b>통증이 느껴지기 직전 범위</b>까지만 하세요. 익숙해진 뒤에는 <b>운동 중 통증 4 이하 · 다음 날 아침 더 아프지 않음</b>이 지켜질 때만 계획대로 갑니다. 5점 이상이면 범위를 줄이거나 그날은 쉽니다.",
+      "달리기·점프·공차기는 잠시 멈추고, 평지 걷기는 통증 4 이하인 범위에서 계속합니다.",
+      "편해지면 <b>브릿지 → Diver → Glider → 노르딕</b> 순서로 힘을 더합니다. 멍든 부위는 직접 누르거나 굴리지 마세요."
+    ],
+    warn: "통증이 5점 이상으로 올라가거나 다음 날 아침이 더 아프면, 그 운동을 멈추고 양을 20% 줄이세요."
+  },
+  C: {
+    badge: "C",
+    color: "#4C6B52",
+    name: "점진 부하 단계",
+    desc: "어느 정도 지났고 걸을 수 있는 상태 — 근육을 다시 강하게 만드는 구간",
+    lines: [
+      "이제 <b>Glider(뒤로 미끌어지듯 밀기)</b>와 <b>노르딕 컬</b>로 근육이 길어진 채 힘을 쓰는 부하를 늘려 재발을 줄입니다.",
+      "<b>힙 익스텐션(브릿지·Diver)</b>과 <b>무릎 굽힘(Glider·노르딕)</b>을 번갈아 하세요. 러닝은 통증이 없을 때만 주 10%씩 늘립니다.",
+      "운동은 주 2~3회, 6~12회 반복 — 무게와 가동 범위는 통증이 허락하는 만큼 올립니다.",
+      "뛰기 복귀는 <b>달리기 3단계</b>를 통과하며 — 빠르게 가속·감속하고 방향을 바꿔도 통증이 없을 때 돌아갑니다."
+    ],
+    warn: "운동 후 통증이 24시간 넘게 남거나 붓는다면 한 단계 낮추고, 계속되면 진료를 받으세요."
+  }
+};
+
+/* ══════════ 화면 ══════════ */
+(function () {
+  var flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
+  var alertBox = document.getElementById("redAlert");
+  var salesArea = document.getElementById("salesArea");
+  var resultCard = document.getElementById("resultCard");
+  var hint = document.getElementById("hint");
+  var quiz = document.getElementById("quiz");
+  var resultType = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { reduceMotion = false; }
+
+  function scrollTo(el) {
+    if (!el || !el.scrollIntoView) return;
+    try { el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+
+  function anyFlag() {
+    var on = false;
+    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) { on = true; } }
+    return on;
+  }
+
+  function refreshSales() {
+    var hide = shouldHideSales(anyFlag(), resultType);
+    salesArea.classList.toggle("hide", hide);
+  }
+
+  function refreshFlags() {
+    for (var i = 0; i < flagBoxes.length; i++) {
+      var box = flagBoxes[i];
+      var label = box.closest ? box.closest(".flag") : null;
+      if (label) label.classList.toggle("on", box.checked);
+    }
+    var on = anyFlag();
+    var wasOn = alertBox.classList.contains("show");
+    alertBox.classList.toggle("show", on);
+    if (on) {
+      resultCard.classList.remove("show");
+      resultType = null;
+      if (!wasOn) scrollTo(alertBox);
+    }
+    refreshSales();
+  }
+
+  for (var f = 0; f < flagBoxes.length; f++) {
+    flagBoxes[f].addEventListener("change", refreshFlags);
+  }
+
+  var allRadios = document.querySelectorAll(".opt input");
+  for (var r = 0; r < allRadios.length; r++) {
+    allRadios[r].addEventListener("change", function () {
+      var group = quiz.querySelectorAll('input[name="' + this.name + '"]');
+      for (var g = 0; g < group.length; g++) {
+        var box = group[g].closest ? group[g].closest(".opt") : null;
+        if (box) box.classList.toggle("on", group[g].checked);
+      }
+    });
+  }
+
+  function readAnswers() {
+    var answers = {};
+    var keys = ["q1", "q2", "q3", "q4", "q5"];
+    for (var k = 0; k < keys.length; k++) {
+      var el = quiz.querySelector('input[name="' + keys[k] + '"]:checked');
+      if (el) answers[keys[k]] = el.value;
+    }
+    return answers;
+  }
+
+  quiz.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (anyFlag()) { scrollTo(alertBox); return; }
+    var answers = readAnswers();
+    if (!answers.q1 || !answers.q2 || !answers.q3 || !answers.q4 || !answers.q5) {
+      hint.classList.add("show");
+      return;
+    }
+    hint.classList.remove("show");
+    renderResult(computeResult(answers));
+  });
+
+  function renderResult(res) {
+    resultType = res.type;
+    var info = TYPE_INFO[res.type];
+    var badge = document.getElementById("rTypeBadge");
+    badge.textContent = info.badge;
+    badge.style.background = info.color;
+    document.getElementById("rTypeName").textContent = info.name;
+    document.getElementById("rTypeDesc").textContent = info.desc;
+    document.getElementById("resultSub").textContent = res.type === "A"
+      ? "먼저 진료로 원인을 확인한 뒤, 이 점검을 다시 해 보세요."
+      : res.phase;
+    document.getElementById("rScores").innerHTML =
+      '<span class="score">부위 ' + ["허벅지 뒤 가운데", "엉덩이 아래 깊은 곳", "다른 곳·애매함"][res.scores.stretch] + "</span>" +
+      '<span class="score">시작 ' + ["2주 이내", "몇 주 지남", "한 달 이상·서서히"][res.scores.onset] + "</span>" +
+      '<span class="score">멍·부종 ' + ["없음", "약간", "넓은 멍·부종"][res.scores.bruise] + "</span>" +
+      '<span class="score">저림 ' + ["없음", "가끔", "자주·힘 빠짐"][res.scores.nerve] + "</span>" +
+      '<span class="score">걷기 ' + ["편함", "절뚝·아픔", "체중 싣기 힘듦"][res.scores.func] + "</span>";
+    var items = [];
+    for (var i = 0; i < info.lines.length; i++) {
+      items.push("<li>" + info.lines[i] + "</li>");
+    }
+    document.getElementById("rDo").innerHTML = items.join("");
+    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 멈추세요</b> · " + info.warn;
+    var nerveEl = document.getElementById("rNerve");
+    if (res.nerve === 1 && res.type !== "A") {
+      nerveEl.innerHTML = "<b>가끔 저리다고 답하셨습니다.</b> 지금은 운동 조절부터 시작하지만, 진료를 받게 되면 " +
+        "&lsquo;가끔 다리가 저린다&rsquo;는 점을 꼭 말씀하세요. 저림이 잦아지거나 범위가 넓어지면 운동을 멈추고 먼저 확인하세요.";
+    } else {
+      nerveEl.innerHTML = "";
+    }
+    var fn = document.getElementById("rFunc");
+    if (res.type !== "A" && res.proximal) {
+      fn.innerHTML = "<b>엉덩이 아래 깊은 곳(좌골결절 근처)이라고 답하셨습니다.</b> 이 부위는 회복이 더 오래 걸릴 수 있고, 허리를 깊게 숙이는 스트레칭이 오히려 통증을 키울 수 있습니다. 앉거나 눕고 일어날 때 통증이 확 올라가면 진료로 확인해 보세요.";
+      fn.classList.add("show");
+    } else if (res.type !== "A" && res.offSpot) {
+      fn.innerHTML = "<b>아픈 곳이 허벅지 뒤 가운데가 아니라고 답하셨습니다.</b> 이 안내는 허벅지 뒤 근육·힘줄 이행부의 좌상에 맞춘 내용이라, 다른 원인(허리 신경·고관절·엉덩이 힘줄)일 수 있습니다. 증상이 이어지면 진료로 확인해 보세요.";
+      fn.classList.add("show");
+    } else if (res.type !== "A" && res.needLoadCare) {
+      fn.innerHTML = "<b>2주 기록을 먼저 만들면 판단이 쉬워집니다.</b> 하루에 걸은 시간과 다음 날 아침 통증을 같은 수첩에 적어 두세요. 늘려도 되는지, 줄여야 하는지가 숫자로 보입니다.";
+      fn.classList.add("show");
+    } else {
+      fn.classList.remove("show");
+      fn.innerHTML = "";
+    }
+    resultCard.classList.add("show");
+    refreshSales();
+    scrollTo(resultCard);
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    quiz.reset();
+    var opts = document.querySelectorAll(".opt");
+    for (var i = 0; i < opts.length; i++) { opts[i].classList.remove("on"); }
+    resultCard.classList.remove("show");
+    resultType = null;
+    refreshSales();
+    scrollTo(document.getElementById("checkCard"));
+  });
+
+  /* 판매 영역 그리기 */
+  (function renderSales() {
+    var g = SITE_CONFIG.groble;
+    var banner = document.getElementById("grobleBanner");
+    if (!g || g.visible === false) {
+      banner.style.display = "none";
+    } else {
+      document.getElementById("groblePrice").textContent = g.price || "";
+      var btn = document.getElementById("grobleBtn");
+      var soon = document.getElementById("grobleSoon");
+      if (g.url) {
+        btn.textContent = g.label || "안내서 보기";
+        btn.href = g.url;
+      } else {
+        btn.removeAttribute("href");
+        btn.style.opacity = ".55";
+        btn.style.cursor = "default";
+        btn.textContent = g.label || "안내서 보기";
+        soon.textContent = "판매 링크를 준비 중입니다.";
+      }
+    }
+
+    var list = document.getElementById("itemList");
+    var items = [];
+    for (var i = 0; i < (SITE_CONFIG.coupang || []).length; i++) {
+      if (SITE_CONFIG.coupang[i].visible !== false) items.push(SITE_CONFIG.coupang[i]);
+    }
+    if (!items.length) {
+      document.getElementById("adNote").style.display = "none";
+    }
+    var html = "";
+    for (var j = 0; j < items.length; j++) {
+      var it = items[j];
+      var link = it.url
+        ? '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>'
+        : '<a class="go wait">쿠팡 링크 준비 중</a>';
+      html += '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
+        "<p>" + it.desc + "</p>" +
+        '<div class="why"><b style="color:#152B47">왜 추천하나요</b> · ' + it.why + "</div>" +
+        link + "</div>";
+    }
+    list.innerHTML = html;
+    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
+  })();
+
+  /* 근거 모달 */
+  var modal = document.getElementById("evidenceModal");
+  var lastFocus = null;
+  document.getElementById("openEvidence").addEventListener("click", function () {
+    lastFocus = this;
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeModal() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById("closeEvidence").addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
