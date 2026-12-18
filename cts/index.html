@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>밤마다 손이 저려 깬다면 — 손목터널증후군 자가 점검 | 다정한 하루</title>
+<meta name="description" content="밤에 손이 저려 깨고 엄지·검지·중지가 저리는 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해 볼 밤 중립 부목과 활주 1단계를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다." />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="현직 물리치료사" />
+<meta name="theme-color" content="#152B47" />
+<link rel="canonical" href="https://roms1204-coder.github.io/cts/" />
+<meta name="google-adsense-account" content="ca-pub-7978295697158447" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
+<meta property="og:type" content="article" />
+<meta property="og:title" content="밤마다 손이 저려 깬다면 — 손목터널증후군 5문항 자가 점검" />
+<meta property="og:description" content="손목을 곧게 재우는 것부터 시작하세요. 5문항으로 지금 상태와 오늘 할 동작 하나를 확인합니다." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://roms1204-coder.github.io/cts/" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --ivory:#FBF8F3; --cream:#F3EBDD; --sand:#E3D5C2; --navy:#152B47; --navy-soft:#3D5473;
+    --terra:#B65C43; --terra-soft:#E8C6B4; --green:#4C6B52; --green-soft:#DDE5DB;
+    --red:#A23F2E; --red-soft:#F2D9D1; --ink:#33332F; --ink-soft:#5A5A54; --white:#fff;
+    --radius:16px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    --ease-soft:cubic-bezier(.4,0,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--ivory); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:16px; line-height:1.72;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
+  a{color:var(--terra)}
+  ::selection{background:var(--terra-soft); color:var(--navy)}
+
+  /* ── 머리글 ── */
+  header.site{padding:22px 0 6px}
+  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
+  .brand span{font-size:13px; color:var(--navy-soft)}
+  .brand .dot{color:var(--sand)}
+
+  /* ── 히어로 ── */
+  .hero{padding:26px 0 6px}
+  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
+  h1{font-size:30px; line-height:1.34; color:var(--navy); margin:10px 0 12px; letter-spacing:-.025em}
+  h1 em{font-style:normal; color:var(--terra)}
+  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 18px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
+        border-radius:999px; padding:6px 13px; transition:border-color .3s var(--ease), color .3s var(--ease)}
+  .chip:hover{border-color:var(--terra-soft); color:var(--navy)}
+
+  /* ── 카드 ── */
+  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
+               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(21,43,71,.03)}
+  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em}
+  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
+          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
+          vertical-align:2px; font-weight:700}
+  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
+
+  /* ── 안전 신호 ── */
+  .flags{display:grid; gap:10px}
+  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
+        padding:13px 14px; background:var(--ivory); cursor:pointer;
+        transition:border-color .28s var(--ease), background .28s var(--ease), transform .28s var(--ease-out)}
+  .flag:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
+              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer;
+              transition:background .2s var(--ease), border-color .2s var(--ease)}
+  .flag input:checked{background:var(--red); border-color:var(--red)}
+  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
+              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .flag.on{background:var(--red-soft); border-color:#DFB5A7}
+  .flag .txt{font-size:14.5px; line-height:1.58}
+  .flag .txt b{color:var(--navy); font-weight:600}
+  .flag .txt small{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+
+  /* ── 경고 패널 ── */
+  .alert{display:none; border:1px solid #DFB5A7; background:var(--red-soft); border-radius:var(--radius);
+         padding:20px; margin:16px 0}
+  .alert.show{display:block; animation:rise .5s var(--ease-out) both}
+  .alert h2{color:var(--red); margin-bottom:8px}
+  .alert h2 .num{background:var(--red)}
+  .alert p{font-size:15px; margin:0 0 10px}
+  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
+  .alert li{margin:4px 0}
+  .alert .urgent{font-weight:700; color:var(--red)}
+
+  /* ── 문항 ── */
+  .q{padding:16px 0; border-bottom:1px solid #F0E7DA}
+  .q:last-of-type{border-bottom:0}
+  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
+  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
+  .opts{display:grid; gap:8px}
+  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
+       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer;
+       transition:border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease-out)}
+  .opt:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
+             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative;
+             transition:border-width .18s var(--ease), border-color .18s var(--ease)}
+  .opt input:checked{border-color:var(--terra); border-width:5.5px}
+  .opt.on{border-color:var(--terra); background:#fff}
+
+  /* ── 버튼 ── */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
+       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
+       text-decoration:none; transition:transform .22s var(--ease-out), filter .25s var(--ease), box-shadow .25s var(--ease)}
+  .btn:hover{filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 6px 16px rgba(21,43,71,.14)}
+  .btn:active{transform:translateY(0) scale(.995); box-shadow:none}
+  .btn:focus-visible{outline:2.5px solid var(--terra); outline-offset:3px}
+  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand); box-shadow:none}
+  .btn.secondary:hover{filter:none; border-color:var(--terra-soft); box-shadow:0 4px 12px rgba(21,43,71,.07)}
+  .btn.terra{background:var(--terra)}
+  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
+  .hint.show{display:block; animation:rise .3s var(--ease-out) both}
+
+  /* ── 결과 ── */
+  .result{display:none}
+  .result.show{display:block; animation:rise .55s var(--ease-out) both}
+  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
+                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto;
+                transition:background .4s var(--ease)}
+  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
+  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
+  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
+  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
+  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
+  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
+  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
+           padding:12px 14px; font-size:14px; margin:6px 0 0}
+  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
+  .callout:empty{display:none}
+  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
+             padding:12px 14px; margin-top:12px}
+  .func-note.show{display:block; animation:rise .45s var(--ease-out) both}
+
+  /* ── 맛보기 동작 ── */
+  .ex{display:grid; gap:14px}
+  .ex .figure{margin:0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
+  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
+  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
+  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
+       border-radius:50%; background:var(--terra-soft); color:#7C3E28; font-size:12px; font-weight:700;
+       display:flex; align-items:center; justify-content:center}
+  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
+  .caution{font-size:13.5px; color:var(--ink-soft); margin-top:9px}
+  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px;
+          color:var(--ink-soft); background:var(--ivory)}
+  .locked b{color:var(--navy)}
+
+  /* ── 판매 영역 ── */
+  .sales{display:block}
+  .sales.hide{display:none}
+  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
+  .banner .kicker{font-size:12.5px; color:#A9BDD4; letter-spacing:.04em; margin-bottom:6px}
+  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.38; letter-spacing:-.01em}
+  .banner p{margin:0 0 14px; font-size:14px; color:#DAE2EB}
+  .banner .price{font-weight:800; color:#fff}
+  .banner .btn{background:var(--terra)}
+  .banner .soon{font-size:12.5px; color:#A9BDD4; margin-top:10px}
+  .items{display:grid; gap:12px; margin:14px 0 6px}
+  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px;
+        transition:border-color .3s var(--ease), transform .3s var(--ease-out), box-shadow .3s var(--ease)}
+  .item:hover{border-color:var(--terra-soft); transform:translateY(-2px); box-shadow:0 8px 20px rgba(21,43,71,.06)}
+  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
+  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
+  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
+             padding:3px 9px; white-space:nowrap}
+  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
+  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
+  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
+             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
+  .item a.go:hover{border-bottom-color:var(--terra)}
+  .item a.go.wait{opacity:.55; cursor:default; border-bottom-color:var(--sand)}
+  .ad-note{font-size:12px; color:#8B8378; margin:10px 0 0}
+
+  /* ── 근거 ── */
+  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
+
+  /* ── 모달 ── */
+  .modal{position:fixed; inset:0; background:rgba(20,28,40,.55); display:none; z-index:50;
+         padding:16px; overflow-y:auto; opacity:0; transition:opacity .32s var(--ease)}
+  .modal.open{display:block; opacity:1}
+  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
+                padding:22px 20px 26px; position:relative;
+                transform:translateY(14px) scale(.99); opacity:0;
+                transition:transform .42s var(--ease-out), opacity .42s var(--ease-out)}
+  .modal.open .sheet{transform:none; opacity:1}
+  .modal h2{font-size:19px; margin-bottom:4px}
+  .modal .sub{margin-bottom:16px}
+  .paper{border-bottom:1px solid #EFE5D7; padding:14px 0}
+  .paper:last-of-type{border-bottom:0}
+  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
+  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
+  .paper .meta{font-size:12.5px; color:#8B8378; margin-bottom:7px}
+  .paper p{font-size:14px; margin:0 0 8px}
+  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
+  .paper a:hover{border-bottom-color:var(--terra)}
+  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
+         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer;
+         line-height:1; transition:transform .25s var(--ease-out), border-color .25s var(--ease)}
+  .close:hover{transform:rotate(90deg); border-color:var(--terra-soft)}
+  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
+
+  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8B8378}
+  footer.site strong{color:var(--navy)}
+  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
+              color:#5A5A54; margin:16px 0 0}
+
+  @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .ex{grid-template-columns:1fr 1fr; align-items:start}
+    .items{grid-template-columns:1fr 1fr}
+    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
+    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
+    .banner .txt{flex:1}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important; animation-delay:0ms !important;
+      transition-duration:.001ms !important; transition-delay:0ms !important}
+    .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
+    .modal .sheet{transform:none; opacity:1}
+  }
+
+  /* ── 해부 도해 카드 ── */
+  .anat{display:grid; grid-template-columns:1fr; gap:14px; align-items:start}
+  .anat figure{margin:0 auto; max-width:190px; width:100%}
+  .anat figure img{width:100%; height:auto; display:block; border-radius:10px; background:var(--white)}
+  .anat h2{margin-bottom:8px}
+  .anat p{font-size:14.5px; margin:0 0 9px; color:var(--ink)}
+  .anat p:last-child{margin-bottom:0}
+  .anat .small{font-size:12.5px; color:var(--ink-soft)}
+  @media (min-width:560px){
+    .anat{grid-template-columns:132px 1fr; gap:20px; align-items:center}
+    .anat figure{max-width:none; margin:0}
+  }
+
+  /* 단독 figure(활주 1단계)도 카드 폭에 맞춘다 */
+  .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
+  .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand">
+      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
+    </div>
+  </header>
+
+  <!-- 안전 신호 안내 (하나라도 해당하면 노출) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
+    <p>아래 항목 중 하나라도 해당한다면 <b>오늘은 운동을 미루고</b> 정형외과·재활의학과·신경과에 먼저 가 보세요.
+       같은 &lsquo;손 저림&rsquo;이라도 원인이 다르면 해야 할 일이 정반대가 됩니다.</p>
+    <ul>
+      <li><b>엄지 두덩이 꺼져 보이고</b> 엄지 벌리기가 힘들거나, 물건을 자주 떨어뜨린다.</li>
+      <li><b>새끼손가락·손등까지 저리거나</b>, 목을 움직일 때 팔로 저림이 내려온다.</li>
+      <li>갑자기 한쪽 손이 저리고 힘이 빠지며 <b>말이 어눌하거나 얼굴이 마비</b>된다.</li>
+      <li>손목·손을 <b>다친 뒤</b> 생겼거나, 붓고 빨갛고 열이 난다.</li>
+      <li><b>양손과 양발</b>이 함께 저리고 밤에 심하며, 당뇨·갑상선 질환·임신 중이다.</li>
+      <li>손목 통증이 엄지 쪽에 있고 엄지를 펴거나 젖힐 때 아프거나, 팔꿈치 앞쪽을 누르면 손바닥까지 저리다.</li>
+    </ul>
+    <p class="urgent">갑자기 말이 어눌하거나 얼굴이 마비되거나 한쪽 힘이 빠지면 119에 연락하세요.</p>
+    <p style="margin-bottom:0">진료로 원인을 확인하고 허락을 받은 뒤, 아래 점검과 운동을 다시 시작하시면 됩니다.</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">손목터널증후군(CTS) · 밤 손저림</div>
+    <h1>밤마다 손이 저려 깬다면,<br /><em>손목을 곧게 재워 보세요</em></h1>
+    <p class="lead">엄지·검지·중지·약지 절반이 저리고 <b>밤에 유독 심한</b> 분을 위한 5문항 점검입니다.
+       지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘 바로 해 볼 것(밤 중립 부목과 활주 1단계)을 시작하세요.</p>
+    <div class="chips">
+      <span class="chip">5문항 점검 · 3분</span>
+      <span class="chip">유형별 우선순위</span>
+      <span class="chip">안전 신호 6가지</span>
+      <span class="chip">무료 · 로그인 불필요</span>
+    </div>
+  </section>
+
+  <!-- 0. 왜 아픈가 -->
+  <section class="card">
+    <div class="anat">
+      <figure>
+        <img src="./assets/cts-anatomy.png" alt="손목터널 단면: 정중신경과 굴곡건 9개, 횡손목인대, 손목뼈가 번호 1~4로 표시된 2D 해부 도해" width="260" height="229" loading="lazy" />
+      </figure>
+      <div>
+        <h2>아픈 곳은 손목 한가운데 &lsquo;좁은 터널&rsquo;입니다</h2>
+        <p>손목뼈들이 만든 아치와 <b>횡손목인대</b>가 지붕을 이룬 좁은 터널 안에 <b>정중신경</b>과 굴곡건 9개가 나란히 지납니다. 손목을 굽히거나 젖힌 채 오래 두면 터널 안 압력이 올라가 정중신경의 혈류가 줄고 부종이 생깁니다.</p>
+        <p><b>밤에는 손목이 굽은 자세로 굳기 쉽습니다.</b> 그래서 손목을 0°로 곧게 잡아 주는 <b>중립 부목</b>이 첫 번째 관리가 됩니다.</p>
+        <p class="small">※ 해부 도해의 노란색이 정중신경입니다. 번호와 범례는 안내서 5쪽과 같습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2><span class="num">1</span>먼저 안전 신호를 확인해 주세요</h2>
+    <p class="sub">아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 운동을 멈추고 병원에 먼저 가는 편이 안전합니다.</p>
+    <div class="flags" id="flags">
+      <label class="flag"><input type="checkbox" data-flag="1" />
+        <span class="txt"><b>엄지 두덩(엄지손가락 아래 두툼한 살)이 꺼져 보이고 엄지 벌리기가 힘들다</b>
+          <small>물건을 자주 떨어뜨리거나, 감각이 계속 없다 — 심한 압박(중증)일 수 있습니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="2" />
+        <span class="txt"><b>새끼손가락·손등까지 저리거나, 목을 움직일 때 팔로 저림이 내려온다</b>
+          <small>목(경추) 신경 또는 다른 신경(척골신경) 문제일 수 있습니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="3" />
+        <span class="txt"><b>갑자기 한쪽 손이 저리고 힘이 빠지며 말이 어눌하거나 얼굴이 마비된다</b>
+          <small>뇌혈관 응급 신호 — 즉시 119에 연락하세요</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="4" />
+        <span class="txt"><b>손목·손을 다친 뒤 생겼거나, 붓고 빨갛고 열이 난다</b>
+          <small>외상·감염 — 그날 진료가 필요합니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="5" />
+        <span class="txt"><b>양손과 양발이 함께 저리고 밤에 심하며, 당뇨·갑상선 질환·임신 중이다</b>
+          <small>말초신경병증 또는 임신 관련 — 원인 질환을 확인해야 합니다</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="6" />
+        <span class="txt"><b>엄지 쪽 손목 통증이거나, 팔꿈치 앞쪽을 누르면 손바닥까지 저리다</b>
+          <small>드퀘르벵 건초염 · 원회내근 증후군 — 저림과 다른 문제일 수 있습니다</small></span></label>
+    </div>
+  </section>
+
+  <!-- 2. 5문항 -->
+  <section class="card" id="checkCard">
+    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <p class="sub">오늘 내 손에 가장 가까운 답을 하나씩 골라 주세요. 4번(다른 원인)·5번(확인할 신호)은 점수보다 해당 여부가 중요합니다.</p>
+    <form id="quiz" novalidate>
+      <div class="q">
+        <div class="qt"><span class="n">1</span><span>저리는 부위는 어디인가요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="a" /><span>엄지·검지·중지·약지의 엄지 쪽 절반이 저리다</span></label>
+          <label class="opt"><input type="radio" name="q1" value="b" /><span>새끼손가락이나 손 전체, 또는 목·어깨에서 팔로 내려오며 저리다</span></label>
+          <label class="opt"><input type="radio" name="q1" value="c" /><span>한 곳이 콕콕 찌르거나 부위가 애매하다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">2</span><span>밤에 저려서 깨는 편인가요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="a" /><span>밤에 저려서 깨는 날이 거의 없다</span></label>
+          <label class="opt"><input type="radio" name="q2" value="b" /><span>가끔 저려서 깬다 (일주일에 1~2번)</span></label>
+          <label class="opt"><input type="radio" name="q2" value="c" /><span>거의 매일 밤 저려서 깬다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">3</span><span>손을 털면 어떻게 되나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="a" /><span>해 본 적 없거나 아니다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="b" /><span>가끔 털면 나아진다</span></label>
+          <label class="opt"><input type="radio" name="q3" value="c" /><span>털면 확실히 나아진다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">4</span><span>다른 원인을 의심할 신호가 있나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="a" /><span>해당 없음</span></label>
+          <label class="opt"><input type="radio" name="q4" value="b" /><span>엄지 쪽 손목 뒤가 아프거나(드퀘르벵) 팔꿈치 앞쪽을 누르면 아프다</span></label>
+          <label class="opt"><input type="radio" name="q4" value="c" /><span>목을 움직일 때 팔·손까지 저림이 따라온다</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">5</span><span>확인할 신호가 있나요?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="a" /><span>해당 없음</span></label>
+          <label class="opt"><input type="radio" name="q5" value="b" /><span>엄지 두덩이 조금씩 꺼져 보이거나 물건을 자주 떨어뜨린다</span></label>
+          <label class="opt"><input type="radio" name="q5" value="c" /><span>엄지 두덩이 뚜렷하게 꺼졌거나 엄지를 벌리기 힘들고 감각이 계속 없다</span></label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <button type="submit" class="btn" id="checkBtn">내 유형 확인하기</button>
+        <p class="hint" id="hint">아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2><span class="num">3</span>지금 나에게 맞는 순서</h2>
+    <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">B</div>
+      <div class="name"><span id="rTypeName">보호·야간 관리 우선형</span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="callout" id="rNerve"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div style="margin-top:18px">
+      <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
+    </div>
+  </section>
+
+  <!-- 4. 무료 맛보기: 밤 중립 부목 + 활주 1단계 -->
+  <section class="card" id="exCard">
+    <h2><span class="num">4</span>오늘 바로 해 볼 것 — 밤 중립 부목 + 활주 1단계</h2>
+    <p class="sub">손목을 <b>0°로 곧게</b> 받쳐 재우는 것이 중심입니다. 깨어 있을 때는 <b>주먹 쥐었다 펴기</b>를 보조로 짧게 합니다. (활주 = 신경이 지나가는 길을 부드럽게 해 주는 가벼운 운동)</p>
+    <div class="ex">
+      <figure class="figure">
+        <img src="./assets/cts-neutral.png" alt="왼쪽: 손목을 0도로 곧게 잡는 전완 부목을 낀 모습, 오른쪽: 손목을 꺾은 채 키보드에서 마우스를 쓰는 모습을 비교한 그림" width="485" height="307" loading="lazy" />
+        <figcaption><b>밤 중립 부목</b> — 손목을 0°로 곧게 잡아 터널 압력을 낮춥니다. 낮에는 손목을 꺾지 않는 자세로.</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">
+          <li>잠들기 전, 손목에서 팔뚝까지 올라오는 <b>전완 기반 부목</b>을 끼웁니다. 손목은 0°, 손가락은 자유롭게.</li>
+          <li>거울로 손목과 팔뚝이 <b>일직선</b>인지 확인합니다. 띠는 손가락 하나가 들어갈 정도로만 — 너무 조이면 저림이 심해집니다.</li>
+          <li>부목이 없으면 수건을 5~7cm로 말아 <b>손목 밑에 받쳐</b> 손목이 뒤로 젖혀지지 않게 합니다.</li>
+          <li>깨어 있을 때: 팔꿈치를 쭉 펴고 손바닥이 위를 보게 한 채 <b>① 주먹 쥐기 5초 → ② 손가락 펴기 5초</b>를 번갈아 10회.</li>
+          <li>주먹을 쥘 때 <b>손목이 함께 꺾이지 않게</b> 하고, 저림이 30초 넘게 심해지면 그 자리에서 멈춥니다.</li>
+        </ol>
+        <div class="dose"><b>얼마나</b> · 부목은 매일 밤 · 활주 1단계는 10회 × 하루 2~3회 · 낮에는 30~40분마다 1~2분 쉬기</div>
+        <p class="caution">활주 운동은 <b>보조</b>이고 효과 근거가 엇갈립니다. 부목과 손목을 꺾는 습관 줄이기가 중심입니다.
+          밤에 저려 깨는 날이 2주 넘게 이어지거나 엄지 두덩이 꺼져 보이면 진료를 받아 보세요.</p>
+      </div>
+    </div>
+    <figure class="figure standalone">
+      <img src="./assets/cts-glide-step1.png" alt="정중신경 활주 1단계: 1 주먹을 살짝 쥐기 5초, 2 손가락을 쭉 펴기 5초를 보여주는 2컷 그림" width="485" height="252" loading="lazy" />
+      <figcaption>활주 1단계 — 팔꿈치를 쭉 편 채 손바닥이 위를 보게 하고, ①↔②를 5초씩 10회.</figcaption>
+    </figure>
+    <div class="locked">
+      이 두 가지가 기본입니다. <b>활주 3단계(손목 살짝 젖히고 엄지 벌리기)</b>, <b>손목·손가락 스트레칭</b>,
+      <b>12주 진행표</b>, 밤 각성·저림 <b>기록표</b>, 도구·보조기 근거표(테이핑·레이저·체외충격파·주사 비교)는
+      홈케어 안내서(PDF)에 그림과 함께 담았습니다. 언제 멈추고 언제 진료를 받을지까지 들어 있습니다.
+    </div>
+  </section>
+
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  <div class="sales" id="salesArea">
+    <div class="banner" id="grobleBanner">
+      <div class="txt">
+        <div class="kicker">홈케어 안내서 · PDF 14쪽</div>
+        <h3>밤마다 손이 저려 깬다면, 손목터널 12주 홈케어</h3>
+        <p>5문항 점검의 유형별 실행표, 밤 중립 부목 고르는 법과 착용법, 활주 3단계·스트레칭,
+           12주 진행표, 기록표, 도구·보조기 근거표, 안전 신호 체크리스트까지
+           <span class="price" id="groblePrice">3,000원</span></p>
+      </div>
+      <div>
+        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+        <div class="soon" id="grobleSoon"></div>
+      </div>
+    </div>
+
+    <h2 style="margin:26px 0 4px; font-size:17px">홈케어에 도움이 되는 준비물</h2>
+    <p class="sub" style="margin-bottom:4px">집에서 바로 쓸 수 있는 것만 골랐습니다. 비싼 것보다 꾸준히 쓰는 것이 낫습니다.</p>
+    <div class="items" id="itemList"></div>
+    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
+  </div>
+
+  <!-- 근거 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
+      근거 논문 보기
+    </button>
+  </div>
+
+  <div class="disclaimer">
+    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
+    같은 손 저림이라도 원인이 다르면 해야 할 일이 달라지므로, 원인 확인과 판단은 의료진의 몫입니다.
+    갑자기 말이 어눌하거나 얼굴이 마비되거나 한쪽 힘이 빠지면 119에 연락하세요.
+    엄지 두덩이 꺼져 보이거나 감각이 계속 없거나 물건을 자주 떨어뜨리면 운동을 멈추고 진료를 받으세요.
+    임신 중이거나, 당뇨·갑상선 질환·말초신경병증이 있거나, 최근 손목 수술을 받으셨다면 시작 전에 병원에 확인해 주세요.
+  </div>
+
+  <footer class="site">
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">자가체크 도구</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">문의</a></nav>
+    <strong>다정한 하루</strong> · 물리치료사 미캔러<br />
+    손목터널증후군(CTS) 홈케어 안내 · 참고용 정보<br />
+    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </footer>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">어려운 말은 일상어로 풀었습니다. 숫자와 논문 번호는 여기에만 모아 두었으니, 필요할 때 원문을 확인하세요.</p>
+
+    <div class="paper">
+      <div class="kind">가장 최근의 임상지침</div>
+      <h3>손 통증과 감각 저하 — 손목터널증후군 임상진료지침 2026 개정판</h3>
+      <div class="meta">J Orthop Sports Phys Ther 2026;56(4):CPG1–CPG79 · 논문 번호 41919928 · DOI 10.2519/jospt.2026.0301</div>
+      <p>미국 물리치료협회(APTA) 정형외과·손상지부가 2019년판을 개정해 낸 두 번째 지침입니다.
+         <b>1차 권고는 손목을 0° 중립으로 잡아 주는 전완 기반 부목의 야간 착용</b>과 환자 교육·활동 조절입니다.
+         증상이 조절되지 않으면 낮·종일 착용으로 넓히거나 손목 위치를 조정할 수 있습니다.
+         검사로는 Phalen·Tinel·Durkan 검사, 세멘스-바인스타인 모노필라멘트(강한 권고), 정적 이점 판별, CTS-6 점수를 권합니다.
+         <b>신경 활주(신경가동) 운동은 연구 결과가 엇갈려 권고를 내리지 않았습니다.</b></p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/41919928/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">첫 번째 임상지침 (2019)</div>
+      <h3>손 통증과 감각 저하 — 손목터널증후군 임상진료지침</h3>
+      <div class="meta">J Orthop Sports Phys Ther 2019;49(5):CPG1–CPG85 · 논문 번호 31039690 · DOI 10.2519/jospt.2019.0301</div>
+      <p>2026 개정판의 바탕이 된 2019년 지침입니다. 야간 중립 부목을 권하고, 무지구 위축이 없고 이점 판별이 정상인
+         경·중등도 환자에서 <b>부목과 스트레칭을 함께 하는 프로그램</b>을 보조로 고려할 수 있다고 했습니다.
+         신경가동 검사(ULNT)는 근거가 엇갈려 당시에도 권고가 없었습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/31039690/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">진단 정확도 연구 정리</div>
+      <h3>손목터널증후군을 진찰로 얼마나 가려낼 수 있나 — 유발검사 5종</h3>
+      <div class="meta">J Orthop Sports Phys Ther 2022;52(8):522–531 · 논문 번호 35722757 · DOI 10.2519/jospt.2022.10828</div>
+      <p>37편, 2,600~6,300개의 손목을 모은 연구 정리입니다. 신경 전도 검사를 기준으로 한 진단 교차비는
+         <b>손 올리기 검사 128.6, 압박(Durkan) 15.8, Phalen 7.2, Tinel 5.3, ULNT1 1.8</b> 순이었습니다.
+         지침에 인용된 양성우도비는 <b>Durkan 6.86, Phalen 4.39, Tinel 3.61</b>, 손 올리기 15.93이었습니다.
+         어느 한 검사만으로 확정하거나 배제할 수 없어, 병원에서는 증상과 여러 검사를 함께 봅니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/35722757/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">신경 활주 운동 연구 정리</div>
+      <h3>손목터널증후군에서 신경가동 운동의 효과 — 체계적 고찰·메타분석</h3>
+      <div class="meta">Physiother Theory Pract 2023;39(10):2037–2076 · 논문 번호 35481794</div>
+      <p>무작위 비교연구 25편(16편은 질이 높음)을 모았습니다. 신경가동 운동은 무처치보다 통증과 기능 점수를
+         좋게 했지만(통증 −2.36, 기능 −1.27), 근거의 질이 낮거나 매우 낮았고 <b>임상적으로 의미 있는 수준에는
+         이르지 못했다</b>는 결론이었습니다. 그래서 이 페이지는 활주 운동을 <b>보조</b>로만 소개합니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/35481794/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">주사와 야간 부목 비교 메타분석</div>
+      <h3>스테로이드 주사 vs 야간 부목 — 무작위 비교연구 5편</h3>
+      <div class="meta">Musculoskeletal Care 2026;24(4):e70292 · 논문 번호 42947526 · J Hand Surg Eur Vol 2024;49(10):1209–1217 (38546484)</div>
+      <p>407명을 모은 분석에서 <b>8주까지는 주사가 증상을 조금 더 줄였습니다</b>(증상 점수 −0.42, 5점 척도; 기능 −0.18, 경계).
+         <b>6개월에는 두 방법 사이에 큰 차이가 없었습니다.</b> 다른 정리에서도 주사는 3개월 안에 약간의 일시적 이득만 있었고
+         임상적으로 중요한 차이에는 못 미쳤습니다. 주사를 맞는 동안에도 부목을 함께 쓰는 것이 권장됩니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/42947526/" target="_blank" rel="noopener nofollow">원문 보기</a> ·
+      <a href="https://pubmed.ncbi.nlm.nih.gov/38546484/" target="_blank" rel="noopener nofollow">비교 정리</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">치료 전체를 줄 세운 네트워크 정리</div>
+      <h3>손목터널증후군 관리 — 네트워크 메타분석 (무작위 연구 92편)</h3>
+      <div class="meta">J Hand Ther 2026 · 논문 번호 43020761 · DOI 10.1016/j.jht.2026.09.022</div>
+      <p>43개 체계적 고찰에서 뽑은 92편을 15개 치료끼리 견준 정리입니다. 단기(12주 이내)에는 증상 점수에서 내시경 수술이,
+         기능 점수에서 <b>주사+부목</b>이 상위였고, 경·중등도에서는 혈소판풍부혈장(PRP)이 1위였습니다.
+         중기(20~28주)에는 <b>체외충격파</b>가 증상·기능 모두 1위였습니다. 대부분 근거 확실성이 낮았고,
+         <b>심하지 않으면 수술 전에 비수술 치료를 먼저</b> 해 볼 수 있다고 했습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/43020761/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <p class="note">효과 크기와 함께 <b>근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)</b>을 같이 보아야 합니다.
+      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 의료진의 몫입니다.</p>
+  </div>
+</div>
+
+<script>
+/* ──────────────────────────────────────────────────────────────
+   배포 경로 슬러그: /cts
+   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
+   · groble.url      : 그로블 상품 주소 (비워 두면 버튼이 '준비 중'으로 표시)
+   · coupang[].url   : 쿠팡 파트너스 링크 (채우면 '쿠팡에서 가격 보기 →'가 활성화)
+   · visible         : false 로 바꾸면 해당 영역이 화면에서 사라집니다
+   ────────────────────────────────────────────────────────────── */
+var SITE_CONFIG = {
+  slug: "/cts",
+  groble: {
+    url: "https://www.groble.im/products/4EA9BV",
+    label: "안내서 보기",
+    price: "3,000원",
+    visible: true
+  },
+  coupang: [
+    {
+      id: "wrist-splint",
+      name: "손목 고정 부목 (전완형 야간 부목)",
+      tag: "야간 보호",
+      desc: "손목에서 팔뚝까지 올라와 손목을 0°로 곧게 잡아 주는 전완 기반 부목입니다. 밤에 착용하면 손목이 꺾인 채 굳는 것을 막아 줍니다.",
+      why: "이 안내의 가장 중심이 되는 준비물입니다. 손목이 위아래로 꺾이지 않는 길이(전완까지 오는 것)인지, 손가락은 자유롭게 움직일 수 있는지 확인하세요. 띠는 손가락 하나가 들어갈 정도로만 — 너무 조이면 저림이 심해질 수 있습니다.",
+      url: "https://link.coupang.com/a/jAo3VkWgh2",
+      visible: true
+    },
+    {
+      id: "vertical-mouse",
+      name: "인체공학 버티컬 마우스",
+      tag: "낮 시간 습관",
+      desc: "손목을 뒤집지 않고 악수하듯 쥐는 세로형 마우스로, 마우스를 쓸 때 손목이 꺾이는 시간을 줄여 줍니다.",
+      why: "마우스 사용은 손목터널 압력을 올립니다. 팔 전체로 움직이고 손을 번갈아 쓰며 30~40분마다 쉬는 것이 기본이고, 마우스는 그 보조입니다. 손목 받침대를 쓸 때는 손목이 아니라 손바닥 아래를 가볍게 받치세요.",
+      url: "https://link.coupang.com/a/joAELKec5Q",
+      visible: true
+    }
+  ],
+  adNote: "이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요."
+};
+
+/* ══════════ 판정 로직 (화면과 분리 · 전수 시험 대상) ══════════ */
+// >>>LOGIC-START
+var ANSWER_SCORES = {
+  q1: { a: 0, b: 2, c: 1 },   // 저림 부위: 전형 / 다른 신경·목 / 애매
+  q2: { a: 0, b: 1, c: 2 },   // 밤 각성
+  q3: { a: 0, b: 1, c: 2 },   // 손 털기
+  q4: { a: 0, b: 1, c: 2 },   // 다른 원인 신호
+  q5: { a: 0, b: 1, c: 2 }    // 확인할 신호(무지구 위축 등)
+};
+
+function computeResult(answers) {
+  var s = { site: 0, night: 0, flick: 0, other: 0, sign: 0 };
+  var keys = ["q1", "q2", "q3", "q4", "q5"];
+  var fields = ["site", "night", "flick", "other", "sign"];
+  for (var i = 0; i < keys.length; i++) {
+    var pick = answers[keys[i]];
+    var add = ANSWER_SCORES[keys[i]];
+    s[fields[i]] = (pick && typeof add[pick] === "number") ? add[pick] : 0;
+  }
+  s.total = s.site + s.night + s.flick + s.other + s.sign;
+
+  var type;
+  if (s.sign >= 2) {
+    type = "A";                                  // 엄지 두덩 위축 등 적신호 → 진료 먼저
+  } else if (answers.q1 === "b") {
+    type = "A";                                  // 새끼손가락·목에서 내려오는 저림 → 다른 원인
+  } else if (answers.q4 === "c") {
+    type = "A";                                  // 목 움직임에 따라오는 저림 → 경추
+  } else if (s.sign === 1 && s.night >= 2) {
+    type = "A";                                  // 위축 의심 + 매일 밤 각성 → 진료 먼저
+  } else if (s.night >= 1) {
+    type = "B";                                  // 밤에 저려 깬다 → 보호·야간 관리 우선
+  } else if (s.sign === 1) {
+    type = "B";                                  // 두덩이 조금씩 꺼져 보임 → 보호 우선 + 진료 권고
+  } else {
+    type = "C";                                  // 가볍고 간헐적 → 습관·활주 관리
+  }
+
+  return {
+    type: type,
+    scores: s,
+    night: s.night,
+    sign: s.sign,
+    other: s.other,
+    ambiguous: answers.q1 === "c",
+    siteOther: answers.q1 === "b",
+    neck: answers.q4 === "c"
+  };
+}
+
+/* 결과 A형이거나 안전 신호가 켜져 있으면 판매 · 제휴 영역을 숨긴다 */
+function shouldHideSales(isRedFlag, resultType) {
+  return isRedFlag === true || resultType === "A";
+}
+// <<<LOGIC-END
+
+var TYPE_INFO = {
+  A: {
+    badge: "A",
+    color: "#A23F2E",
+    name: "병원 먼저 확인형",
+    desc: "무지구 위축·새끼손가락 저림·목에서 내려오는 저림처럼 다른 원인이나 신경 손상을 먼저 확인해야 하는 상태",
+    lines: [
+      "<b>오늘은 운동을 미루고</b> 정형외과·재활의학과·신경과에 먼저 가 보세요. 신경 전도 검사나 초음파가 필요할 수 있습니다.",
+      "가서 말할 것: <b>언제부터인지 · 저리는 손가락 · 밤에 깨는지 · 손을 털면 나아지는지 · 엄지 두덩이 꺼졌는지 · 목 통증 · 다친 적</b>을 그대로 말하면 됩니다.",
+      "엄지 두덩이 꺼져 있고 엄지 벌리기가 약하면 수술 상담이 필요할 수 있어, 진료가 늦어지지 않는 것이 중요합니다.",
+      "진료 전에는 손목을 꺾는 일과 무거운 반복 작업을 줄이고, 밤에는 손목을 곧게 받쳐 주세요."
+    ],
+    warn: "갑자기 한쪽 손이 저리고 힘이 빠지며 말이 어눌하거나 얼굴이 마비되면 119에 연락하세요. 다친 뒤 붓고 열이 나면 그날 진료를 받으세요."
+  },
+  B: {
+    badge: "B",
+    color: "#152B47",
+    name: "보호·야간 관리 우선형",
+    desc: "밤에 저려 깨는 상태 — 손목을 중립으로 받쳐 재우고, 무리한 동작을 줄이며 시작합니다",
+    lines: [
+      "<b>오늘부터 밤에는 손목을 0° 중립으로 받쳐 재우세요.</b> 전완까지 오는 부목을 끼고, 없으면 수건을 5~7cm로 말아 손목 밑에 댑니다.",
+      "낮에는 손목이 굽거나 젖혀진 자세(베개·마우스·스마트폰)를 피하고, 30~40분마다 1~2분 손목을 곧게 펴고 쉽니다.",
+      "<b>활주 1단계</b>(아래 4번)는 저림이 심해지지 않는 범위에서 하루 2~3회, 10회씩 보조로 하세요.",
+      "부목을 꼈는데도 2주 뒤에 밤에 계속 깬다면 진료를 받아 원인과 중증도를 확인하세요. 수건·부목만으로 충분하지 않은 경우가 있습니다."
+    ],
+    warn: "밤 각성이 늘거나 손 저림이 30분 넘게 이어지면 활주를 멈추고 진료를 받아 보세요."
+  },
+  C: {
+    badge: "C",
+    color: "#4C6B52",
+    name: "습관·활주 관리형",
+    desc: "가볍고 간헐적인 상태 — 손목을 꺾는 습관을 고치고 활주를 보조로 합니다",
+    lines: [
+      "밤에 가끔 저린다면 부목(또는 수건 받침)을 준비하고, 저리지 않는 날에도 손목 자세를 점검하세요.",
+      "키보드·마우스·스마트폰·운전에서 손목이 꺾인 채 굳지 않게 30~40분마다 1~2분 손목을 곧게 펴고 쉽니다.",
+      "정중신경 활주 1단계(4번)를 하루 2~3회, 10회씩 해 보세요. 저림이 심해지면 멈춥니다.",
+      "밤 각성이나 저림이 잦아지거나, 물건을 떨어뜨리거나 엄지 두덩이 꺼져 보이면 진료를 받아 보세요."
+    ],
+    warn: "운동 중·후에 저림이 30초 이상 심해지거나 다음 날 밤 각성이 늘면 양을 줄이거나 멈추세요."
+  }
+};
+
+/* ══════════ 화면 ══════════ */
+(function () {
+  var flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
+  var alertBox = document.getElementById("redAlert");
+  var salesArea = document.getElementById("salesArea");
+  var resultCard = document.getElementById("resultCard");
+  var hint = document.getElementById("hint");
+  var quiz = document.getElementById("quiz");
+  var resultType = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { reduceMotion = false; }
+
+  function scrollTo(el) {
+    if (!el || !el.scrollIntoView) return;
+    try { el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+
+  function anyFlag() {
+    var on = false;
+    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) { on = true; } }
+    return on;
+  }
+
+  function refreshSales() {
+    var hide = shouldHideSales(anyFlag(), resultType);
+    salesArea.classList.toggle("hide", hide);
+  }
+
+  function refreshFlags() {
+    for (var i = 0; i < flagBoxes.length; i++) {
+      var box = flagBoxes[i];
+      var label = box.closest ? box.closest(".flag") : null;
+      if (label) label.classList.toggle("on", box.checked);
+    }
+    var on = anyFlag();
+    var wasOn = alertBox.classList.contains("show");
+    alertBox.classList.toggle("show", on);
+    if (on) {
+      resultCard.classList.remove("show");
+      resultType = null;
+      if (!wasOn) scrollTo(alertBox);
+    }
+    refreshSales();
+  }
+
+  for (var f = 0; f < flagBoxes.length; f++) {
+    flagBoxes[f].addEventListener("change", refreshFlags);
+  }
+
+  var allRadios = document.querySelectorAll(".opt input");
+  for (var r = 0; r < allRadios.length; r++) {
+    allRadios[r].addEventListener("change", function () {
+      var group = quiz.querySelectorAll('input[name="' + this.name + '"]');
+      for (var g = 0; g < group.length; g++) {
+        var box = group[g].closest ? group[g].closest(".opt") : null;
+        if (box) box.classList.toggle("on", group[g].checked);
+      }
+    });
+  }
+
+  function readAnswers() {
+    var answers = {};
+    var keys = ["q1", "q2", "q3", "q4", "q5"];
+    for (var k = 0; k < keys.length; k++) {
+      var el = quiz.querySelector('input[name="' + keys[k] + '"]:checked');
+      if (el) answers[keys[k]] = el.value;
+    }
+    return answers;
+  }
+
+  quiz.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (anyFlag()) { scrollTo(alertBox); return; }
+    var answers = readAnswers();
+    if (!answers.q1 || !answers.q2 || !answers.q3 || !answers.q4 || !answers.q5) {
+      hint.classList.add("show");
+      return;
+    }
+    hint.classList.remove("show");
+    renderResult(computeResult(answers));
+  });
+
+  function renderResult(res) {
+    resultType = res.type;
+    var info = TYPE_INFO[res.type];
+    var badge = document.getElementById("rTypeBadge");
+    badge.textContent = info.badge;
+    badge.style.background = info.color;
+    document.getElementById("rTypeName").textContent = info.name;
+    document.getElementById("rTypeDesc").textContent = info.desc;
+    document.getElementById("resultSub").textContent = res.type === "A"
+      ? "먼저 진료로 원인을 확인한 뒤, 이 점검을 다시 해 보세요."
+      : "오늘부터 이 순서로 하시면 됩니다.";
+    document.getElementById("rScores").innerHTML =
+      '<span class="score">부위 ' + ["엄지·검지·중지·약지 절반", "새끼손가락·목·손 전체", "애매"][res.scores.site] + "</span>" +
+      '<span class="score">밤 각성 ' + ["거의 없음", "가끔(주 1~2회)", "거의 매일"][res.scores.night] + "</span>" +
+      '<span class="score">손 털기 ' + ["안 함", "가끔 나아짐", "확실히 나아짐"][res.scores.flick] + "</span>" +
+      '<span class="score">' + (res.other ? "다른 원인 신호 있음" : "다른 원인 신호 없음") + "</span>" +
+      '<span class="score">' + (res.sign ? "확인할 신호 있음" : "확인할 신호 없음") + "</span>";
+    var items = [];
+    for (var i = 0; i < info.lines.length; i++) {
+      items.push("<li>" + info.lines[i] + "</li>");
+    }
+    document.getElementById("rDo").innerHTML = items.join("");
+    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 멈추세요</b> · " + info.warn;
+    var nerveEl = document.getElementById("rNerve");
+    if (res.type !== "A" && res.ambiguous) {
+      nerveEl.innerHTML = "<b>저리는 부위가 애매하다고 답하셨습니다.</b> 이 안내는 엄지·검지·중지·약지 절반이 저리는 전형적인 손목터널증후군에 맞춘 내용입니다. " +
+        "새끼손가락이 주로 저리거나 목에서 내려오면 다른 원인일 수 있으니 진료로 확인하세요.";
+    } else if (res.type !== "A" && res.other === 1) {
+      nerveEl.innerHTML = "<b>엄지 쪽 손목 통증이나 팔꿈치 앞쪽 압통이 있다고 답하셨습니다.</b> 드퀘르벵 건초염이나 원회내근 증후군이 함께 있을 수 있어, " +
+        "증상이 이어지면 진료로 감별해 보세요.";
+    } else {
+      nerveEl.innerHTML = "";
+    }
+    var fn = document.getElementById("rFunc");
+    if (res.type !== "A" && res.sign === 1) {
+      fn.innerHTML = "<b>엄지 두덩이 조금씩 꺼져 보인다고 답하셨습니다.</b> 지금은 보호·야간 관리부터 시작하지만, 가능하면 진료를 받아 무지구 위축이 맞는지 확인해 보세요. " +
+        "엄지 벌리기가 약해지거나 물건을 자주 떨어뜨리면 운동을 멈추고 진료가 먼저입니다.";
+      fn.classList.add("show");
+    } else if (res.type !== "A" && res.night >= 1) {
+      fn.innerHTML = "<b>2주 기록을 먼저 만들면 판단이 쉬워집니다.</b> 매주 ‘밤에 저려 깬 횟수’와 ‘낮 저림 0~10점’을 같은 수첩에 적어 두세요. " +
+        "부목과 습관이 효과가 있는지 숫자로 보입니다.";
+      fn.classList.add("show");
+    } else {
+      fn.classList.remove("show");
+      fn.innerHTML = "";
+    }
+    resultCard.classList.add("show");
+    refreshSales();
+    scrollTo(resultCard);
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    quiz.reset();
+    var opts = document.querySelectorAll(".opt");
+    for (var i = 0; i < opts.length; i++) { opts[i].classList.remove("on"); }
+    resultCard.classList.remove("show");
+    resultType = null;
+    refreshSales();
+    scrollTo(document.getElementById("checkCard"));
+  });
+
+  /* 판매 영역 그리기 */
+  (function renderSales() {
+    var g = SITE_CONFIG.groble;
+    var banner = document.getElementById("grobleBanner");
+    if (!g || g.visible === false) {
+      banner.style.display = "none";
+    } else {
+      document.getElementById("groblePrice").textContent = g.price || "";
+      var btn = document.getElementById("grobleBtn");
+      var soon = document.getElementById("grobleSoon");
+      if (g.url) {
+        btn.textContent = g.label || "안내서 보기";
+        btn.href = g.url;
+      } else {
+        btn.removeAttribute("href");
+        btn.style.opacity = ".55";
+        btn.style.cursor = "default";
+        btn.textContent = g.label || "안내서 보기";
+        soon.textContent = "판매 링크를 준비 중입니다.";
+      }
+    }
+
+    var list = document.getElementById("itemList");
+    var items = [];
+    for (var i = 0; i < (SITE_CONFIG.coupang || []).length; i++) {
+      if (SITE_CONFIG.coupang[i].visible !== false) items.push(SITE_CONFIG.coupang[i]);
+    }
+    if (!items.length) {
+      document.getElementById("adNote").style.display = "none";
+    }
+    var html = "";
+    for (var j = 0; j < items.length; j++) {
+      var it = items[j];
+      var link = it.url
+        ? '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>'
+        : '<a class="go wait">쿠팡 링크 준비 중</a>';
+      html += '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
+        "<p>" + it.desc + "</p>" +
+        '<div class="why"><b style="color:#152B47">왜 추천하나요</b> · ' + it.why + "</div>" +
+        link + "</div>";
+    }
+    list.innerHTML = html;
+    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
+  })();
+
+  /* 근거 모달 */
+  var modal = document.getElementById("evidenceModal");
+  var lastFocus = null;
+  document.getElementById("openEvidence").addEventListener("click", function () {
+    lastFocus = this;
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeModal() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById("closeEvidence").addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
