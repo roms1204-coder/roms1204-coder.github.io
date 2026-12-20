@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T16:03:24+09:00",
+  "updated_at": "2026-12-20T21:53:25+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 22,
+  "count": 25,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -762,6 +762,72 @@
       "doi": "10.1001/jamanetworkopen.2021.0254",
       "pmid": "33635329",
       "updated_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-20-pfps",
+      "slug": "pfps",
+      "title_ko": "슬개대퇴 통증 증후군 (PFPS)",
+      "aliases": [
+        "슬개대퇴통증증후군",
+        "슬개대퇴 증후군",
+        "러너스니",
+        "무릎 앞쪽 통증",
+        "Patellofemoral Pain Syndrome",
+        "PFPS"
+      ],
+      "part": "관절·근육",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.2519/jospt.2019.0302",
+      "pmid": "31475628",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-tos",
+      "slug": "tos",
+      "title_ko": "흉곽출구증후군 (TOS)",
+      "aliases": [
+        "흉곽출구증후군",
+        "팔저림 흉곽출구",
+        "사각근 증후군",
+        "Thoracic Outlet Syndrome",
+        "TOS"
+      ],
+      "part": "신경",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1007/s00701-022-05193-y",
+      "pmid": "35319532",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-rcr-rehab",
+      "slug": "rcr-rehab",
+      "title_ko": "회전근개 봉합술 후 재활",
+      "aliases": [
+        "회전근개 봉합술 재활",
+        "어깨 회전근개 수술 후 재활",
+        "Rotator Cuff Repair Rehabilitation",
+        "RCR rehab"
+      ],
+      "part": "수술 후 재활",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1016/j.jse.2021.06.017",
+      "pmid": "34303366",
+      "updated_at": "2026-12-20"
     }
   ]
 }
