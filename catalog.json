@@ -1,0 +1,767 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-20T16:03:24+09:00",
+  "parts": [
+    "관절·근육",
+    "신경",
+    "수술 후 재활",
+    "내장기·전신"
+  ],
+  "statuses": [
+    "live",
+    "rnd_pending"
+  ],
+  "count": 22,
+  "items": [
+    {
+      "id": "2026-12-11-wrist-check",
+      "slug": "wrist-check",
+      "title_ko": "드퀘르벵 건초염 (엄지 쪽 손목 통증)",
+      "aliases": [
+        "드퀘르벵",
+        "드퀘르뱅",
+        "드퀘르뱅 건초염",
+        "엄지 건초염",
+        "엄지 쪽 손목 통증",
+        "요골 경상돌기 건초염",
+        "엄지 힘줄 건초염",
+        "De Quervain's tenosynovitis",
+        "De Quervain tenosynovitis",
+        "De Quervain",
+        "Radial Styloid Tenosynovitis"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/wrist-check/",
+      "groble_url": "https://www.groble.im/products/AMq36y",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "엄지 스파이카 부목·보호대",
+          "url": "https://link.coupang.com/a/joABmzl0tE"
+        },
+        {
+          "name": "버티컬 인체공학 마우스",
+          "url": "https://link.coupang.com/a/joAELKec5Q"
+        }
+      ],
+      "doi": "10.1016/j.jht.2025.09.001",
+      "pmid": "41298159",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "2026-12-12-trigger-finger",
+      "slug": "trigger-finger",
+      "title_ko": "방아쇠수지 (협착성 건초염)",
+      "aliases": [
+        "방아쇠 수지",
+        "방아쇠 손가락",
+        "방아쇠손가락",
+        "탄발지",
+        "협착성 건초염",
+        "손가락 걸림",
+        "손가락 잠김",
+        "Trigger Finger",
+        "Trigger Digit",
+        "Stenosing Tenosynovitis"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/trigger-finger/",
+      "groble_url": "https://www.groble.im/products/x7kfcK",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "손가락 부목(핑거 스플린트)",
+          "url": "https://link.coupang.com/a/jqehEQ1EVU"
+        },
+        {
+          "name": "손가락 냉온 찜질팩",
+          "url": "https://link.coupang.com/a/jqekyhpV48"
+        }
+      ],
+      "doi": "10.1177/0269215520932619",
+      "pmid": "32539454",
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-pttd",
+      "slug": "pttd",
+      "title_ko": "후경골근 건기능장애 (PTTD)",
+      "aliases": [
+        "후경골근 기능부전",
+        "후경골근건병증",
+        "후경골근 힘줄",
+        "후경골근 건",
+        "편평족",
+        "평발",
+        "성인 편평족",
+        "Posterior Tibial Tendon Dysfunction",
+        "Posterior Tibial Tendon Insufficiency",
+        "PTTD",
+        "PTTI",
+        "Adult-Acquired Flatfoot Deformity",
+        "Progressive Collapsing Foot Deformity"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/pttd/",
+      "groble_url": "https://www.groble.im/products/da4XsY",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 서포트 기능성 인솔",
+          "url": "https://link.coupang.com/a/jqABxs4Fz2"
+        },
+        {
+          "name": "루프 밴드(발목 고리형)",
+          "url": "https://link.coupang.com/a/jqAFEKApjM"
+        }
+      ],
+      "doi": "10.1136/bmjsem-2018-000430",
+      "pmid": "30271611",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-cnslbp",
+      "slug": "cnslbp",
+      "title_ko": "비특이적 만성 요통 (CNSLBP)",
+      "aliases": [
+        "비특이적 만성 요통",
+        "만성 요통",
+        "만성 허리 통증",
+        "요통",
+        "허리 통증",
+        "Chronic Nonspecific Low Back Pain",
+        "Nonspecific Low Back Pain",
+        "Chronic Low Back Pain",
+        "CNSLBP",
+        "CLBP",
+        "NSLBP"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/cnslbp/",
+      "groble_url": "https://www.groble.im/products/aUETpJ",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "두꺼운 운동 매트",
+          "url": "https://link.coupang.com/a/jrR9R9Suyq"
+        },
+        {
+          "name": "힙밴드(저항 밴드) 세트",
+          "url": "https://link.coupang.com/a/jrSbqLFGh2"
+        }
+      ],
+      "doi": "10.1002/14651858.CD009790.pub2",
+      "pmid": "34580864",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "2026-12-14-rcrsp",
+      "slug": "rcrsp",
+      "title_ko": "회전근개 어깨 통증 (RCRSP)",
+      "aliases": [
+        "회전근개",
+        "회전근개 질환",
+        "회전근개 건병증",
+        "회전근개 힘줄병증",
+        "어깨 충돌증후군",
+        "견봉하 통증",
+        "Rotator Cuff Related Shoulder Pain",
+        "Rotator Cuff Tendinopathy",
+        "Rotator Cuff Pain",
+        "RCRSP"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/rcrsp/",
+      "groble_url": "https://www.groble.im/products/ejvKiv",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "고무 밴드(튜빙 세트)",
+          "url": "https://link.coupang.com/a/js5nR63fcO"
+        },
+        {
+          "name": "가벼운 아령 1kg 2개",
+          "url": "https://link.coupang.com/a/js5pRM8H6q"
+        }
+      ],
+      "doi": "10.2519/jospt.2025.13182",
+      "pmid": "40165544",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "2026-12-15-koa",
+      "slug": "koa",
+      "title_ko": "무릎 골관절염 (KOA)",
+      "aliases": [
+        "무릎 골관절염",
+        "무릎 관절염",
+        "무릎 퇴행성 관절염",
+        "퇴행성 무릎관절염",
+        "Knee Osteoarthritis",
+        "Knee OA",
+        "KOA"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/koa/",
+      "groble_url": "https://www.groble.im/products/daEmsY",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "저항 밴드(루프밴드) 세트",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        },
+        {
+          "name": "무릎 슬리브(압박 보호대)",
+          "url": "https://link.coupang.com/a/juvqzK7964"
+        }
+      ],
+      "doi": "10.1016/j.joca.2019.06.011",
+      "pmid": "31278997",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-16-neck",
+      "slug": "neck",
+      "title_ko": "비특이적 경부통 (NSNP)",
+      "aliases": [
+        "비특이적 경부통",
+        "경부통",
+        "목 통증",
+        "만성 목 통증",
+        "목 근육 통증",
+        "Nonspecific Neck Pain",
+        "Non-specific Neck Pain",
+        "Neck Pain",
+        "NSNP"
+      ],
+      "part": "신경",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/neck/",
+      "groble_url": "https://www.groble.im/products/f4Nvge",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "탄력 밴드(저항 밴드) 세트",
+          "url": "https://link.coupang.com/a/jwa5jm1UPI"
+        },
+        {
+          "name": "경추 베개(목 지지 베개)",
+          "url": "https://link.coupang.com/a/jwa67PKvHE"
+        }
+      ],
+      "doi": "10.3238/arztebl.m2025.0119",
+      "pmid": "40665902",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-tkr",
+      "slug": "tkr",
+      "title_ko": "슬관절 전치환술 후 홈케어 (TKR)",
+      "aliases": [
+        "슬관절 전치환술",
+        "슬관절 전치환술 후 재활",
+        "무릎 인공관절",
+        "무릎 인공관절 치환술",
+        "무릎 인공관절 수술",
+        "무릎 수술 후 재활",
+        "Total Knee Arthroplasty",
+        "Total Knee Replacement",
+        "Knee Arthroplasty",
+        "TKR",
+        "TKA"
+      ],
+      "part": "수술 후 재활",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/tkr/",
+      "groble_url": "https://www.groble.im/products/hr2wft",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "무릎 전용 냉찜질 랩 (젤 아이스팩)",
+          "url": "https://link.coupang.com/a/jwLEpk7r5g"
+        },
+        {
+          "name": "저항 루프 밴드 (약~중강도)",
+          "url": "https://link.coupang.com/a/jwLGsnBf0C"
+        }
+      ],
+      "doi": "10.1093/ptj/pzag058",
+      "pmid": "42506877",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-17-tennis-elbow",
+      "slug": "tennis-elbow",
+      "title_ko": "외측 상과 건병증 (테니스 엘보, LET)",
+      "aliases": [
+        "테니스 엘보",
+        "테니스 엘보우",
+        "외측 상과염",
+        "외측 상과 건병증",
+        "외측 상과 힘줄병증",
+        "팔꿈치 바깥쪽 통증",
+        "Lateral Epicondylalgia",
+        "Lateral Epicondylitis",
+        "Lateral Elbow Pain",
+        "Tennis Elbow",
+        "LET"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/tennis-elbow/",
+      "groble_url": "https://www.groble.im/products/JWAakR",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "저중량 덤벨(0.5kg 두 개)",
+          "url": "https://link.coupang.com/a/jxMfSydZPE"
+        },
+        {
+          "name": "팔꿈치 압박 밴드(엘보 스트랩)",
+          "url": "https://link.coupang.com/a/jxMjxxmtIi"
+        }
+      ],
+      "doi": "10.2519/jospt.2022.0302",
+      "pmid": "36453071",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-lumbar-discectomy",
+      "slug": "lumbar-discectomy",
+      "title_ko": "요추 추간판 제거술 후 홈케어",
+      "aliases": [
+        "요추 디스크 수술",
+        "허리 디스크 수술",
+        "요추 추간판 제거술",
+        "요추 추간판 절제술",
+        "미세현미경 디스크 제거술",
+        "디스크 수술 후 재활",
+        "허리 디스크 수술 후 재활",
+        "Lumbar Discectomy",
+        "Microdiscectomy",
+        "Lumbar Microdiscectomy",
+        "Lumbar Disc Herniation Surgery"
+      ],
+      "part": "수술 후 재활",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/lumbar-discectomy/",
+      "groble_url": "https://www.groble.im/products/VAWpLk",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "두꺼운 요가매트 (10mm 이상 NBR)",
+          "url": "https://link.coupang.com/a/jyypuGTq1s"
+        },
+        {
+          "name": "의자용 요추 지지 쿠션 (허리 쿠션)",
+          "url": "https://link.coupang.com/a/jyyq4WJ2nA"
+        }
+      ],
+      "doi": "10.14245/ns.2550094.047",
+      "pmid": "40625002",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-plantar-fasciitis",
+      "slug": "plantar-fasciitis",
+      "title_ko": "족저근막염 (발바닥 뒤꿈치 통증)",
+      "aliases": [
+        "족저근막염",
+        "족저 근막염",
+        "발바닥 통증",
+        "뒤꿈치 통증",
+        "발뒤꿈치 통증",
+        "아침 첫발 통증",
+        "Plantar Fasciitis",
+        "Plantar Heel Pain",
+        "Heel Pain"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/plantar-fasciitis/",
+      "groble_url": "https://www.groble.im/products/ZrB3hC",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 지지·뒤꿈치 쿠션 기성 깔창",
+          "url": "https://link.coupang.com/a/jyGlVy8W0O"
+        },
+        {
+          "name": "라크로스 마사지볼 (발바닥 이완용)",
+          "url": "https://link.coupang.com/a/jyGoc85Gfs"
+        }
+      ],
+      "doi": "10.2519/jospt.2023.0303",
+      "pmid": "38037331",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-18-achilles",
+      "slug": "achilles",
+      "title_ko": "중간부 아킬레스 건병증",
+      "aliases": [
+        "아킬레스건염",
+        "아킬레스 건병증",
+        "아킬레스 건염",
+        "아킬레스 힘줄병증",
+        "아킬레스 통증",
+        "종아리 뒤 통증",
+        "Achilles Tendinopathy",
+        "Midportion Achilles Tendinopathy",
+        "Achilles Tendinitis",
+        "Achilles"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/achilles/",
+      "groble_url": "https://www.groble.im/products/pc8k39",
+      "youtube_url": "https://youtube.com/shorts/UeQt7lZDr74",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721227685543857460",
+      "coupang_links": [
+        {
+          "name": "뒤꿈치 리프트 패드 (뒤꿈치 쿠션)",
+          "url": "https://link.coupang.com/a/jzr1VAmnxA"
+        },
+        {
+          "name": "폼롤러 (종아리 근육 이완용)",
+          "url": "https://link.coupang.com/a/jzr3cX10Ca"
+        }
+      ],
+      "doi": "10.2519/jospt.2024.0302",
+      "pmid": "39611662",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-18-hamstring",
+      "slug": "hamstring",
+      "title_ko": "햄스트링 좌상 (허벅지 뒤 근육·힘줄 이행부 손상)",
+      "aliases": [
+        "햄스트링",
+        "햄스트링 부상",
+        "햄스트링 파열",
+        "허벅지 뒤 통증",
+        "허벅지 뒤 근육 손상",
+        "Hamstring Strain",
+        "Hamstring Strain Injury",
+        "Hamstring Injury",
+        "HSI"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/hamstring/",
+      "groble_url": "https://www.groble.im/products/QZ4CnF",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "폼롤러 (허벅지·엉덩이 근육 이완용)",
+          "url": "https://link.coupang.com/a/jzr3cX10Ca"
+        },
+        {
+          "name": "탄력 저항 밴드 (가벼운 강도 롱 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "doi": "10.2519/jospt.2022.0301",
+      "pmid": "35164536",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-aclr",
+      "slug": "aclr",
+      "title_ko": "전방십자인대 재건술(ACLR) 후 12주 홈 재활",
+      "aliases": [
+        "전방십자인대",
+        "전방십자인대 재건술",
+        "전방십자인대 수술",
+        "십자인대 수술",
+        "십자인대 재건",
+        "ACLR",
+        "ACL Reconstruction",
+        "Anterior Cruciate Ligament Reconstruction",
+        "ACL"
+      ],
+      "part": "수술 후 재활",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/aclr/",
+      "groble_url": "https://www.groble.im/products/KLWRDL",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "무릎 냉찜질 팩·냉찜질 랩",
+          "url": "https://link.coupang.com/a/jwLEpk7r5g"
+        },
+        {
+          "name": "운동용 루프 밴드 (저항 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "doi": "10.1136/bjsports-2022-106158",
+      "pmid": "36731908",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-cts",
+      "slug": "cts",
+      "title_ko": "손목터널증후군 (정중신경 압박, 밤 손저림)",
+      "aliases": [
+        "손목터널증후군",
+        "수근관증후군",
+        "손목 터널",
+        "손목터널",
+        "손저림",
+        "밤 손저림",
+        "정중신경 압박",
+        "Carpal Tunnel Syndrome",
+        "Carpal Tunnel",
+        "CTS"
+      ],
+      "part": "신경",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/cts/",
+      "groble_url": "https://www.groble.im/products/4EA9BV",
+      "youtube_url": "https://youtube.com/shorts/79AIOFgMLb4",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7720682683549945109",
+      "coupang_links": [
+        {
+          "name": "손목 고정 부목 (전완형 야간 부목)",
+          "url": "https://link.coupang.com/a/jAo3VkWgh2"
+        },
+        {
+          "name": "인체공학 버티컬 마우스",
+          "url": "https://link.coupang.com/a/joAELKec5Q"
+        }
+      ],
+      "doi": "10.2519/jospt.2026.0301",
+      "pmid": "41919928",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-ankle-sprain",
+      "slug": "ankle-sprain",
+      "title_ko": "외측 발목 염좌 및 만성 발목 불안정성 (LAS·CAI)",
+      "aliases": [
+        "발목 염좌",
+        "발목 삠",
+        "발목 접질림",
+        "발목 접질렀을 때",
+        "만성 발목 불안정성",
+        "발목 불안정",
+        "Lateral Ankle Sprain",
+        "Chronic Ankle Instability",
+        "Ankle Sprain",
+        "LAS",
+        "CAI"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/ankle-sprain/",
+      "groble_url": "https://www.groble.im/products/rCAY4q",
+      "youtube_url": "https://youtube.com/shorts/4gpN6-2JePQ",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7720948902941166869",
+      "coupang_links": [
+        {
+          "name": "반강성·스트랩형 발목 보호대",
+          "url": "https://link.coupang.com/a/jA93oO6uE8"
+        },
+        {
+          "name": "탄력 저항 밴드 (루프 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "doi": "10.2519/jospt.2021.0302",
+      "pmid": "33789434",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-20-frozen-shoulder",
+      "slug": "frozen-shoulder",
+      "title_ko": "유착성 관절낭염(동결견·오십견, Adhesive Capsulitis)",
+      "aliases": [
+        "오십견",
+        "동결견",
+        "유착성 관절낭염",
+        "어깨 관절낭염",
+        "어깨가 굳음",
+        "Adhesive Capsulitis",
+        "Frozen Shoulder",
+        "Shoulder Stiffness"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://roms1204-coder.github.io/frozen-shoulder/",
+      "groble_url": "https://www.groble.im/products/WsexvT",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        },
+        {
+          "name": "가벼운 아령 (0.5~2kg)",
+          "url": "https://link.coupang.com/a/js5pRM8H6q"
+        }
+      ],
+      "doi": "10.2519/jospt.2013.0302",
+      "pmid": "23636125",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "rnd-cubital-tunnel",
+      "slug": "cubital-tunnel",
+      "title_ko": "팔꿈치터널증후군 (척골신경 포착)",
+      "aliases": [
+        "팔꿈치터널증후군",
+        "팔꿈치 터널",
+        "팔꿈치터널",
+        "주관증후군",
+        "척골신경 포착",
+        "척골신경병증",
+        "새끼손가락 저림",
+        "Cubital Tunnel Syndrome",
+        "Ulnar Neuropathy at the Elbow",
+        "CuTS",
+        "UNE"
+      ],
+      "part": "신경",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1016/j.jhsa.2023.05.014",
+      "pmid": "37422755",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "rnd-meniscus-rehab",
+      "slug": "meniscus-rehab",
+      "title_ko": "반월상연골 봉합·절제술 후 재활",
+      "aliases": [
+        "반월상연골",
+        "반월상 연골",
+        "반월상연골 파열",
+        "반월상연골 수술",
+        "반월상연골 봉합술",
+        "반월상연골 절제술",
+        "반월판",
+        "Meniscus Repair and Meniscectomy",
+        "Meniscus Surgery",
+        "Meniscus Repair",
+        "Meniscal Repair",
+        "Meniscectomy",
+        "Meniscus Tear"
+      ],
+      "part": "수술 후 재활",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1002/ksa.12674",
+      "pmid": "40353298",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "rnd-gtps",
+      "slug": "gtps",
+      "title_ko": "대전자 통증 증후군 (GTPS)",
+      "aliases": [
+        "대전자 통증 증후군",
+        "대전자통증증후군",
+        "대전자 활낭염",
+        "전자 활낭염",
+        "고관절 대전자 통증",
+        "엉덩이 바깥쪽 통증",
+        "Greater Trochanteric Pain Syndrome",
+        "Gluteal Tendinopathy",
+        "Trochanteric Bursitis",
+        "GTPS"
+      ],
+      "part": "관절·근육",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.2519/jospt.2023.11890",
+      "pmid": "37561820",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "rnd-piriformis",
+      "slug": "piriformis",
+      "title_ko": "이상근 증후군 (좌골신경 포착)",
+      "aliases": [
+        "이상근 증후군",
+        "이상근증후군",
+        "이상근",
+        "좌골신경 포착",
+        "엉덩이 깊은 통증",
+        "Piriformis Syndrome",
+        "Deep Gluteal Syndrome",
+        "Sciatic Nerve Entrapment"
+      ],
+      "part": "신경",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1007/s00402-026-06571-2",
+      "pmid": "43079113",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "rnd-tha-rehab",
+      "slug": "tha-rehab",
+      "title_ko": "고관절 인공관절 치환술(THA) 후 재활",
+      "aliases": [
+        "고관절 인공관절",
+        "고관절 인공관절 치환술",
+        "고관절 수술 후 재활",
+        "인공 고관절",
+        "엉덩이 인공관절",
+        "고관절 인공관절 수술",
+        "Total Hip Arthroplasty",
+        "Total Hip Replacement",
+        "Hip Arthroplasty",
+        "THA",
+        "THR"
+      ],
+      "part": "수술 후 재활",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": null,
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [],
+      "doi": "10.1001/jamanetworkopen.2021.0254",
+      "pmid": "33635329",
+      "updated_at": "2026-12-19"
+    }
+  ]
+}
