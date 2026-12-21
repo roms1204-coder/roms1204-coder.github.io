@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low Back Pain Self-Check (3 Minutes) | Gentle Day</title>
+<meta name="description" content="Persistent low back pain rarely improves with total rest. Use this free 3-minute educational self-check to screen red flags, organize your symptoms, and try one gentle starter exercise reviewed by a licensed physical therapist.">
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://bodychecknote.com/en/cnslbp/" />
+<style>
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --surface-alt: #f2ece2;
+  --ink: #1e2826;
+  --muted: #52605c;
+  --accent: #2b5d56;
+  --accent-dark: #1f4640;
+  --accent-soft: #e6efed;
+  --warn: #a63d24;
+  --warn-soft: #fbefeb;
+  --warn-border: #e4b6aa;
+  --border: #dfd6c8;
+  --radius: 16px;
+  --shadow: 0 8px 28px rgba(30, 40, 38, 0.06);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink);
+  background: var(--bg);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.65rem;
+  color: var(--ink);
+}
+p { margin: 0 0 1rem; }
+a { color: var(--accent); }
+button, input { font-family: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.wrap {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.topbar {
+  border-bottom: 1px solid var(--border);
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 60px;
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--ink);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+}
+.top-tag {
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.hero {
+  padding: 52px 0 38px;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-size: clamp(2rem, 5.2vw, 3.1rem);
+  max-width: 18ch;
+  margin-bottom: 16px;
+}
+.hero-lead {
+  font-size: clamp(1.02rem, 2.2vw, 1.15rem);
+  color: var(--muted);
+  max-width: 60ch;
+  margin-bottom: 24px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.96rem;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 180ms var(--ease), background-color 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(43, 93, 86, 0.2);
+}
+.btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+.btn-secondary {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+.btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.section {
+  padding: 28px 0;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow);
+}
+.card-warn {
+  background: var(--warn-soft);
+  border-color: var(--warn-border);
+}
+.card-soft {
+  background: var(--surface-alt);
+  border-color: var(--border);
+  box-shadow: none;
+}
+.section-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.section-label-warn {
+  color: var(--warn);
+}
+.three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.mini-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.mini-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+.mini-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+.check-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.flag-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+}
+.flag-item:hover { border-color: var(--warn); }
+.flag-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--warn);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.flag-item strong {
+  display: block;
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+.flag-item span {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.alert-box {
+  margin-top: 18px;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1.5px solid var(--warn-border);
+  background: #fff8f6;
+  animation: fadeSlide 260ms var(--ease);
+}
+.alert-box h3 {
+  color: var(--warn);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+.alert-list {
+  margin: 10px 0 14px;
+  padding-left: 20px;
+}
+.alert-list li { margin-bottom: 6px; }
+.progress-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+.progress-fill {
+  height: 100%;
+  width: 20%;
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 280ms var(--ease);
+}
+.q-title {
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  margin-bottom: 16px;
+}
+.options {
+  display: grid;
+  gap: 10px;
+}
+.option-btn {
+  width: 100%;
+  text-align: left;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 15px 16px;
+  cursor: pointer;
+  color: var(--ink);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  transition: border-color 160ms var(--ease), background-color 160ms var(--ease), transform 160ms var(--ease);
+}
+.option-btn:hover {
+  border-color: var(--accent);
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+.option-btn.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.opt-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.opt-text strong { display: block; font-size: 0.98rem; margin-bottom: 2px; }
+.opt-text span { display: block; font-size: 0.87rem; color: var(--muted); }
+.quiz-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.text-btn {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 6px;
+  cursor: pointer;
+}
+.text-btn:hover { color: var(--ink); }
+.text-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.result-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+.outcome-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.pill-a { background: var(--warn-soft); color: var(--warn); }
+.pill-b { background: #fdf3df; color: #8a5600; }
+.pill-c { background: var(--accent-soft); color: var(--accent); }
+.load-meter {
+  min-width: 140px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  text-align: center;
+}
+.load-score {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+.load-label {
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.result-grid {
+  display: grid;
+  gap: 16px;
+}
+.result-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.result-block h3 {
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+.result-block ul, .result-block ol {
+  margin: 0;
+  padding-left: 20px;
+}
+.result-block li { margin-bottom: 6px; }
+.exercise-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-top: 16px;
+}
+.svg-frame {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+}
+.svg-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.rx-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+.rx-chip {
+  background: var(--surface-alt);
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: center;
+}
+.rx-chip strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+.rx-chip span {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.offer-box {
+  margin-top: 22px;
+  background: var(--surface-alt);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 20px;
+  align-items: center;
+}
+.offer-box h3 {
+  font-size: 1.45rem;
+}
+.locked-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.locked-list li {
+  font-size: 0.93rem;
+  padding-left: 24px;
+  position: relative;
+}
+.locked-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+.offer-cta {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+.offer-meta {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.faq-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+details.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+details.faq-item summary {
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after {
+  content: "+";
+  font-size: 1.25rem;
+  color: var(--accent);
+  font-weight: 400;
+  transition: transform 180ms var(--ease);
+}
+details.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+details.faq-item p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.footer {
+  margin-top: 40px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.footer strong { color: var(--ink); }
+.disclaimer {
+  background: var(--surface-alt);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+.hidden { display: none !important; }
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 760px) {
+  .three-grid, .exercise-layout, .offer-box {
+    grid-template-columns: 1fr;
+  }
+  .card, .offer-box { padding: 20px; }
+  .hero { padding: 36px 0 26px; }
+  .rx-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .top-tag { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Gentle Day</a>
+    <span class="top-tag">Patient Education · @BodyCheckNote</span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Free 3-Minute Self-Check · Licensed PT Reviewed</div>
+      <h1>When low back pain lasts past 3 months, resting it all day backfires.</h1>
+      <p class="hero-lead">Persistent, non-specific low back pain is often a sensitized alarm system—not ongoing tissue damage. Answer 5 quick questions to screen for warning signs, map your next step, and try one gentle starter exercise today.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#safety-screen">Start the 3-minute check</a>
+        <a class="btn btn-secondary" href="#evidence">How this guide works</a>
+      </div>
+      <div class="trust-strip" aria-label="Quality and privacy standards">
+        <span class="trust-item">Aligned with current US physical therapy guidelines</span>
+        <span class="trust-item">Reviewed by a licensed PT</span>
+        <span class="trust-item">Private: answers stay on your device</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="overview-title">
+    <div class="wrap">
+      <h2 id="overview-title">What this 3-minute check helps you identify</h2>
+      <div class="three-grid">
+        <div class="mini-card">
+          <h3>1. Where it hurts</h3>
+          <p>Central ache, one-sided hip tightness, or nerve tingling down the leg each call for a different starting pace.</p>
+        </div>
+        <div class="mini-card">
+          <h3>2. Red flags first</h3>
+          <p>Six quick safety checks flag symptoms that need a physician or physical therapist exam before home exercise.</p>
+        </div>
+        <div class="mini-card">
+          <h3>3. Today's safe start</h3>
+          <p>Get one gentle starter exercise with clear sets, reps, and a 0–10 pain rule—no guesswork or heavy bracing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="safety-screen" aria-labelledby="rf-title">
+    <div class="wrap">
+      <div class="card card-warn">
+        <div class="section-label section-label-warn">Step 1 · Safety Screen</div>
+        <h2 id="rf-title">Check if any of these warning signs apply right now</h2>
+        <p>Before answering the self-check, check any box that matches what you are experiencing. If even one applies, home exercise should wait until a clinician evaluates you.</p>
+        <div class="check-list" role="group" aria-labelledby="rf-title">
+          <label class="flag-item" for="rf-1">
+            <input type="checkbox" id="rf-1" class="rf-box">
+            <div><strong>Loss of bowel or bladder control</strong><span>New trouble holding or passing urine or stool.</span></div>
+          </label>
+          <label class="flag-item" for="rf-2">
+            <input type="checkbox" id="rf-2" class="rf-box">
+            <div><strong>Groin or "saddle" numbness</strong><span>Reduced sensation in the groin, buttocks, or inner thighs.</span></div>
+          </label>
+          <label class="flag-item" for="rf-3">
+            <input type="checkbox" id="rf-3" class="rf-box">
+            <div><strong>Progressive leg weakness or foot drop</strong><span>Trouble rising onto your toes, climbing stairs, or catching your foot when walking.</span></div>
+          </label>
+          <label class="flag-item" for="rf-4">
+            <input type="checkbox" id="rf-4" class="rf-box">
+            <div><strong>Fever or unexplained weight loss</strong><span>Ongoing fever, chills, or weight loss without trying.</span></div>
+          </label>
+          <label class="flag-item" for="rf-5">
+            <input type="checkbox" id="rf-5" class="rf-box">
+            <div><strong>History of cancer</strong><span>Current or past cancer diagnosis paired with new or worsening back pain.</span></div>
+          </label>
+          <label class="flag-item" for="rf-6">
+            <input type="checkbox" id="rf-6" class="rf-box">
+            <div><strong>Major trauma or long-term steroid use</strong><span>Pain began after a significant fall/accident, or after prolonged oral steroid medication.</span></div>
+          </label>
+        </div>
+
+        <div id="redflag-alert" class="alert-box hidden" role="alert" aria-live="assertive">
+          <h3>Pause home exercise and see a clinician first</h3>
+          <p>Because you checked one or more warning signs, this tool hides the self-check result and exercise guide offers so your safety comes first. New bowel/bladder changes or saddle numbness require <strong>urgent medical care today</strong>. Leg weakness, fever, weight loss, cancer history, trauma, or long-term steroid use should be evaluated promptly by a physician.</p>
+          <p><strong>While waiting for your visit, avoid:</strong></p>
+          <ul class="alert-list">
+            <li>Lying flat with your low back arched for long stretches, or lifting heavy objects through pain.</li>
+            <li>Pushing through exercises when pain hits 6/10 or higher.</li>
+            <li>Deep aggressive massage or forceful stretching trying to "release" the sore area.</li>
+          </ul>
+          <p><strong>Three quick lines to write down for your appointment:</strong> (1) When the pain started, (2) whether numbness or pain travels down your leg and how far, and (3) any change in bowel or bladder control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="self-check" aria-labelledby="quiz-title">
+    <div class="wrap">
+      <div class="card" id="quiz-card">
+        <div class="section-label">Step 2 · 5-Question Self-Check</div>
+        <h2 id="quiz-title">Find your best starting lane</h2>
+        <p>This is an educational check—not a medical diagnosis. Nothing you select leaves this browser tab.</p>
+
+        <div id="quiz-ui">
+          <div class="progress-row">
+            <span id="q-counter">Question 1 of 5</span>
+            <span id="q-topic">Location</span>
+          </div>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+          <div id="q-container" aria-live="polite"></div>
+          <div class="quiz-nav">
+            <button type="button" class="text-btn" id="prev-btn" disabled>&larr; Previous</button>
+            <button type="button" class="text-btn" id="restart-btn">Start over</button>
+          </div>
+        </div>
+
+        <div id="result-section" class="hidden" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="starter-exercise" aria-labelledby="ex-title">
+    <div class="wrap">
+      <div class="card">
+        <div class="section-label">Free Starter Movement</div>
+        <h2 id="ex-title">Glute Bridge — one gentle movement to start with</h2>
+        <p>Rather than arching your low back upward, drive smoothly through your heels so your hips lift in one steady line. Deep trunk muscles help support your spine like a natural corset, and graded movement helps wake them back up.</p>
+        <div class="exercise-layout">
+          <div class="svg-frame">
+            <svg viewBox="0 0 420 220" role="img" aria-labelledby="bridge-svg-title bridge-svg-desc">
+              <title id="bridge-svg-title">Glute bridge alignment diagram</title>
+              <desc id="bridge-svg-desc">Side-view illustration showing a person lying on an exercise mat with knees bent and hips lifted in a straight line from shoulders to knees, driving through the heels without arching the low back.</desc>
+              <rect x="12" y="180" width="396" height="14" rx="7" fill="#e6dfd3"/>
+              <line x1="84" y1="132" x2="266" y2="86" stroke="#2b5d56" stroke-width="2" stroke-dasharray="5 5" opacity="0.65"/>
+              <circle cx="66" cy="158" r="16" fill="#d9e4e1" stroke="#2b5d56" stroke-width="2.5"/>
+              <path d="M80 162 C98 156, 130 140, 178 118 C196 110, 212 104, 224 102 L268 88 C279 85, 287 90, 290 100 L310 174 L288 176 L266 114 L222 126 C188 138, 136 164, 92 174 Z" fill="#c8dcd7" stroke="#2b5d56" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M175 119 C190 112, 206 106, 222 102 L226 124 C208 129, 192 135, 179 141 Z" fill="#2b5d56" opacity="0.22"/>
+              <path d="M286 174 L334 174 C338 174, 340 180, 332 180 L286 180 Z" fill="#2b5d56"/>
+              <path d="M98 172 L205 172" stroke="#2b5d56" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+              <path d="M205 90 L205 56" stroke="#2b5d56" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M198 63 L205 54 L212 63" fill="none" stroke="#2b5d56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="205" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#2b5d56" font-family="Arial, sans-serif">Drive hips up smoothly</text>
+              <text x="166" y="92" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Neutral line: shoulders to knees</text>
+              <text x="316" y="208" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Push through heels</text>
+              <text x="82" y="208" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Head &amp; ribs stay relaxed</text>
+            </svg>
+          </div>
+          <div>
+            <div class="rx-row" aria-label="Starting exercise prescription">
+              <div class="rx-chip"><strong>12 reps</strong><span>per set</span></div>
+              <div class="rx-chip"><strong>2 sets</strong><span>3x per week</span></div>
+              <div class="rx-chip"><strong>2s / 3s</strong><span>hold / lower</span></div>
+            </div>
+            <ol style="padding-left:20px; margin:0 0 14px;">
+              <li>Lie on your back with knees bent, feet flat and hip-width apart, arms relaxed by your sides.</li>
+              <li>Gently exhale, squeeze your glutes, and lift your hips until your shoulders, hips, and knees line up—do not over-arch your low back.</li>
+              <li><strong>Pause 2 seconds</strong> at the top, then <strong>lower slowly for 3 seconds</strong>.</li>
+            </ol>
+            <p style="font-size:0.9rem; color:var(--muted); margin:0;"><strong>Pain rule:</strong> Keep discomfort at <strong>3–4 out of 10 or less</strong>. If pain reaches 5/10 or leg weakness appears, stop and consult a clinician. If next-morning pain rises 2+ points, cut the next session's volume in half.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="offer-box" id="guide-offer">
+        <div>
+          <div class="section-label">Locked · Full Patient Guide</div>
+          <h3>Full 12-week guide (PDF)</h3>
+          <p style="color:var(--muted); margin-bottom:0;">This free page shares one starter movement so you can test the waters safely. The complete roadmap puts every step, progression, and tracking sheet in one printable file.</p>
+          <ul class="locked-list">
+            <li>Dead Bug, Bird Dog, and Hip Hinge — plus Stage 3 Squat and Carry progressions</li>
+            <li>Day 1, Day 3, and Day 7 checklists to calm flare-producing habits</li>
+            <li>Week-by-week 12-week progression roadmap and daily morning pain log</li>
+            <li>Clinic visit memo sheet, Q&amp;A, and full clinical reference list</li>
+          </ul>
+        </div>
+        <div class="offer-cta">
+          <p class="offer-meta">Instant digital PDF · Printable · Personal use</p>
+          <a class="btn btn-primary" style="width:100%;" href="https://gentleday.gumroad.com/l/cnslbp" target="_blank" rel="noopener noreferrer">Get the full 12-week guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="evidence" aria-labelledby="ev-title">
+    <div class="wrap">
+      <div class="card card-soft">
+        <div class="section-label">Evidence &amp; FAQ</div>
+        <h2 id="ev-title">Why this guide favors gentle loading over bed rest</h2>
+        <p style="color:var(--muted);">Recommendations on this page are aligned with current US physical therapy clinical practice guidelines and major systematic reviews. Detailed clinical citations are included inside the full PDF guide.</p>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does exercise actually help persistent low back pain?</summary>
+            <p>Research suggests yes. Across 249 clinical trials, exercise therapy reduced pain by roughly 15 points on a 0–100 scale compared with no treatment or usual care, while also improving daily function. Its effects are broadly comparable to hands-on manual therapy when compared directly.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is stretching alone enough?</summary>
+            <p>A large network analysis of 89 trials (5,578 participants) found that stretching alone and single-direction extension exercise alone did not outperform no treatment for pain. Active approaches—such as Pilates-style control, aerobic movement, trunk stabilization, and resistance training—consistently ranked stronger.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What do US physical therapy guidelines recommend?</summary>
+            <p>Current clinical practice guidelines recommend trunk strength and endurance exercise, targeted core activation, multimodal exercise, aerobic movement, aquatic exercise, and general physical activity. Manual therapy is recommended alongside active exercise, while mechanical traction is not recommended for chronic low back pain with leg symptoms.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is my quiz data saved anywhere?</summary>
+            <p>No. Every calculation runs locally inside your browser. There are no logins, no cookies for tracking, and no data sent to a server.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Gentle Day</strong> · @BodyCheckNote · Educational low back pain self-check reviewed by a licensed physical therapist.</p>
+    <div class="disclaimer">For educational purposes only; not a substitute for professional medical diagnosis or treatment.</div>
+    <p style="margin:0; font-size:0.82rem;">If pain persists beyond 4–6 weeks, worsens significantly, or comes with leg weakness, bowel/bladder changes, fever, or unexplained weight loss, seek in-person medical evaluation.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var questions = [
+    {
+      id: "q1",
+      topic: "Location",
+      prompt: "Where is your pain most noticeable?",
+      options: [
+        { value: "center", title: "Center of the low back", desc: "Worse with prolonged sitting or bending forward", score: 15 },
+        { value: "one_side", title: "One side of the low back or top of the hip", desc: "Hurts more when standing on one leg", score: 15 },
+        { value: "buttock", title: "Buttock or back of the thigh", desc: "Feels tight when rising from a chair", score: 20 },
+        { value: "below_knee", title: "Below the knee or into the foot", desc: "Tingling or pain travels down the leg", score: 30 }
+      ]
+    },
+    {
+      id: "q2",
+      topic: "Trigger",
+      prompt: "When does it hurt the most?",
+      options: [
+        { value: "morning", title: "Stiff first thing in the morning", desc: "Eases up after a few minutes of moving", score: 15 },
+        { value: "sitting", title: "After sitting for a long time", desc: "Tight right as you stand and straighten up", score: 15 },
+        { value: "bending", title: "When bending or lifting", desc: "Washing your face, laundry, or lifting a child", score: 20 },
+        { value: "rest_night", title: "Even at rest or at night", desc: "Continues to ache no matter how you shift", score: 25 }
+      ]
+    },
+    {
+      id: "q3",
+      topic: "Duration",
+      prompt: "How long has this episode lasted?",
+      options: [
+        { value: "under2w", title: "Under 2 weeks", desc: "Started recently", score: 10 },
+        { value: "under3m", title: "Under 3 months", desc: "Ongoing for 1 to 2 months", score: 18 },
+        { value: "over3m", title: "Over 3 months or keeps returning", desc: "Eases up, then flares back up", score: 25 }
+      ]
+    },
+    {
+      id: "q4",
+      topic: "Nerve & Strength",
+      prompt: "How is your leg strength or sensation?",
+      options: [
+        { value: "normal", title: "Unchanged", desc: "No weakness, numbness, or tingling", score: 5 },
+        { value: "tingling", title: "Tingling, but strength feels intact", desc: "Mild altered sensation or pins-and-needles", score: 20 },
+        { value: "weak", title: "Weakness or foot catching", desc: "Stairs or rising onto your toes feels harder", score: 35 }
+      ]
+    },
+    {
+      id: "q5",
+      topic: "Medical Screen",
+      prompt: "Do any of the following apply to you?",
+      options: [
+        { value: "none", title: "None of these apply", desc: "Clear on all items below", score: 0 },
+        { value: "cauda", title: "Bowel/bladder changes or groin numbness", desc: "Reduced sensation in the saddle area", score: 40 },
+        { value: "systemic", title: "Fever, unexplained weight loss, or cancer history", desc: "General systemic symptoms", score: 40 },
+        { value: "trauma", title: "Major trauma or long-term steroid use", desc: "Possible fracture risk", score: 40 }
+      ]
+    }
+  ];
+
+  var state = { index: 0, answers: {} };
+  var rfBoxes = Array.prototype.slice.call(document.querySelectorAll(".rf-box"));
+  var rfAlert = document.getElementById("redflag-alert");
+  var quizUi = document.getElementById("quiz-ui");
+  var qCounter = document.getElementById("q-counter");
+  var qTopic = document.getElementById("q-topic");
+  var progressFill = document.getElementById("progress-fill");
+  var qContainer = document.getElementById("q-container");
+  var prevBtn = document.getElementById("prev-btn");
+  var restartBtn = document.getElementById("restart-btn");
+  var resultSection = document.getElementById("result-section");
+  var guideOffer = document.getElementById("guide-offer");
+  var quizCard = document.getElementById("quiz-card");
+
+  function hasTopRedFlag() {
+    return rfBoxes.some(function (b) { return b.checked; });
+  }
+
+  function syncRedFlags() {
+    var flagged = hasTopRedFlag();
+    if (flagged) {
+      rfAlert.classList.remove("hidden");
+      resultSection.classList.add("hidden");
+      guideOffer.classList.add("hidden");
+      quizCard.classList.add("hidden");
+    } else {
+      rfAlert.classList.add("hidden");
+      quizCard.classList.remove("hidden");
+      guideOffer.classList.remove("hidden");
+      if (Object.keys(state.answers).length === questions.length) {
+        renderResult();
+      } else {
+        resultSection.classList.add("hidden");
+        quizUi.classList.remove("hidden");
+        renderQuestion();
+      }
+    }
+  }
+
+  function renderQuestion() {
+    var q = questions[state.index];
+    qCounter.textContent = "Question " + (state.index + 1) + " of " + questions.length;
+    qTopic.textContent = q.topic;
+    progressFill.style.width = ((state.index + 1) / questions.length * 100) + "%";
+    prevBtn.disabled = state.index === 0;
+
+    var html = "<h3 class=\"q-title\">" + q.prompt + "</h3><div class=\"options\">";
+    q.options.forEach(function (opt, idx) {
+      var sel = state.answers[q.id] === opt.value ? " selected" : "";
+      html += "<button type=\"button\" class=\"option-btn" + sel + "\" data-val=\"" + opt.value + "\">" +
+        "<span class=\"opt-num\" aria-hidden=\"true\">" + (idx + 1) + "</span>" +
+        "<span class=\"opt-text\"><strong>" + opt.title + "</strong><span>" + opt.desc + "</span></span>" +
+        "</button>";
+    });
+    html += "</div>";
+    qContainer.innerHTML = html;
+
+    Array.prototype.slice.call(qContainer.querySelectorAll(".option-btn")).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.answers[q.id] = btn.getAttribute("data-val");
+        Array.prototype.slice.call(qContainer.querySelectorAll(".option-btn")).forEach(function (b) {
+          b.classList.remove("selected");
+        });
+        btn.classList.add("selected");
+        setTimeout(function () {
+          if (hasTopRedFlag()) return;
+          if (state.index < questions.length - 1) {
+            state.index += 1;
+            renderQuestion();
+          } else {
+            renderResult();
+          }
+        }, 140);
+      });
+    });
+  }
+
+  function calcScore() {
+    var total = 0;
+    questions.forEach(function (q) {
+      var chosen = q.options.find(function (o) { return o.value === state.answers[q.id]; });
+      if (chosen) total += chosen.score;
+    });
+    return Math.min(total, 100);
+  }
+
+  function renderResult() {
+    if (hasTopRedFlag()) {
+      resultSection.classList.add("hidden");
+      guideOffer.classList.add("hidden");
+      return;
+    }
+    var a = state.answers;
+    var score = calcScore();
+    var band = score >= 65 ? "High" : (score >= 40 ? "Moderate" : "Mild");
+    var outcome = "C";
+    if (a.q5 && a.q5 !== "none" || a.q4 === "weak") {
+      outcome = "A";
+    } else if (a.q3 === "under2w" || a.q1 === "below_knee" || a.q2 === "rest_night" || a.q4 === "tingling") {
+      outcome = "B";
+    }
+
+    quizUi.classList.add("hidden");
+    resultSection.classList.remove("hidden");
+
+    if (outcome === "A") {
+      guideOffer.classList.add("hidden");
+      resultSection.innerHTML = "<div class=\"result-header\"><div><span class=\"outcome-pill pill-a\">Outcome A · See a Clinician First</span>" +
+        "<h3>Get checked before starting home exercises</h3></div></div>" +
+        "<div class=\"result-grid\">" +
+        "<div class=\"result-block\"><h3>Why evaluation comes first</h3>" +
+        "<p style=\"margin:0;\">Your answers include signs that deserve an in-person exam before loading your back. Bowel/bladder changes or groin numbness are urgent warning signs, and leg weakness needs screening for nerve compression. Fever, unexplained weight loss, cancer history, long-term steroid use, or major trauma also call for medical review first.</p></div>" +
+        "<div class=\"result-block\"><h3>What to avoid until you are evaluated</h3><ul>" +
+        "<li>Lying flat with your low back deeply arched, or lifting heavy items through pain.</li>" +
+        "<li>Pushing through workouts at 6/10 pain or higher.</li>" +
+        "<li>Deep aggressive digging massage or forceful stretching into the sore spot.</li></ul></div>" +
+        "<div class=\"result-block\"><h3>Three lines to bring to your appointment</h3><ol>" +
+        "<li>When the pain began.</li>" +
+        "<li>Whether tingling or pain travels down your leg—and how far.</li>" +
+        "<li>Any change in bowel or bladder control.</li></ol></div></div>" +
+        "<div class=\"quiz-nav\"><button type=\"button\" class=\"text-btn\" id=\"res-edit\">Edit answers</button><button type=\"button\" class=\"text-btn\" id=\"res-reset\">Start over</button></div>";
+    } else if (outcome === "B") {
+      guideOffer.classList.remove("hidden");
+      resultSection.innerHTML = "<div class=\"result-header\"><div><span class=\"outcome-pill pill-b\">Outcome B · Calm the Pain First</span>" +
+        "<h3>Load management comes before harder exercise</h3></div>" +
+        "<div class=\"load-meter\"><div class=\"load-score\">" + score + "</div><div class=\"load-label\">Load Index · " + band + " (not diagnostic)</div></div></div>" +
+        "<div class=\"result-grid\">" +
+        "<div class=\"result-block\"><h3>What this pattern suggests</h3>" +
+        "<p style=\"margin:0;\">Your symptoms are either recent or include noticeable leg irritation. Many recent flare-ups calm down within 2 to 4 weeks, though staying completely in bed tends to slow recovery.</p></div>" +
+        "<div class=\"result-block\"><h3>Your 2-week starter focus</h3><ol>" +
+        "<li>Take short, frequent walks on flat ground (10–15 minutes at a time).</li>" +
+        "<li>Start lying on your back with 10 calm breaths and 10 gentle pelvic tilts.</li>" +
+        "<li>When bending or lifting, send your hips back and bend your knees together.</li></ol></div>" +
+        "<div class=\"result-block\"><h3>When to reassess (Week 2)</h3>" +
+        "<p style=\"margin:0;\">If pain settles, gradually step up to Stage 1 progressive loading. If pain stays unchanged or leg tingling spreads farther down the leg, schedule an exam with a clinician or physical therapist.</p></div></div>" +
+        "<div class=\"quiz-nav\"><button type=\"button\" class=\"text-btn\" id=\"res-edit\">Edit answers</button><button type=\"button\" class=\"text-btn\" id=\"res-reset\">Start over</button></div>";
+    } else {
+      guideOffer.classList.remove("hidden");
+      resultSection.innerHTML = "<div class=\"result-header\"><div><span class=\"outcome-pill pill-c\">Outcome C · Progressive Loading</span>" +
+        "<h3>Small, steady movement often beats total rest</h3></div>" +
+        "<div class=\"load-meter\"><div class=\"load-score\">" + score + "</div><div class=\"load-label\">Load Index · " + band + " (not diagnostic)</div></div></div>" +
+        "<div class=\"result-grid\">" +
+        "<div class=\"result-block\"><h3>What matters most right now</h3>" +
+        "<p style=\"margin:0;\">Persistent low back pain past 3 months is often your nervous system staying overly protective rather than ongoing injury. Total rest tends to leave your spine stiffer and less tolerant of daily tasks.</p></div>" +
+        "<div class=\"result-block\"><h3>Daily 10-minute 3-rule framework</h3><ol>" +
+        "<li>Move gently each day within a <strong>3–4 out of 10</strong> pain ceiling.</li>" +
+        "<li>Never hold one posture past <strong>40 minutes</strong>. Set a timer and walk for 2 minutes.</li>" +
+        "<li>If next-morning pain rises <strong>2+ points</strong>, cut tomorrow's volume in half.</li></ol></div>" +
+        "<div class=\"result-block\"><h3>Three habits that quietly slow progress</h3>" +
+        "<p style=\"margin:0;\">Staying in bed all day when sore, rounding your back to lift heavy loads, and pushing for \"one more rep\" through sharp pain. Try the free Glute Bridge starter below.</p></div></div>" +
+        "<div class=\"quiz-nav\"><button type=\"button\" class=\"text-btn\" id=\"res-edit\">Edit answers</button><button type=\"button\" class=\"text-btn\" id=\"res-reset\">Start over</button></div>";
+    }
+
+    document.getElementById("res-edit").addEventListener("click", function () {
+      resultSection.classList.add("hidden");
+      quizUi.classList.remove("hidden");
+      renderQuestion();
+    });
+    document.getElementById("res-reset").addEventListener("click", function () {
+      state.index = 0;
+      state.answers = {};
+      resultSection.classList.add("hidden");
+      quizUi.classList.remove("hidden");
+      guideOffer.classList.remove("hidden");
+      renderQuestion();
+    });
+  }
+
+  prevBtn.addEventListener("click", function () {
+    if (state.index > 0) {
+      state.index -= 1;
+      renderQuestion();
+    }
+  });
+  restartBtn.addEventListener("click", function () {
+    state.index = 0;
+    state.answers = {};
+    renderQuestion();
+  });
+  rfBoxes.forEach(function (box) {
+    box.addEventListener("change", syncRedFlags);
+  });
+
+  renderQuestion();
+})();
+</script>
+</body>
+</html>

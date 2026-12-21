@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achilles Tendon Self-Check &amp; Starter Exercise | Gentle Day</title>
+  <meta name="description" content="Free 5-question self-check for mid-portion Achilles tendon pain 2–6 cm above the heel. Red-flag safety screen, pain rules, and one starter 3-second heel drop.">
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://bodychecknote.com/en/achilles/" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE3;
+      --ink: #1D2B36;
+      --ink-muted: #52606B;
+      --line: #E2D9CB;
+      --accent: #B85A3A;
+      --accent-dark: #97462B;
+      --sage: #2F6655;
+      --sage-bg: #EBF4F0;
+      --amber: #8A5A12;
+      --amber-bg: #FDF4E3;
+      --red: #9E2F2F;
+      --red-bg: #FCEEEE;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 16px;
+      z-index: 100;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus { left: 0; }
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header.site-header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 60px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .header-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    main { padding: 36px 0 64px; }
+    .hero {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      margin: 0 0 12px;
+    }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.75rem); }
+    h2 { font-size: clamp(1.4rem, 3.2vw, 1.8rem); }
+    h3 { font-size: 1.15rem; }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      max-width: 62ch;
+      margin: 0 0 20px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin-bottom: 22px;
+    }
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .trust-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--sage);
+      flex-shrink: 0;
+    }
+    .hero-visual {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (min-width: 680px) {
+      .hero-visual { grid-template-columns: 230px 1fr; padding: 24px 28px; }
+    }
+    .diagram-box {
+      background: var(--surface-warm);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .diagram-box svg { width: 100%; max-width: 210px; height: auto; display: block; }
+    .zone-legend {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.94rem;
+    }
+    .zone-legend li { display: flex; align-items: flex-start; gap: 10px; }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+    .step-section { margin-top: 40px; }
+    .step-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 1px 2px rgba(29, 43, 54, 0.03);
+    }
+    @media (min-width: 680px) {
+      .card { padding: 28px; }
+    }
+    .red-flag-card {
+      border-left: 4px solid var(--red);
+    }
+    .flag-list {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .flag-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      background: #fff;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+    .flag-option:hover { border-color: #C9B5A5; background: #FFFDFB; }
+    .flag-option input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--red);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .flag-option.is-checked {
+      border-color: var(--red);
+      background: var(--red-bg);
+    }
+    .alert-banner {
+      margin-top: 18px;
+      padding: 18px 20px;
+      border-radius: var(--radius-sm);
+      background: var(--red-bg);
+      border: 1px solid #E3B3B3;
+      color: #5C1A1A;
+      animation: fadeSlide 240ms var(--ease);
+    }
+    .alert-banner h3 { color: var(--red); margin-bottom: 6px; }
+    .alert-banner p { margin: 0 0 8px; font-size: 0.96rem; }
+    .alert-banner p:last-child { margin-bottom: 0; }
+    .q-block {
+      border: 0;
+      padding: 18px 0;
+      margin: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .q-block:last-of-type { border-bottom: 0; padding-bottom: 6px; }
+    .q-block legend {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink);
+      margin-bottom: 10px;
+      padding: 0;
+    }
+    .radio-grid { display: grid; gap: 8px; }
+    .radio-opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      background: #fff;
+      font-size: 0.95rem;
+      transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+    }
+    .radio-opt:hover { border-color: #BFC8CE; }
+    .radio-opt input[type="radio"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .radio-opt:has(input:checked) {
+      border-color: var(--accent);
+      background: #FCF5F1;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 0;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 180ms var(--ease), transform 140ms var(--ease);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink-muted);
+      border: 1px solid var(--line);
+      padding: 0 18px;
+      font-size: 0.92rem;
+    }
+    .btn-ghost:hover { border-color: var(--ink-muted); color: var(--ink); }
+    .form-msg {
+      font-size: 0.9rem;
+      color: var(--red);
+      margin: 10px 0 0;
+    }
+    .result-card {
+      margin-top: 20px;
+      border-radius: var(--radius);
+      padding: 22px;
+      border: 1px solid var(--line);
+      animation: fadeSlide 260ms var(--ease);
+    }
+    .result-a { background: var(--red-bg); border-color: #E3B3B3; }
+    .result-b { background: var(--amber-bg); border-color: #E6CF9E; }
+    .result-c { background: var(--sage-bg); border-color: #B7D4C9; }
+    .result-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      background: rgba(255,255,255,0.75);
+      color: var(--ink);
+    }
+    .result-card ul { margin: 12px 0 0; padding-left: 20px; }
+    .result-card li { margin-bottom: 6px; }
+    .exercise-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 14px;
+      align-items: start;
+    }
+    @media (min-width: 680px) {
+      .exercise-layout { grid-template-columns: 240px 1fr; }
+    }
+    .spec-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 14px;
+    }
+    .spec-pill {
+      font-size: 0.84rem;
+      font-weight: 600;
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .steps-list { padding-left: 20px; margin: 10px 0 0; }
+    .steps-list li { margin-bottom: 8px; }
+    .traffic-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    @media (min-width: 680px) {
+      .traffic-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .traffic-tile {
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      font-size: 0.9rem;
+    }
+    .tile-green { background: var(--sage-bg); border: 1px solid #C2DBD1; }
+    .tile-amber { background: var(--amber-bg); border: 1px solid #EBD7AE; }
+    .tile-red { background: var(--red-bg); border: 1px solid #E8C0C0; }
+    .traffic-tile strong { display: block; margin-bottom: 4px; color: var(--ink); }
+    .note-box {
+      margin-top: 16px;
+      padding: 13px 16px;
+      background: var(--surface-warm);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .offer-card {
+      background: var(--ink);
+      color: #F4EFE8;
+      border-radius: var(--radius);
+      padding: 26px 24px;
+    }
+    @media (min-width: 680px) { .offer-card { padding: 32px; } }
+    .offer-card h2 { color: #FFFFFF; }
+    .offer-card p { color: #D7DFE4; margin: 0 0 14px; }
+    .offer-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.95rem;
+      color: #F4EFE8;
+    }
+    .offer-list li { display: flex; gap: 10px; align-items: flex-start; }
+    .offer-check { color: #E8A286; font-weight: 700; }
+    .offer-meta {
+      font-size: 0.85rem;
+      color: #C2CDD4;
+      margin-top: 12px;
+      margin-bottom: 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+    .faq-item:last-child { border-bottom: 0; }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 0;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      color: var(--ink);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease);
+    }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item p {
+      margin: 0 0 16px;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+    footer.site-footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 44px;
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+    }
+    .disclaimer-line {
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+    .hidden { display: none !important; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Gentle Day</a>
+      <span class="header-tag">Achilles Self-Check</span>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" id="top">
+      <section class="hero">
+        <span class="eyebrow">Free Physical Therapy Self-Check</span>
+        <h1>Stiff, aching Achilles 2–6 cm above your heel?</h1>
+        <p class="hero-sub">Find out whether it is time to see a clinician first, calm the pain first, or begin gentle progressive loading — then try one starter exercise designed to protect your tendon.</p>
+        <div class="trust-row">
+          <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Aligned with 2024 US physical therapy guidelines</span>
+          <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Reviewed by a licensed physical therapist</span>
+          <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Free &middot; No signup required</span>
+        </div>
+        <div class="hero-visual">
+          <div class="diagram-box">
+            <svg viewBox="0 0 220 220" role="img" aria-labelledby="anat-title anat-desc">
+              <title id="anat-title">Mid-portion Achilles tendon location</title>
+              <desc id="anat-desc">Editorial side profile of a lower leg and heel highlighting the mid-portion zone 2 to 6 cm above the heel bone and the lower attachment zone.</desc>
+              <path d="M92 22 C88 60, 84 96, 86 128 C88 148, 84 166, 74 176 C66 184, 70 198, 88 200 C118 202, 166 202, 184 196 C192 193, 190 182, 178 179 C158 174, 134 166, 124 146 C118 134, 118 110, 122 86 C128 58, 126 36, 120 22" fill="#EFE5D8" stroke="#1D2B36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M93 34 C93 66, 93 96, 95 128 C96 146, 94 166, 88 182" fill="none" stroke="#7F8C94" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+              <rect x="84" y="110" width="20" height="42" rx="10" fill="#B85A3A" opacity="0.24" stroke="#B85A3A" stroke-width="2"/>
+              <circle cx="91" cy="175" r="8" fill="#8A5A12" opacity="0.24" stroke="#8A5A12" stroke-width="1.8"/>
+              <line x1="78" y1="110" x2="56" y2="110" stroke="#B85A3A" stroke-width="1.4"/>
+              <line x1="78" y1="152" x2="56" y2="152" stroke="#B85A3A" stroke-width="1.4"/>
+              <line x1="62" y1="110" x2="62" y2="152" stroke="#B85A3A" stroke-width="1.6"/>
+              <text x="12" y="128" font-size="10.5" font-weight="700" fill="#B85A3A" font-family="sans-serif">2–6 cm</text>
+              <text x="12" y="141" font-size="9.5" fill="#52606B" font-family="sans-serif">(1–2.5 in)</text>
+              <line x1="98" y1="175" x2="134" y2="175" stroke="#8A5A12" stroke-width="1.2" stroke-dasharray="3 2"/>
+              <text x="138" y="178" font-size="9.5" font-weight="600" fill="#8A5A12" font-family="sans-serif">Attachment</text>
+              <text x="142" y="100" font-size="9.5" fill="#52606B" font-family="sans-serif">Calf</text>
+              <text x="142" y="112" font-size="9.5" fill="#52606B" font-family="sans-serif">muscle</text>
+            </svg>
+          </div>
+          <div>
+            <h3>Where it hurts matters</h3>
+            <p style="margin:0;color:var(--ink-muted);font-size:0.95rem;">Before starting any exercise, confirm the exact tender spot along the back of your ankle:</p>
+            <ul class="zone-legend">
+              <li><span class="swatch" style="background:#B85A3A;"></span><span><strong>Mid-portion (2–6 cm / 1–2.5 in above heel bone):</strong> Classic Achilles tendinopathy zone, often stiff on your first steps in the morning.</span></li>
+              <li><span class="swatch" style="background:#8A5A12;"></span><span><strong>Attachment zone (within 2 cm / 0.8 in of heel bone):</strong> Needs flat-ground exercises only — avoid dropping your heel off a step edge.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="step-section" id="red-flags" aria-labelledby="rf-heading">
+        <p class="step-label">Step 1 of 3 &middot; Safety First</p>
+        <h2 id="rf-heading">Check for red flags before you exercise</h2>
+        <div class="card red-flag-card">
+          <p style="margin:0;color:var(--ink-muted);">Check any item that applies to you right now. If none apply, move on to Step 2.</p>
+          <ul class="flag-list">
+            <li><label class="flag-option"><input type="checkbox" data-rf="1"><span>Sudden &ldquo;pop&rdquo; or feeling kicked in the back of the ankle, or unable to stand on your tiptoes</span></label></li>
+            <li><label class="flag-option"><input type="checkbox" data-rf="2"><span>Numbness, tingling, burning, reduced feeling, or new weakness in the sole of your foot or toes</span></label></li>
+            <li><label class="flag-option"><input type="checkbox" data-rf="3"><span>Both Achilles tendons hurt along with morning body stiffness, low back pain, eye inflammation, or skin plaques</span></label></li>
+            <li><label class="flag-option"><input type="checkbox" data-rf="4"><span>Pain started after recent fluoroquinolone antibiotics (such as ciprofloxacin), a steroid injection into the same tendon, or multiple painful tendons</span></label></li>
+            <li><label class="flag-option"><input type="checkbox" data-rf="5"><span>The area is red, hot, and swollen, you have a fever, or a wound/blister is oozing fluid</span></label></li>
+            <li><label class="flag-option"><input type="checkbox" data-rf="6"><span>Severe night pain at rest with unexplained weight loss, or bruising and inability to bear weight after a fall or impact</span></label></li>
+          </ul>
+          <div id="rf-alert" class="alert-banner hidden" role="alert" aria-live="polite">
+            <h3>Pause home exercise &amp; see a clinician first</h3>
+            <p>You checked one or more safety signs that need an in-person medical exam before starting loading exercises. The self-check result and paid guide offer are hidden to keep safety first.</p>
+            <p><strong>Urgent signs:</strong> For a sudden &ldquo;pop&rdquo; or inability to bear weight, avoid walking on it, keep your ankle supported, and seek same-day orthopedic or urgent care. For fever, spreading redness, or draining skin, seek immediate care.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="step-section" id="self-check" aria-labelledby="sc-heading">
+        <p class="step-label">Step 2 of 3 &middot; 1-Minute Check</p>
+        <h2 id="sc-heading">5-question self-check</h2>
+        <div class="card">
+          <form id="check-form" novalidate>
+            <fieldset class="q-block">
+              <legend>1. Where does it hurt most?</legend>
+              <div class="radio-grid">
+                <label class="radio-opt"><input type="radio" name="q1" value="mid"><span>2-6 cm (about 2 inches) above the heel bone, tender in the middle of the tendon</span></label>
+                <label class="radio-opt"><input type="radio" name="q1" value="insertional"><span>Right where the tendon attaches to the heel bone (within 2 cm)</span></label>
+                <label class="radio-opt"><input type="radio" name="q1" value="other"><span>Somewhere else, such as the calf muscle belly or front of the ankle</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="q-block">
+              <legend>2. How long has this pain been going on?</legend>
+              <div class="radio-grid">
+                <label class="radio-opt"><input type="radio" name="q2" value="acute"><span>Less than 2 weeks</span></label>
+                <label class="radio-opt"><input type="radio" name="q2" value="subacute"><span>2 weeks to 3 months</span></label>
+                <label class="radio-opt"><input type="radio" name="q2" value="chronic"><span>3 months or longer</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="q-block">
+              <legend>3. Over the past week, what has your pain acted like?</legend>
+              <div class="radio-grid">
+                <label class="radio-opt"><input type="radio" name="q3" value="morning"><span>Stiff in the morning, then eases after a few steps</span></label>
+                <label class="radio-opt"><input type="radio" name="q3" value="moderate"><span>A manageable 3 out of 10 during walking or exercise</span></label>
+                <label class="radio-opt"><input type="radio" name="q3" value="high"><span>6 or higher out of 10, or noticeably worse the next morning</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="q-block">
+              <legend>4. With a hand on the wall, what happens when you lift onto one heel?</legend>
+              <div class="radio-grid">
+                <label class="radio-opt"><input type="radio" name="q4" value="easy"><span>Lifts smoothly with no pain</span></label>
+                <label class="radio-opt"><input type="radio" name="q4" value="tender"><span>Lifts up, but hurts above the heel</span></label>
+                <label class="radio-opt"><input type="radio" name="q4" value="hard"><span>Hard to lift, or calf pain stops me</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="q-block">
+              <legend>5. Do you have tingling, burning, or pain at rest at night?</legend>
+              <div class="radio-grid">
+                <label class="radio-opt"><input type="radio" name="q5" value="no"><span>No</span></label>
+                <label class="radio-opt"><input type="radio" name="q5" value="sometimes"><span>Sometimes</span></label>
+                <label class="radio-opt"><input type="radio" name="q5" value="often"><span>Often</span></label>
+              </div>
+            </fieldset>
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">See my starting track</button>
+              <button type="button" class="btn btn-ghost" id="reset-btn">Reset answers</button>
+            </div>
+            <p id="form-error" class="form-msg hidden" role="alert"></p>
+          </form>
+          <div id="self-check-result" class="hidden" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="step-section" id="starter-exercise" aria-labelledby="ex-heading">
+        <p class="step-label">Step 3 of 3 &middot; Free Starter Exercise</p>
+        <h2 id="ex-heading">Flat-ground 3-second heel drop</h2>
+        <div class="card">
+          <p style="margin:0;color:var(--ink-muted);">Only try this starter exercise if you checked <strong>zero</strong> red flags and your pain is calm enough to tolerate light loading.</p>
+          <div class="spec-strip">
+            <span class="spec-pill">15 reps &times; 2 sets (starter preview)</span>
+            <span class="spec-pill">Every other day</span>
+            <span class="spec-pill">3-second slow lower</span>
+          </div>
+          <div class="exercise-layout">
+            <div class="diagram-box">
+              <svg viewBox="0 0 220 200" role="img" aria-labelledby="ex-svg-title ex-svg-desc">
+                <title id="ex-svg-title">Flat-ground 3-second eccentric heel drop</title>
+                <desc id="ex-svg-desc">Illustration of lifting up on both feet beside a wall and lowering slowly on the sore leg over 3 seconds to flat ground.</desc>
+                <line x1="16" y1="172" x2="204" y2="172" stroke="#1D2B36" stroke-width="2"/>
+                <line x1="178" y1="24" x2="178" y2="172" stroke="#9AA6AE" stroke-width="3"/>
+                <path d="M62 42 L68 118 L70 144 C70 154, 78 164, 96 168 L124 168 C130 168, 130 159, 122 157 L96 153 C88 150, 84 138, 84 120 L84 42" fill="#EFE5D8" stroke="#1D2B36" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M104 42 L112 114 L120 138 C122 146, 132 158, 150 166 L160 166 C166 166, 166 158, 158 155 L140 146 C132 140, 128 122, 124 102 L120 42" fill="#DDE6E3" stroke="#2F6655" stroke-width="1.8" stroke-linejoin="round" opacity="0.85"/>
+                <path d="M48 114 L48 154" stroke="#B85A3A" stroke-width="2.6" stroke-linecap="round"/>
+                <polyline points="41,146 48,156 55,146" fill="none" stroke="#B85A3A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="18" y="130" font-size="11" font-weight="700" fill="#B85A3A" font-family="sans-serif">3 sec</text>
+                <text x="18" y="143" font-size="9.5" fill="#52606B" font-family="sans-serif">lower</text>
+                <text x="18" y="28" font-size="10" font-weight="700" fill="#1D2B36" font-family="sans-serif">1. Rise on 2 feet</text>
+                <text x="18" y="42" font-size="10" fill="#2F6655" font-family="sans-serif">2. Lower on 1 foot</text>
+              </svg>
+            </div>
+            <div>
+              <p style="margin:0 0 8px;font-size:0.95rem;"><strong>Optional warm-up:</strong> Light wall calf stretch, 30 seconds &times; 2 reps (gentle tension only, never bounce).</p>
+              <ol class="steps-list">
+                <li>Stand on a flat, firm floor with one hand lightly resting on a wall or counter for balance.</li>
+                <li>Rise up smoothly onto the balls of <strong>both</strong> feet.</li>
+                <li>Shift your weight onto the <strong>sore leg</strong> and lift the other foot slightly off the floor.</li>
+                <li>Count <strong>&ldquo;one, two, three&rdquo;</strong> as you lower your heel gently all the way to the floor — do not drop suddenly.</li>
+                <li>Rest 60–90 seconds between sets. Keep the same calm pace whether your knee is straight or slightly bent.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="traffic-grid">
+            <div class="traffic-tile tile-green">
+              <strong>0–3 / 10 during exercise</strong>
+              Safe zone. Stay with your current sets and reps.
+            </div>
+            <div class="traffic-tile tile-amber">
+              <strong>4–5 / 10 during exercise</strong>
+              Acceptable only if tomorrow morning feels no stiffer than today.
+            </div>
+            <div class="traffic-tile tile-red">
+              <strong>6+ / 10 or worse next morning</strong>
+              Reduce your load or reps by 20%. Pause if pain persists over 24 hours.
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>Attachment pain note:</strong> If tenderness sits within 2 cm (0.8 in) right on the heel bone, stay on flat ground — avoid deep heel drops off a step edge.
+          </div>
+        </div>
+      </section>
+
+      <section class="step-section" id="full-guide" aria-labelledby="guide-heading">
+        <div class="offer-card">
+          <p class="step-label" style="color:#E8A286;">Complete 12-Week Program</p>
+          <h2 id="guide-heading">Ready for the full 12-week roadmap?</h2>
+          <p>The free preview above covers your starter flat-ground exercise. The full Gentle Day digital PDF on Gumroad walks you step by step through all 4 progressive exercises, daily habit swaps, and return-to-running milestones.</p>
+          <ul class="offer-list">
+            <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>All 4 progressive exercises (flat-ground drops, step-edge drops, standing &amp; seated raises) with backpack loading rules</span></li>
+            <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>Day 1 load-relief checklist &amp; Day 3 habit swaps to calm morning stiffness</span></li>
+            <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>12-week progression table, printable weekly morning-pain log &amp; clinic memo sheet</span></li>
+            <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>Footwear, stairs, shockwave, injection &amp; return-to-running guidance + clinical references</span></li>
+          </ul>
+          <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/achilles" target="_blank" rel="noopener noreferrer">Get the full 12-week guide</a>
+          <p class="offer-meta">Instant PDF download &middot; $5 USD &middot; Educational patient guide</p>
+        </div>
+      </section>
+
+      <section class="step-section" id="faq" aria-labelledby="faq-heading">
+        <p class="step-label">Evidence &amp; FAQ</p>
+        <h2 id="faq-heading">Common questions, plain answers</h2>
+        <div class="card">
+          <p style="margin:0 0 12px;color:var(--ink-muted);font-size:0.95rem;">This tool follows current US physical therapy guidance emphasizing progressive calf loading and patient education as first-line care for mid-portion Achilles tendinopathy. This self-check is educational and is not a diagnosis.</p>
+          <details class="faq-item">
+            <summary>Should I stop exercising until the pain is completely zero?</summary>
+            <p>Usually not. Research suggests waiting passively tends to produce worse 3-month outcomes than active, graded loading. Staying at 0–3 out of 10 during exercise (or 4–5 only if next-morning stiffness stays steady) often helps tendons adapt safely.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why lower for 3 full seconds instead of bouncing?</summary>
+            <p>Slow lowering puts controlled tension through the Achilles tendon, signaling tendon cells to build strength and capacity. Fast, bouncy reps add abrupt spike loads without giving the tendon steady stimulus.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I just stretch my calf every day instead?</summary>
+            <p>A light 30-second wall stretch works well as a gentle warm-up, but stretching alone has weaker evidence than progressive loading. Avoid deep heel-lowering stretches off a step when pain is acute or right on the heel bone.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does recovery typically take?</summary>
+            <p>Most programs measure meaningful progress over 12 weeks, with strength and comfort often continuing to improve up to 12 months. Plan on steady checkpoints rather than overnight change.</p>
+          </details>
+          <details class="faq-item">
+            <summary>When should I book an appointment with a clinician?</summary>
+            <p>Schedule an evaluation if 6 weeks of consistent home loading bring no change, if pain climbs to 6 or higher, or if any red flag appears (sudden pop, nerve symptoms, swelling with heat/fever, or trauma).</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclaimer-line">For educational purposes only; not a substitute for professional medical diagnosis or treatment.</p>
+      <p style="margin:0;">&copy; Gentle Day &middot; @BodyCheckNote &middot; Patient education reviewed by a licensed physical therapist.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const rfBoxes = Array.from(document.querySelectorAll('input[data-rf]'));
+      const rfAlert = document.getElementById('rf-alert');
+      const checkForm = document.getElementById('check-form');
+      const formError = document.getElementById('form-error');
+      const resultBox = document.getElementById('self-check-result');
+      const offerSection = document.getElementById('full-guide');
+      const resetBtn = document.getElementById('reset-btn');
+      let currentOutcome = null;
+
+      function hasRedFlag() {
+        return rfBoxes.some(function (b) { return b.checked; });
+      }
+
+      function syncVisibility() {
+        const flagged = hasRedFlag();
+        rfBoxes.forEach(function (b) {
+          b.closest('.flag-option').classList.toggle('is-checked', b.checked);
+        });
+        rfAlert.classList.toggle('hidden', !flagged);
+        if (flagged) {
+          resultBox.classList.add('hidden');
+          offerSection.classList.add('hidden');
+        } else {
+          if (currentOutcome) {
+            resultBox.classList.remove('hidden');
+          }
+          offerSection.classList.toggle('hidden', currentOutcome === 'A');
+        }
+      }
+
+      rfBoxes.forEach(function (b) {
+        b.addEventListener('change', syncVisibility);
+      });
+
+      checkForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (hasRedFlag()) {
+          syncVisibility();
+          rfAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        const data = new FormData(checkForm);
+        const q1 = data.get('q1');
+        const q2 = data.get('q2');
+        const q3 = data.get('q3');
+        const q4 = data.get('q4');
+        const q5 = data.get('q5');
+
+        if (!q1 || !q2 || !q3 || !q4 || !q5) {
+          formError.textContent = 'Please answer all 5 questions to see your starting track.';
+          formError.classList.remove('hidden');
+          return;
+        }
+        formError.classList.add('hidden');
+
+        let score = 0;
+        if (q1 === 'mid') score += 1;
+        if (q1 === 'insertional' || q1 === 'other') score += 2;
+        if (q2 === 'acute' || q2 === 'subacute') score += 1;
+        if (q2 === 'chronic') score += 2;
+        if (q3 === 'morning' || q3 === 'moderate') score += 1;
+        if (q3 === 'high') score += 2;
+        if (q4 === 'tender') score += 1;
+        if (q4 === 'hard') score += 2;
+
+        if (q5 === 'often' || (q5 === 'sometimes' && score >= 6)) {
+          currentOutcome = 'A';
+          resultBox.className = 'result-card result-a';
+          resultBox.innerHTML =
+            '<span class="result-badge">Track A &middot; See a clinician first</span>' +
+            '<h3>Schedule a medical or physical therapy exam before loading</h3>' +
+            '<p style="margin:0 0 8px;">Your answers include nerve-like symptoms, resting night pain, or multiple elevated factors. Home loading exercises should wait until a clinician evaluates the tendon and rules out other causes.</p>' +
+            '<ul>' +
+              '<li>Bring notes on when symptoms started, exact spot of tenderness, and any recent medications.</li>' +
+              '<li>Keep walking gentle and avoid stairs overload or stretching hard until assessed.</li>' +
+              '<li>If you develop sudden loss of push-off, swelling with heat/fever, or numbness, seek prompt care.</li>' +
+            '</ul>';
+        } else if (q3 === 'high' || q4 === 'hard' || q2 === 'acute' || q1 === 'insertional') {
+          currentOutcome = 'B';
+          resultBox.className = 'result-card result-b';
+          resultBox.innerHTML =
+            '<span class="result-badge">Track B &middot; Calm the pain first</span>' +
+            '<h3>Dial back irritation, then start gently on flat ground</h3>' +
+            '<p style="margin:0 0 8px;">Right now your tendon looks irritable, newly flared, or sensitive right where it attaches to the heel bone. Your first job is settling pain triggers before adding heavier load.</p>' +
+            '<ul>' +
+              '<li>Cut back on deep stairs, sudden jogging, and bare flat slippers for a few days.</li>' +
+              (q1 === 'insertional'
+                ? '<li>Because pain sits near the heel-bone attachment, stay on <strong>flat ground only</strong> and skip deep heel drops off a step edge.</li>'
+                : '<li>Try the free flat-ground 3-second heel drop below only when pain is calm (under 6 out of 10).</li>') +
+              '<li>Track your first-step morning pain each week; move up only when mornings stay steady.</li>' +
+            '</ul>';
+        } else {
+          currentOutcome = 'C';
+          resultBox.className = 'result-card result-c';
+          resultBox.innerHTML =
+            '<span class="result-badge">Track C &middot; Progressive loading</span>' +
+            '<h3>Ready for steady, graded tendon loading</h3>' +
+            '<p style="margin:0 0 8px;">Your symptoms fit a classic pattern that often responds well to a structured 12-week progressive loading plan rather than complete rest.</p>' +
+            '<ul>' +
+              '<li>Start with the free flat-ground 3-second heel drop below to establish clean, slow form.</li>' +
+              '<li>Use the 0–10 pain rule: 0–3 is safe, 4–5 is fine if tomorrow morning feels no worse, and 6+ means cutting load by 20%.</li>' +
+              '<li>When flat ground feels easy, gradual step-edge drops and heavier slow raises build long-term capacity.</li>' +
+            '</ul>';
+        }
+        syncVisibility();
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        checkForm.reset();
+        formError.classList.add('hidden');
+        currentOutcome = null;
+        resultBox.classList.add('hidden');
+        resultBox.innerHTML = '';
+        syncVisibility();
+      });
+
+      syncVisibility();
+    })();
+  </script>
+</body>
+</html>
