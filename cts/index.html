@@ -258,6 +258,35 @@
   .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
   .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
   .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -476,6 +505,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">손목터널증후군(CTS) — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">밤마다 엄지·검지·중지·약지 절반이 저려 깨고 손을 털면 나아지는 증상은 <b>손목 한가운데 좁은 터널에서 정중신경이 압박을 받는 상태</b>와 관련이 깊습니다. 같은 손 저림이라도 원인이 다르면 해야 할 일이 정반대이므로 감별이 중요합니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">손목뼈들이 만든 아치와 그 위를 덮는 횡손목인대가 손목 한가운데 터널을 만듭니다. 이 터널 안으로 정중신경과 굴곡건 9개가 나란히 지나는데, 손목을 굽히거나 젖힌 채 오래 두면 터널 안 압력이 올라가 정중신경의 혈류가 줄고 부종이 생깁니다.</p>
+    <p class="dg-p">컴퓨터 키보드·마우스 작업, 스마트폰 사용, 반복적인 조립·주방일, 임신, 당뇨·갑상선 질환, 류마티스 질환이 흔한 관련 요인입니다. 밤에는 손목이 굽은 자세로 굳기 쉬워 저림이 심해지고, 손을 털면 일시적으로 나아집니다.</p>
+    <p class="dg-p">손목을 곧게 0도로 잡아 주는 중립 부목이 첫 번째 관리입니다. 부목과 손목을 꺾는 습관을 줄이는 것이 중심이고, 신경 활주 운동은 보조로 쓰이며 효과 근거는 엇갈립니다. 엄지 두덩이 꺼져 보이거나 물건을 자주 떨어뜨리면 신경 압박이 심한 단계일 수 있어 진료를 서두릅니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">손목터널의 바닥은 손목뼈, 지붕은 횡손목인대입니다. 그 안에는 정중신경과 손가락을 굽히는 힘줄 9개가 함께 지나가며, 정중신경은 엄지·검지·중지·약지의 엄지 쪽 절반 감각과 엄지 두덩 근육을 담당합니다.</p>
+    <p class="dg-p">정중신경이 오래 눌리면 처음에는 저림과 통증이 생기고, 시간이 지나면 엄지 두덩의 근육이 점점 줄어 엄지를 벌리기 힘들어지고 물건을 자주 떨어뜨릴 수 있습니다. 손목을 굽히고 젖히는 자세와 손목에 무리를 주는 반복 동작이 터널 압력을 높입니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>경추 신경근병증</b> — 목을 움직일 때 팔·손까지 저림이 내려오고, 한쪽 팔이나 어깨도 함께 아픕니다. 손목터널과 달리 목에서 기시하는 증상이 특징입니다.</li>
+      <li><b>척골신경 압박</b> — 새끼손가락과 약지의 새끼손가락 쪽 절반이 저립니다. 정중신경이 담당하지 않는 부위가 저리면 다른 신경 문제를 봅니다.</li>
+      <li><b>드퀘르벵 건초염</b> — 엄지 쪽 손목 볼록한 뼈 주변의 통증이 중심이며, 저림보다 통증과 압통이 두드러집니다.</li>
+      <li><b>원회내근 증후군</b> — 팔꿈치 앞쪽을 누르면 손바닥까지 저리고, 손목보다 팔꿈치 부근에서 신경이 눌린 경우입니다.</li>
+      <li><b>말초신경병증·뇌혈관 응급</b> — 양손과 양발이 함께 저리고 밤에 심하거나 당뇨·갑상선 질환·임신 중이면 전신 원인을 확인합니다. 갑자기 한쪽 손이 저리고 힘이 빠지며 말이 어눌하거나 얼굴이 마비되면 즉시 119에 연락합니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>밤에는 손목을 0도로 곧게 잡는 전완 기반 부목을 착용하세요. 손목과 팔뚝이 일직선인지 거울로 확인하고, 띠는 손가락 하나가 들어갈 정도로만 조입니다. 부목이 없으면 수건을 5~7cm로 말아 손목 밑에 받쳐 손목이 뒤로 젖혀지지 않게 합니다.</li>
+      <li>깨어 있을 때는 30~40분마다 1~2분씩 손을 쉬게 하고, 손목을 꺾지 않은 자세로 마우스와 키보드를 사용합니다. 주먹 쥐었다 펴기를 보조로 짧게 하고, 저림이 30초 넘게 심해지면 멈춥니다.</li>
+      <li>손목을 꺾은 채 베고 자는 습관, 팔꿈치를 구부린 채 손목을 안쪽으로 꺾는 자세, 꽉 쥐고 오래 버티는 일을 줄입니다. 팔이 차가우면 손목과 전완을 따뜻하게 유지하는 것이 도움이 됩니다.</li>
+      <li>당뇨·갑상선 질환이 있으면 약 복용과 수치를 관리하세요. 임신 중 저림은 출산 후 좋아지는 경우가 많지만, 감각 저하가 심하거나 힘이 빠지면 진료를 받습니다.</li>
+      <li>밤에 저려 깨는 날이 2주 넘게 이어지거나 엄지 두덩이 꺼져 보이거나 물건을 자주 떨어뜨리면 진료를 받아 보세요. 갑자기 한쪽 손이 저리고 힘이 빠지며 말이 어눌하거나 얼굴이 마비되면 즉시 119에 연락합니다.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 수술 없이 좋아질 수 있나요?</h4>
+      <p>A. 초기나 중간 정도에는 야간 중립 부목, 손목 자세 조정, 생활 습관 개선으로 증상이 좋아지는 경우가 있습니다. 다만 엄지 두덩이 꺼지거나 감각이 계속 없거나 물건을 자주 떨어뜨리는 중증에는 진료를 받아 주사나 수술 등 다음 선택을 상의해야 합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 부목은 얼마 동안 차야 하나요?</h4>
+      <p>A. 야간 부목은 증상이 호전될 때까지 매일 밤 착용하는 것이 기본입니다. 효과를 보려면 몇 주 이상 꾸준히 차야 하며, 피부가 붓거나 저림이 심해지면 띠를 느슨하게 조정하세요. 낮에는 손목을 꺾지 않는 자세가 더 중요합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 활주 운동은 효과가 있나요?</h4>
+      <p>A. 신경 활주 운동은 터널 안에서 신경이 부드럽게 움직이도록 돕는 보조 운동이지만, 효과의 근거는 연구마다 엇갈립니다. 부목과 손목을 꺾는 습관 줄이기가 중심이고, 활주 운동은 통증이 심하지 않을 때 하루 2~3회 짧게 하는 정도가 적당합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 주사나 수술은 언제 생각하나요?</h4>
+      <p>A. 보조기를 비롯한 비수술 치료로 호전이 없거나, 밤마다 저려 깨는 증상이 계속되거나, 엄지 두덩 위축·근력 저하가 진행되면 진료에서 주사나 수술을 상의합니다. 수술은 횡손목인대를 열어 터널 압력을 줄이는 방법으로, 상태와 검사 결과를 함께 보고 결정합니다.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/wrist-check/"><b>엄지 쪽 손목 통증 — 드퀘르벵 가이드</b><span>손목 통증과 저림의 차이 읽기</span></a>
+      <a href="/guides/trigger-finger/"><b>손가락이 딸깍 — 방아쇠수지 가이드</b><span>손가락 힘줄 문제와 비교하기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

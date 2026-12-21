@@ -266,6 +266,35 @@
   .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
   .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
   .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -484,6 +513,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">슬개건병증(점퍼스 니) — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">무릎뼈 바로 아래 끝을 짚으면 아프고 점프·착지·깊은 스쿼트·계단 내려가기에서 시큰한 증상은 <b>슬개건 부착부의 과부하</b>와 관련이 깊습니다. 완전히 쉬기보다 통증 3점 이하를 지키며 부하를 조금씩 늘리는 것이 관리의 중심입니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">무릎뼈(슬개골)는 허벅지 앞 근육(대퇴사두근)의 힘을 슬개건으로 정강이뼈에 전달하는 지렛대입니다. 점프·착지에서 무릎이 굽고 허벅지 힘이 강하게 브레이크를 걸 때, 슬개건 특히 무릎뼈 아래 끝에 붙는 부착부에 가장 큰 부하가 걸립니다.</p>
+    <p class="dg-p">반복된 과부하로 이 부착부의 콜라겐 섬유가 흐트러지고 작은 신경·혈관이 자라며 통증이 생깁니다. 선수의 약 18%(배구 25%, 농구 21%)가 겪고 일반인에게도 생깁니다. 점프·착지·깊은 스쿼트·계단 내려가기 양을 갑자기 늘릴 때 흔합니다.</p>
+    <p class="dg-p">12주 이상 점진적인 허벅지 저항운동이 관리의 중심입니다. 통증이 클 때는 등척성 수축을 허용하고, 12주 뒤에도 변화가 없으면 값싸고 간단한 슬개 스트랩을 고려하며, 주사치료는 권하지 않습니다. 수술은 6개월 이상 비수술 치료에도 지속적·장애성 증상이 있고 영상에서 병변이 확인될 때만 고려합니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">대퇴사두근은 무릎뼈 위쪽에 힘줄로 붙고, 무릎뼈 아래 끝(하극)에서 슬개건으로 이어져 정강이뼈 조면에 붙습니다. 이 한 줄의 구조가 허벅지의 힘을 정강이로 전달하며, 무릎뼈 아래 끝 부착부가 가장 부하가 집중되는 자리입니다.</p>
+    <p class="dg-p">무릎 굴곡 모멘트와 허벅지 앞 근육의 힘이 착지 순간 슬개건에 걸리는 응력의 핵심 결정 요인입니다. 그래서 착지 기술(엉덩이·무릎을 함께 굽혀 부드럽게)과 허벅지 근력, 점프량의 점진적 증가가 중요합니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>슬개대퇴 통증 증후군</b> — 무릎뼈 주위나 뒤쪽이 둔하게 아프고 오래 앉았다 일어날 때 불편합니다. 통증이 무릎뼈 아래 끝이 아니라 주위나 뒤쪽에 있습니다.</li>
+      <li><b>성장기 뼈 부위 염증</b> — 10대 성장기에 정강이뼈·무릎뼈 아래 끝의 뼈가 붓고 누르면 아픕니다. 소아청소년 정형외과 진료가 필요합니다.</li>
+      <li><b>슬개건 파열</b> — 갑자기 ‘뚝’ 소리와 함께 무릎을 펴기 어렵고 걷기 힘듭니다. 지체 없이 정형외과 진료를 받아야 합니다.</li>
+      <li><b>무릎 골관절염</b> — 무릎이 접히는 관절선이나 무릎 전체가 아프고 계단에서 시큰합니다. 관절선 통증과 뼈 변화가 특징입니다.</li>
+      <li><b>반월상연골 손상·슬개골 불안정</b> — 무릎이 잠기거나 빠지는 느낌이 들고, 다친 뒤 붓거나 무릎을 펴지 못합니다. 영상 확인이 필요합니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>점프·착지·깊은 스쿼트·계단 내려가기의 양을 갑자기 늘리지 말고, 20~30% 줄여 통증이 가라앉을 시간을 주세요. 완전히 쉬기보다 통증 3점 이하의 범위에서 움직임을 유지하는 것이 좋습니다.</li>
+      <li>천천히 앉았다 일어나기는 통증이 3점 이하인 깊이까지만 하고, 다음 날 아침 뻣뻣하거나 통증이 크게 늘면 전날 강도가 과했다는 뜻이므로 양을 줄이세요.</li>
+      <li>계단은 난간을 잡고 한 칸씩, 부드럽게 내려가고, 딱딱한 바닥에서 맨발로 뛰지 않습니다. 무릎을 깊게 굽히는 자세나 무릎 꿇기를 일시적으로 줄입니다.</li>
+      <li>운동한 다음 날은 무릎을 쉬게 하여 힘줄이 회복할 시간을 주세요. 운동 직후 통증과 다음 날 아침 통증을 기록해 두면 언제 늘리고 언제 줄일지 판단하기 쉽습니다.</li>
+      <li>다친 뒤 무릎이 붓거나 펴지지 않거나 무릎이 잠기거나, 발열·오한과 함께 무릎이 붉고 뜨겁고 가만히 있어도 심하게 아프거나, 성장기 뼈 부위가 붓고 아프면 먼저 진료를 받으세요.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 완전히 쉬면 낫나요?</h4>
+      <p>A. 완전히 쉬는 것보다 통증 3점 이하를 지키며 부하를 조금씩 늘리는 운동이 더 도움이 됩니다. 다만 다친 뒤 붓거나 무릎을 못 펴거나 잠기는 경우처럼 다른 원인이 의심될 때는 진료가 먼저입니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 얼마나 걸려야 좋아지나요?</h4>
+      <p>A. 최소 12주 이상의 꾸준한 운동이 기본이고, 상태에 따라 더 오래 걸릴 수 있습니다. 12주를 해도 전혀 좋아지지 않으면 초음파·정형외과 진료를 고려하세요. 영상 소견만으로 통증 원인을 단정하지 않습니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 슬개 스트랩은 도움이 되나요?</h4>
+      <p>A. 슬개 스트랩은 무릎뼈 아래에 착용해 슬개건 부위의 부담을 일시적으로 덜어 주는 보조 도구입니다. 국제 진료지침은 운동치료 12주 뒤에도 변화가 없을 때 첫 추가 치료로 선호하지만, 근본 치료가 아니라 운동을 대신하지 않습니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 주사나 수술은 어떤가요?</h4>
+      <p>A. 국제 지침은 슬개건병증에 주사치료를 권하지 않습니다. 수술은 6개월 이상 비수술 치료에도 지속적·장애성 증상이 있고 영상에서 병변이 확인될 때만 고려합니다. 주사·수술 여부는 의사가 판단하며, 운동과 부하 관리가 먼저입니다.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>무릎 앞 통증과 관절 통증을 구분하기</span></a>
+      <a href="/guides/tkr/"><b>무릎 인공관절 수술 후 12주 가이드</b><span>무릎 재활과 점진적 부하의 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

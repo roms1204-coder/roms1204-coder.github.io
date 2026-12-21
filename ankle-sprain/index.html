@@ -266,6 +266,35 @@
   .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
   .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
   .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -482,6 +511,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">외측 발목 염좌·만성 발목 불안정 — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">발목을 삐끗한 뒤 붓기가 오래가거나 예전에 다친 발목이 자꾸 꺾여 불안한 증상은 <b>발목 바깥쪽 세 인대와 비골근의 기능 저하</b>와 관련이 깊습니다. 한 번 다친 발목은 상당수에서 1년 넘게 불안정감이 남으므로, 초기 보호와 단계적 회복이 중요합니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">발목 바깥에는 전거비(앞쪽)·종비(가운데)·후거비(뒤쪽) 인대 세 개가 있습니다. 발을 안쪽으로 꺾으면서 발끝을 아래로 내리는 자세에서 가장 앞쪽의 전거비 인대가 먼저 늘어나거나 찢어집니다. 울퉁불퉁한 길, 계단, 운동 중 착지에서 흔히 생깁니다.</p>
+    <p class="dg-p">발을 바깥쪽으로 당겨 주는 비골근(종아리 바깥 근육)이 이 움직임에 브레이크 역할을 합니다. 다친 뒤에는 인대뿐 아니라 이 힘줄까지 예민해져 있을 수 있고, 인대가 느슨해지고 비골근의 힘이 떨어지면 자꾸 꺾이는 만성 발목 불안정으로 이어질 수 있습니다.</p>
+    <p class="dg-p">급성기 2주 이내에는 보호와 부기 관리가 먼저이고, 붓기가 가라앉고 통증이 3점 이하로 내려오면 발을 바깥으로 미는 힘을 깨우는 운동을 시작합니다. 최소 12주를 단위로 단계적으로 진행하는 것이 재발을 줄이는 데 중요합니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">발목 바깥쪽 인대 세 개는 각각 앞뒤와 가운데에서 발목을 바깥으로 넘어가지 않게 잡아 줍니다. 그중 전거비 인대는 발을 안쪽으로 꺾을 때 가장 먼저 늘어나며, 발목 염좌에서 가장 흔히 다치는 구조물입니다.</p>
+    <p class="dg-p">종아리 바깥의 비골근 힘줄은 발목 바깥쪽 인대를 덮고 지나가며 발을 바깥쪽으로 당겨 발목을 잡아 줍니다. 인대가 늘어나고 발목을 잡아 주는 감각이 무뎌지면, 평지를 걷다가도 작은 울퉁불퉁함에 발목이 꺾이기 쉽습니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>발목 골절</b> — 체중을 실을 수 없고 4걸음 이상 걷기 어렵거나, 복사뼈 뒤쪽·발뒤꿈치 옆 뼈, 발등 중간(주상골)·새끼발가락 뿌리 뼈를 누르면 아픕니다. X-ray가 필요할 수 있습니다.</li>
+      <li><b>아킬레스건 파열</b> — 다친 직후 뒤꿈치에서 ‘뚝’ 소리가 나고 발끝으로 서기 어렵습니다. 즉시 응급 진료가 필요합니다.</li>
+      <li><b>원위 경비 인대결합 손상</b> — 발목 위쪽 종아리뼈 사이가 아프고, 종아리를 조이거나 발을 바깥으로 돌릴 때 아픕니다. 회복이 더 깁니다.</li>
+      <li><b>골연골 손상·만성 불안정</b> — 발목이 걸리거나 잠기고 깊은 관절선이 아프거나, 붓기가 2주 넘게 줄지 않으면 감별 진료가 필요합니다.</li>
+      <li><b>신경·혈전·감염</b> — 발등이 저리고 발이 축 처지거나 종아리가 심하게 붓고 빨개지거나 열이 나면 그날 진료를 받습니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>다친 직후에는 무리해서 걷거나 운동하지 말고, 보호와 부기 관리·냉찜질·거상을 먼저 합니다. 붓기가 가라앉고 통증이 3점 이하가 된 뒤에 발을 바깥으로 미는 운동을 시작하세요.</li>
+      <li>운동 중 통증이 6점 이상이거나 다음 날 아침 붓기·통증이 더 심하면 강도와 횟수를 20% 줄입니다. 통증이 3점 이내라도 발목이 꺾이거나 ‘탈출하는 듯한’ 불안한 느낌이 들면 즉시 멈춥니다.</li>
+      <li>운동화나 발목을 안정적으로 받쳐 주는 신발을 신고, 밑창이 닳았거나 발목이 흔들리는 신발은 피하세요. 울퉁불퉁한 길과 계단에서는 시선을 앞에 두고 천천히 걷습니다.</li>
+      <li>붓기가 2주 넘게 줄지 않거나 발목이 자주 꺾이면 진료를 받아 인대 상태와 재활 계획을 확인하세요. 보호대나 테이프는 활동 중 불안감을 줄이는 보조이며, 그것만으로 발목이 튼튼해지지는 않습니다.</li>
+      <li>체중을 못 싣거나 4걸음 이상 걷기 어렵거나 뼈 부위를 누르면 아프거나, 뒤꿈치에서 ‘뚝’ 소리가 나고 발끝으로 서지 못하거나, 발등이 저리고 발이 축 처지면 지체 없이 진료를 받으세요.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 발목을 삐끗한 뒤 얼마나 걸려야 나아지나요?</h4>
+      <p>A. 가벼운 염좌는 수 주 안에 붓기와 통증이 줄어듭니다. 다만 한 번 다친 발목의 상당수에서 1년 넘게 불안정감이 남을 수 있어, 통증이 줄었다고 바로 운동을 재개하기보다 발목 힘과 균형을 단계적으로 키우는 것이 재발을 줄입니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 보호대나 테이프를 계속 감아야 하나요?</h4>
+      <p>A. 보호대와 테이프는 활동 중 불안감을 줄이는 데 도움이 될 수 있지만, 오래 계속 차는 것이 발목 근육을 강하게 만들지는 않습니다. 붓기와 통증이 있는 시기에는 보호하고, 회복되면 발목 근육을 쓰는 운동을 함께 하며 필요할 때만 사용하세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 자꾸 발목이 꺾이는데 그냥 둬도 되나요?</h4>
+      <p>A. 반복해서 꺾이는 만성 발목 불안정은 방치하면 발목 관절 손상으로 이어질 수 있습니다. 통증이 없더라도 불안정감이 잦다면 진료를 받아 인대 상태를 확인하고, 발을 바깥으로 미는 근육과 한 발 서기 같은 균형 운동을 단계적으로 해 보세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 냉찜질과 온찜질 중 무엇이 좋나요?</h4>
+      <p>A. 다친 직후 붓고 열감이 있는 급성기에는 냉찜질이 적절합니다. 만성화되어 뻣뻣하지만 붓기와 열감이 없을 때는 따뜻하게 해 혈류를 돕는 것이 편할 수 있습니다. 붓고 뜨거운 상태에서 온찜질이나 마사지는 피하세요.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/pttd/"><b>발 안쪽 통증 — 후경골근 건기능장애 가이드</b><span>발목 주변 힘줄 문제를 함께 이해하기</span></a>
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>하체 균형과 근력 운동의 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

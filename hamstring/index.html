@@ -270,6 +270,35 @@
     .anat figure{max-width:none; margin:0}
     .qfig{max-width:380px}
   }
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -489,6 +518,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">햄스트링 좌상 — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">뛰다가 공을 차다가 허벅지 뒤가 당기거나 찢어지는 느낌이 들었다면 <b>허벅지 뒤 근육과 힘줄이 만나는 자리의 부분 손상(좌상)</b>이 흔합니다. 무조건 쉬기만 하면 근육이 약해지므로, 보호하면서 적절한 범위에서 다시 움직이는 것이 중요합니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">햄스트링은 허벅지 뒤를 지나는 반건양근·반막양근(무릎 안쪽)과 대퇴이두근(무릎 바깥쪽)을 합쳐 부르는 말입니다. 이 중 대퇴이두근 긴갈래가 좌상의 대부분을 차지하며, 그림의 주황색처럼 근육과 힘줄이 만나는 이행부가 가장 흔히 다치는 자리입니다.</p>
+    <p class="dg-p">빠르게 달리다 갑자기 멈추거나 방향을 바꿀 때, 공을 차기 위해 다리를 앞으로 뻗을 때, 충분히 준비하지 않은 상태에서 스프린트할 때 흔히 생깁니다. 엉덩이 근육과 허벅지 앞 근육의 힘이 부족하거나, 피로가 쌓였을 때 위험이 높아집니다.</p>
+    <p class="dg-p">다친 직후에는 멍과 부종이 생길 수 있고, 2주 안에 걷기와 계단이 불편합니다. 상태를 회복하는 동안 길게 늘인 채 천천히 힘을 쓰는 자극이 근육의 길이와 힘을 되돌리는 데 도움이 되지만, 정도에 따라 시작 시기가 달라집니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">햄스트링 근육은 엉덩이뼈 아래쪽(좌골결절)에서 시작해 허벅지 뒤를 지나 무릎 아래 정강이뼈와 종아리뼈에 붙습니다. 엉덩이를 펴고 무릎을 굽히는 역할을 하며, 달리기에서 다리를 뒤로 밀고 앞으로 당기는 동작에 함께 작용합니다.</p>
+    <p class="dg-p">근육과 힘줄이 만나는 이행부는 힘을 전달하는 과정에서 가장 부하가 집중되는 곳입니다. 이 부위가 부분적으로 찢어지면 허벅지 뒤 가운데가 당기고 아프며, 멍이 아래로 퍼지거나 앉을 때 불편할 수 있습니다. 엉덩이뼈에 붙는 위쪽 힘줄이 다치면 깊은 엉덩이 통증과 멍이 나타나기도 합니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>근위 힘줄 견열·근위 힘줄병증</b> — 엉덩이뼈(좌골결절) 부분이 심하게 아프고 멍이 번지며 앉기 힘듭니다. 허벅지 뒤 가운데보다 엉덩이 아래 깊은 곳이 아픕니다.</li>
+      <li><b>허리 신경 문제(좌골신경)</b> — 허리에서 엉덩이·허벅지 뒤·종아리로 저림이 내려가고 감각이 둔해지거나 발에 힘이 빠집니다. 허리를 움직일 때 증상이 변합니다.</li>
+      <li><b>큰 근육 파열·혈종</b> — 다치던 순간 ‘뚝’ 소리와 찢어지는 느낌이 있고, 한 발로 체중을 못 싣거나 넓게 멍들고 단단한 뭉침·큰 부종이 만져집니다. 영상 검사가 필요합니다.</li>
+      <li><b>좌골 윤활낭염·근막 통증</b> — 오래 앉아 있을 때 깊은 엉덩이 통증이 심해지고, 탄발음이 동반되기도 합니다. 급성 손상과 달리 서서히 시작됩니다.</li>
+      <li><b>약물 관련 근육 문제</b> — 최근 항생제(플루오로퀴놀론계) 복용 뒤 생겼거나 양쪽 허벅지·다른 근육도 함께 아프면 진찰이 필요합니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>다친 직후 48시간 안에는 무리한 스트레칭과 마사지·롤링을 피하고, 냉찜질과 압박, 다리를 심장보다 높게 올려 쉬게 합니다. 멍든 부위를 누르거나 굴리지 마세요.</li>
+      <li>통증을 참고 늘리는 동작은 금물입니다. 통증이 느껴지기 직전 범위에서 천천히 움직이고, 5점 이상이거나 다음 날 아침 더 아프면 그 동작을 멈추고 범위·횟수를 20% 줄입니다.</li>
+      <li>뛰기 전에는 걷기부터 시작해 몸을 충분히 데우고, 갑자기 전력으로 달리거나 차지 않도록 합니다. 피곤할 때는 달리기 거리와 속도를 줄이세요.</li>
+      <li>오래 앉을 때는 엉덩이를 부드럽게 받치는 쿠션을 쓰고, 다리를 꼬거나 한쪽으로 기대 앉지 않습니다. 엉덩이 아래 깊은 곳이 찌릿하면 이 동작을 멈추고 진료를 받아 보세요.</li>
+      <li>다치던 순간 ‘뚝’ 소리가 났거나 한 발로 체중을 못 싣거나 넓게 멍들고 붓거나, 허리에서 다리로 저림·힘이 빠지면 그날 안에 진료를 받습니다. 소변이나 대변을 참기 어렵고 양쪽 다리가 저리면 즉시 응급실로 가세요.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 멍이 넓게 드는데 괜찮을까요?</h4>
+      <p>A. 작은 멍은 회복 과정에서 흔하지만, 넓게 멍들고 단단한 뭉침이나 큰 부종이 만져지거나 걷기 어렵다면 큰 파열·혈종일 수 있어 영상 확인이 필요합니다. 멍든 곳은 누르거나 롤링하지 마세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 얼마나 쉬어야 하나요?</h4>
+      <p>A. 가벼운 좌상은 며칠에서 몇 주 안에 일상 동작이 편해지는 경우가 많지만, 뛰는 동작으로 돌아가는 데는 더 오래 걸립니다. 완전히 쉬기보다 통증이 없는 범위에서 걷기와 가벼운 근육 쓰기를 시작하고, 뛰기 복귀는 단계적으로 진행합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 다시 뛰려면 언제쯤 가능한가요?</h4>
+      <p>A. 걷기와 계단이 통증 없이 가능하고, 가벼운 조깅에서 다음 날 아침 증상이 악화되지 않는 단계를 확인한 뒤 서서히 속도를 올립니다. 갑자기 전력 질주나 공 차기를 하면 재발이 잦으므로, 충분한 준비 운동과 근력 회복을 함께 확인하세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 재발을 줄이려면 무엇이 중요한가요?</h4>
+      <p>A. 햄스트링은 재발이 흔한 부위입니다. 무리한 스트레칭보다 엉덩이와 허벅지 근육의 힘을 고르게 키우고, 피로가 쌓인 날에는 운동 강도를 낮추며, 충분히 준비 운동을 하는 것이 재발을 줄이는 데 도움이 됩니다.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/cnslbp/"><b>3개월 넘은 허리 통증 — 비특이적 요통 가이드</b><span>허리에서 오는 다리 증상과 구분하기</span></a>
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>하체 근력 관리의 기본 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

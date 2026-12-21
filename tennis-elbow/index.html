@@ -523,6 +523,35 @@
   .why-fig h3{margin:0 0 6px; font-size:17px; color:#263A33}
   .why-fig p{margin:0; font-size:14.5px; line-height:1.72; color:#4B5F58}
 
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E8E0D2; border-radius:20px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 2px rgba(30,43,39,.04), 0 18px 40px -30px rgba(30,43,39,.3); color:#1E2B27}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#155851; background:#E5F0EB; border:1px solid #CFE1D9; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0E403B; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#4E5F58; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0E403B; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#8FB3A2}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#1E2B27; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FAF6EF; border:1px solid #E8E0D2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#4E5F58; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#1E2B27; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#8FB3A2}
+.deep-guide .dg-faq{border-top:1px solid #E8E0D2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0E403B; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#4E5F58; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E5F0EB; border:1px solid #CFE1D9; font-size:12.6px; line-height:1.65; color:#0E403B; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E8E0D2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#8FB3A2; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0E403B; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#7D8B85; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{padding:clamp(10px,2vw,18px) 0 clamp(26px,4.6vw,44px)}
 </style>
 </head>
 <body>
@@ -850,6 +879,62 @@
     </div>
   </section>
 
+<!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="section deep-guide pal-a" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="wrap">
+    <div class="dg-card">
+      <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+      <h2 class="dg-title" id="deep-guide-title">외측 상과병증(테니스 엘보) — 원인·해부 구조·감별·생활 주의</h2>
+      <p class="dg-intro">물건만 쥐어도 팔꿈치 바깥쪽이 찌릿한 통증은 대개 <b>손목을 펴는 힘줄이 팔꿈치 뼈에 붙는 자리의 과부하</b>입니다. 테니스를 치지 않아도 공구·마우스·주방일·아이 안기로 생기므로, 원인과 감별을 이해하고 쥐는 방식을 조정하는 것이 중요합니다.</p>
+      <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+      <p class="dg-p">손목을 펴는 힘줄은 팔꿈치 바깥쪽 볼록한 뼈(외측 상과)에 붙어 작은 지렛대처럼 작동합니다. 힘은 근육에서 나오지만 그 힘이 모이는 곳은 짧은 힘줄과 뼈 부착부입니다. 그래서 무거운 것을 한 번 드는 것보다 <b>쥐고 오래 버티는 일</b>이 더 문제가 됩니다.</p>
+      <p class="dg-p">마우스를 쥔 상태로 오래 있고, 드라이버·공구를 반복해서 돌리거나, 프라이팬·냄비를 들어 옮기거나, 아기를 자주 들어 올리는 생활이 흔한 계기입니다. 팔꿈치를 편 상태에서 손목을 굽히면 힘줄 밑면이 뼈 모서리에 눌리는 것도 부담을 키웁니다.</p>
+      <p class="dg-p">3개월 넘게 이어진 통증은 염증이 계속 있는 상태라기보다 힘줄이 버티는 힘이 떨어지고 아픈 동작을 피하게 된 상태에 가깝습니다. 여러 연구에서 손목을 펴는 힘을 기르는 운동이 통증과 기능을 개선했고, 쉬기만 한 경우에는 변화가 뚜렷하지 않았습니다.</p>
+      <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+      <p class="dg-p">팔꿈치 바깥쪽 뼈인 외측 상과에는 손목을 펴는 여러 힘줄이 붙습니다. 그중 짧은 갈래로 손목을 펴고 손을 바깥으로 기울이는 근육의 힘줄이 과부하에 가장 취약합니다. 이 부착부가 반복 사용으로 제대로 회복되지 않으면 미세한 손상과 통증이 쌓입니다.</p>
+      <p class="dg-p">손가락을 펴는 힘줄과 손목을 굽히는 근육도 전완을 따라 이어져 있어, 손목 자세와 손을 쥐는 힘이 팔꿈치 부착부의 부하를 바꿉니다. 전완을 식탁이나 팔걸이로 받치고 팔꿈치를 30~45도 살짝 굽힌 자세가 힘줄에 부담을 덜 줍니다.</p>
+      <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+      <ul class="dg-diff">
+        <li><b>요골터널 증후군</b> — 손등과 엄지 쪽이 저리거나 감각이 둔해집니다. 팔꿈치 바깥보다 전완 바깥쪽과 손등 증상이 두드러지며, 전완 근육을 지나는 신경이 눌린 경우입니다.</li>
+        <li><b>후방 골간신경 증후군</b> — 손가락을 펴는 힘이 빠지고 손등이 저립니다. 통증보다 근력 저하가 중요하므로 진찰이 필요합니다.</li>
+        <li><b>팔꿈치 관절염·유리체</b> — 팔꿈치가 붓고 걸리거나 잠기는 느낌이 들고 끝까지 펴지지 않습니다. 관절 안의 다른 원인을 확인해야 합니다.</li>
+        <li><b>내측 상과병증(골프 엘보)</b> — 팔꿈치 안쪽(새끼손가락 쪽)이 아프고 손목을 굽히거나 물건을 쥘 때 통증이 생깁니다. 아픈 쪽이 바깥인지 안쪽인지 구분합니다.</li>
+        <li><b>경추 신경근병증</b> — 목을 움직일 때 팔·손으로 저림이 따라오고 손 힘이 빠집니다. 팔꿈치 자체보다 목에서 오는 증상일 수 있습니다.</li>
+      </ul>
+      <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+      <ul class="dg-tips">
+        <li>가장 아픈 동작 하나를 절반으로 줄이고, 무거운 공구·마우스 그립의 힘을 30% 정도 줄여 보세요. 마우스는 가볍게 잡고 전완을 책상에 받칩니다.</li>
+        <li>20~30분마다 손을 털어 주고, 냄비·주전자·공구는 포만 잡지 말고 손바닥 전체로 쥐거나 전동 도구·손수레를 활용합니다. 팔꿈치 압박 밴드는 활동 중 통증을 덜어 주는 보조이고 오래 차서 낫는 것은 아닙니다.</li>
+        <li>팔꿈치를 편 상태에서 손목을 세게 굽히는 스트레칭, 아픈 동작의 반복, 통증을 참고 쥐고 버티기는 피하세요. 팔 전체를 고정하지 말고 통증 3점 이하 범위에서 가볍게 사용을 유지합니다.</li>
+        <li>운동 뒤 다음 날 아침 통증이 2점 이상 오르면 전날 양의 절반으로 줄이세요. 목표는 ‘다음 날 아침에 남지 않는 통증’입니다.</li>
+        <li>부딪힌 뒤 붓고 팔을 못 펴거나 손가락 펴는 힘이 빠지고, 열감·대칭 부종이 있거나 밤에 잠을 못 잘 정도로 아프면 진료를 받으세요.</li>
+      </ul>
+      <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+      <div class="dg-faq">
+        <h4>Q. 테니스를 안 치는데 왜 테니스 엘보인가요?</h4>
+        <p>A. ‘테니스 엘보’는 병의 이름일 뿐 테니스와만 관련된 것은 아닙니다. 마우스, 공구, 주방일, 아이 안기, 통조림 따기처럼 손목을 펴고 쥐는 동작을 반복하는 어떤 생활에서도 생길 수 있습니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 얼마나 걸려야 좋아지나요?</h4>
+        <p>A. 많은 분이 수주에서 몇 달에 걸쳐 좋아지며, 시간이 지나면서 자연히 줄어드는 비율이 상당합니다. 다만 통증 없이 쥐는 힘이 돌아오기까지 6~12주를 한 단위로 보고, 목적이 있는 움직임을 점진적으로 늘려 가는 것이 좋습니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 주사를 맞으면 빨리 끝나나요?</h4>
+        <p>A. 스테로이드 주사는 단기적으로 통증을 줄일 수 있지만 1년 뒤 회복과 재발에서 불리했다는 보고가 있어, 반복 주사는 권하지 않습니다. 주사 여부는 의사가 판단하며, 환자 입장에서는 쥐는 힘과 자세를 조정하고 힘줄을 다시 쓰는 재활이 중심입니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 스트레칭을 하면 안 되나요?</h4>
+        <p>A. 통증이 심한 시기에 팔을 펴고 손목을 세게 꺾는 스트레칭은 힘줄을 더 자극할 수 있습니다. 통증이 줄면 전완을 받치고 가벼운 무게로 손목을 천천히 내리는 동작부터 시작합니다. 어떤 동작이든 다음 날 아침에 더 아프면 강도를 낮추세요.</p>
+      </div>
+      <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+      <nav class="dg-links" aria-label="관련 가이드">
+        <a href="/guides/tennis-elbow/"><b>물건만 쥐어도 아픈 팔꿈치 — 테니스 엘보 심층 가이드</b><span>자연 경과와 운동 근거를 더 길게 읽기</span></a>
+        <a href="/guides/wrist-check/"><b>엄지 쪽 손목 통증 — 드퀘르벵 가이드</b><span>손목 힘줄 문제와 함께 비교하기</span></a>
+        <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+      </nav>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="site-foot">

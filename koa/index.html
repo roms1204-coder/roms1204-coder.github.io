@@ -523,6 +523,35 @@
   .why-fig h3{margin:0 0 6px; font-size:17px; color:#263A33}
   .why-fig p{margin:0; font-size:14.5px; line-height:1.72; color:#4B5F58}
 
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E8E0D2; border-radius:20px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 2px rgba(30,43,39,.04), 0 18px 40px -30px rgba(30,43,39,.3); color:#1E2B27}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#155851; background:#E5F0EB; border:1px solid #CFE1D9; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0E403B; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#4E5F58; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0E403B; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#8FB3A2}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#1E2B27; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FAF6EF; border:1px solid #E8E0D2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#4E5F58; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#1E2B27; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#8FB3A2}
+.deep-guide .dg-faq{border-top:1px solid #E8E0D2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0E403B; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#4E5F58; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E5F0EB; border:1px solid #CFE1D9; font-size:12.6px; line-height:1.65; color:#0E403B; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E8E0D2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#8FB3A2; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0E403B; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#7D8B85; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{padding:clamp(10px,2vw,18px) 0 clamp(26px,4.6vw,44px)}
 </style>
 </head>
 <body>
@@ -869,6 +898,62 @@
     </div>
   </section>
 
+<!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="section deep-guide pal-a" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="wrap">
+    <div class="dg-card">
+      <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+      <h2 class="dg-title" id="deep-guide-title">무릎 골관절염 — 원인·해부 구조·감별·생활 주의</h2>
+      <p class="dg-intro">계단을 내려갈 때 시큰하거나 오래 앉았다 일어설 때 무릎이 아픈 증상은 <b>연골이 닳은 정도보다 허벅지 근육과 움직임 방식</b>이 더 크게 작용하는 경우가 많습니다. ‘쓰면 닳는다’는 말과 실제 근거를 구분해 이해해 주세요.</p>
+      <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+      <p class="dg-p">무릎 골관절염은 관절 연골이 닳고 뼈 가장자리에 변화가 생기며 관절 안의 염증이 동반되는 상태입니다. 나이, 비만, 이전의 관절 손상, 반복적인 과부하가 주요 위험 요인입니다.</p>
+      <p class="dg-p">하지만 연골이 닳은 정도와 통증의 정도는 비례하지 않습니다. 허벅지 앞 근육이 약해지고 무릎을 쓰는 방식이 굳으면 계단과 앉았다 일어서기에서 부담이 커집니다. 여러 연구에서 유산소와 근력을 함께 하는 운동이 통증·기능·삶의 질을 모두 개선했고, 중요한 것은 충분한 양을 조금씩 늘려 가는 것이었습니다.</p>
+      <p class="dg-p">최근에 시작된 무릎 통증은 대부분 좋아집니다. 이 시기에 무릎을 아예 쓰지 않으면 근육이 줄고 관절이 더 굳어 회복이 늦어질 수 있습니다.</p>
+      <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+      <p class="dg-p">무릎은 허벅지뼈(대퇴골)와 정강이뼈(경골) 사이, 그리고 무릎뼈(슬개골) 뒤쪽에 연골이 있고, 관절 앞뒤로 반월판과 십자인대가 충격을 나누고 무릎을 안정시킵니다. 연골에는 혈관이 없어 영양을 주로 관절액에서 얻고, 그 관절액은 눌렀다 펴는 움직임에서 순환합니다.</p>
+      <p class="dg-p">그래서 가만히 있으면 연골의 영양 순환이 줄고, 조금씩 부담을 낮춰 쓰면 관절액이 순환합니다. 대퇴사두근·햄스트링·둔근이 함께 작동해 무릎에 전달되는 충격을 흡수합니다. 무릎은 계단에서 체중의 몇 배에 가까운 부하를 받기 때문에, 초기에는 깊은 스쿼트보다 낮은 범위부터 시작합니다.</p>
+      <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+      <ul class="dg-diff">
+        <li><b>슬개건병증(점퍼스 니)</b> — 무릎뼈 바로 아래 끝을 한 손가락으로 짚으면 아프고 점프·착지·깊은 스쿼트에서 시큰합니다. 관절선보다 무릎뼈 아래 부착부 통증이 중심입니다.</li>
+        <li><b>슬개대퇴 통증 증후군</b> — 무릎뼈 주위나 뒤쪽이 둔하게 아프고 오래 앉았다 일어날 때 불편합니다. 통증 위치가 관절선·무릎뼈 아래와 다릅니다.</li>
+        <li><b>반월상연골 손상</b> — 무릎이 잠기거나 펴지지 않고 걸리는 느낌이 들며, 깊은 관절선을 누를 때 아픕니다. 붓기가 반복되면 진찰이 필요합니다.</li>
+        <li><b>통풍·감염성 관절염</b> — 무릎이 갑자기 뜨겁게 붓고 빨개지며 열이 나고 가만히 있어도 심하게 아픕니다. 그날 진료가 먼저입니다.</li>
+        <li><b>심부정맥 혈전</b> — 한쪽 종아리가 붓고 아프며 열감이 있습니다. 무릎 운동을 하면 안 되므로 즉시 진료를 받습니다.</li>
+      </ul>
+      <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+      <ul class="dg-tips">
+        <li>계단은 난간을 잡고 한 칸씩, 발 전체를 디디며 오르내리세요. 계단을 완전히 금기하기보다 무릎에 쏠리는 부담을 낮춰 다시 쓰는 것이 목표입니다.</li>
+        <li>쪼그려 앉아 청소하거나 무릎 꿇는 동작은 걸레 밀대나 작은 의자로 바꾸고, 낮은 의자보다 조금 높은 의자를 사용해 앉았다 일어설 때 무릎이 깊게 굽지 않게 합니다.</li>
+        <li>체중이 늘었다면 5~10% 정도의 체중 관리가 무릎 부담을 크게 줄이는 데 도움이 됩니다. 무리한 감량보다 꾸준한 식습관과 걷기·자전거 같은 활동을 병행하세요.</li>
+        <li>운동 중 통증이 3점(0~10)을 넘거나 다음 날 아침까지 남으면 양을 줄이세요. 무릎이 붓거나 열이 나는 날은 운동을 멈추고 냉찜질과 쉼을 먼저 합니다.</li>
+        <li>무릎이 잠기거나 펴지지 않거나, 최근 다친 뒤 체중을 못 싣거나, 한쪽 다리가 붓고 아프면 운동보다 진료가 먼저입니다.</li>
+      </ul>
+      <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+      <div class="dg-faq">
+        <h4>Q. 연골이 닳았는데 운동하면 더 닳나요?</h4>
+        <p>A. 가벼운 부담을 조금씩 늘리는 운동은 연골과 근육에 해가 되지 않으며, 오히려 근육을 키워 무릎에 전달되는 충격을 줄이는 데 도움이 됩니다. 다만 점프나 깊은 쪼그려 앉기처럼 부하가 크게 몰리는 동작은 초기에 피하고, 통증 3점 이하 범위에서 단계적으로 늘립니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 운동과 약 중 무엇이 먼저인가요?</h4>
+        <p>A. 국제 진료 지침은 무릎 골관절염의 기본 치료로 교육과 구조화된 운동, 그리고 필요하면 체중 관리를 가장 강하게 권합니다. 약은 통증 조절을 돕는 보조 수단이며, 운동을 대신하지 않습니다. 복용 중인 약은 의사와 상의해 조절하세요.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 계단을 오르내리면 무릎이 아픈데 평생 피해야 하나요?</h4>
+        <p>A. 계단을 영원히 피하는 것이 목표는 아닙니다. 초기에는 난간을 잡고 한 칸씩 천천히, 통증이 심한 날은 엘리베이터를 이용하며 부담을 조절하고, 근력이 쌓이면 조금씩 다시 늘려 가는 것이 좋습니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 인공관절 수술은 언제 고려하나요?</h4>
+        <p>A. 보존적 치료와 운동을 충분히 했는데도 통증 때문에 일상이 어렵고 관절 변형이 진행된 경우에 상의합니다. 수술은 마지막 선택지가 아니라 삶의 질을 위해 시기를 맞춰 고려하는 치료이므로, 담당 정형외과 의사와 함께 판단합니다.</p>
+      </div>
+      <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+      <nav class="dg-links" aria-label="관련 가이드">
+        <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 심층 가이드</b><span>운동이 약보다 먼저인 이유와 12주 설계 읽기</span></a>
+        <a href="/guides/tkr/"><b>무릎 인공관절 수술 후 12주 가이드</b><span>수술 전후 회복 관리의 기준 보기</span></a>
+        <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+      </nav>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="site-foot">

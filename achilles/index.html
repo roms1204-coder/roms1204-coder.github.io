@@ -253,6 +253,35 @@
     .anat{grid-template-columns:132px 1fr; gap:20px; align-items:center}
     .anat figure{max-width:none; margin:0}
   }
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -470,6 +499,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">중간부 아킬레스 건병증 — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">뒤꿈치뼈 위 2~6cm가 아프고 아침에 뻣뻣한 증상은 <b>아킬레스건 중간부에 부하가 쌓인 상태</b>와 관련이 깊습니다. ‘아킬레스건염’이라는 말로 불리던 상태이지만, 최근에는 힘줄의 퇴행성 변화를 함께 보아 건병증이라고 부릅니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">아킬레스건은 종아리의 비복근과 가자미근이 하나로 합쳐져 뒤꿈치뼈에 붙는 힘줄입니다. 그중 뒤꿈치뼈 위 2~6cm는 근육이 힘줄로 바뀌며 꼬이는 자리이고 혈액 순환이 상대적으로 덜해 반복 부하에 가장 먼저 지칩니다.</p>
+    <p class="dg-p">걷기·달리기 양을 갑자기 늘리거나, 경사로·계단을 반복하거나, 딱딱한 신발이나 뒤꿈치가 깎인 신발을 신는 것이 흔한 계기입니다. 아침에 뻣뻣하다가 몇 걸음 걸으면 나아지는 양상이 흔하며, 활동 중 통증이 3~5점 정도로 견딜 만하다가 다음 날 아침 더 아파지기도 합니다.</p>
+    <p class="dg-p">쉬기만 하면 힘줄은 더 약해집니다. 힘줄 세포에 ‘다시 튼튼하게 짜라’는 신호를 보내는 점진적인 부하가 회복의 핵심이며, 특히 천천히 내리는 동작이 중요합니다. 다만 붓고 열이 나거나 걸을 수 없을 만큼 아픈 급성기에는 진료가 먼저입니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">아킬레스건은 발뒤꿈치뼈에 붙어 발끝으로 서는 동작과 걷고 뛸 때 발을 앞으로 밀어내는 힘을 전달합니다. 몸에서 가장 굵고 강한 힘줄이지만, 중간부는 단면이 좁고 혈액 공급이 적어 반복 부하로 미세 손상이 쌓이기 쉽습니다.</p>
+    <p class="dg-p">힘줄이 뒤꿈치뼈에 붙는 자리(삽입부)는 중간부와 다른 특성이 있습니다. 삽입부 통증은 뼈에 붙는 2cm 안쪽이 아프고, 뒤꿈치 깎은 신발이나 경사로에서 악화되기 쉬워 관리 방법이 조금 다릅니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>삽입부 아킬레스 건병증</b> — 뒤꿈치뼈에 붙는 2cm 안쪽을 누르면 아프고, 신발 뒤축이 닿거나 오르막에서 심해집니다. 계단 끝 운동보다 평지에서 시작합니다.</li>
+      <li><b>아킬레스건 파열</b> — 다친 순간 ‘뚝’ 소리나 뒤에서 걷어차인 느낌이 있고, 발끝으로 서지 못하거나 걸을 수 없습니다. 응급 진료가 필요합니다.</li>
+      <li><b>종아리 근육 좌상</b> — 종아리 중간이 찌릿하고 붓거나 멍이 듭니다. 뒤꿈치 위 힘줄보다 종아리 근육 쪽이 아픕니다.</li>
+      <li><b>후경골근 건기능장애</b> — 발 안쪽 복사뼈 뒤와 아치가 아프고 서 있으면 아치가 내려앉습니다. 통증 위치가 발목 안쪽과 다릅니다.</li>
+      <li><b>염증성 질환·약물 관련</b> — 양쪽 아킬레스가 함께 아프고 아침에 몸이 뻣뻣하거나, 최근 항생제(플루오로퀴놀론계) 복용 뒤 생겼거나 스테로이드 주사를 맞은 적이 있으면 진찰이 필요합니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>평지에서 편하고 뒤꿈치가 안정적으로 잡히는 신발을 신으세요. 뒤꿈치가 깎인 신발, 딱딱한 슬리퍼, 갑자기 새로 바꾼 신발은 피하고, 뒤꿈치가 올라간 신발은 증상을 줄이는 데 도움이 될 수 있습니다.</li>
+      <li>달리기·줄넘기·경사 걷기·계단 운동의 양을 갑자기 늘리지 마세요. 통증이 6점 이상이거나 다음 날 아침 더 뻣뻣하면 무게와 횟수를 20% 줄입니다.</li>
+      <li>운동 중 통증이 0~3점이면 진행해도 되고, 4~5점이면 다음 날 아침이 더 아프지 않을 때만 이어갑니다. 다음 날 아침 더 아프면 전날 강도가 과했다는 신호입니다.</li>
+      <li>아픈 자리가 뒤꿈치뼈에 붙는 2cm 안쪽이라면 계단 끝에서 천천히 내리는 운동은 하지 말고 평지에서만 합니다.</li>
+      <li>발끝으로 서지 못하거나 발이 붓고 열이 나거나, ‘뚝’ 소리와 함께 걷기 힘들거나, 밤에 자다 깰 만큼 아프고 체중이 줄면 그날 안에 진료를 받습니다.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 아킬레스건염과 건병증은 다른 건가요?</h4>
+      <p>A. 같은 부위를 가리키지만 최근에는 단순 염증보다 힘줄의 퇴행성 변화와 회복 실패를 함께 보아 ‘건병증’이라고 부릅니다. 염증만 잡으려 하기보다 점진적인 부하로 힘줄을 다시 튼튼하게 만드는 것이 관리의 중심입니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 아침에 뻣뻣한데 운동해도 되나요?</h4>
+      <p>A. 가벼운 아침 뻣뻣함은 흔하며, 몇 걸음 걸으면 나아지는 경우가 많습니다. 다만 통증이 6점 이상이거나 다음 날 아침에 더 아프면 강도를 낮추세요. 운동 전에는 가볍게 걷고 발목을 부드럽게 움직여 몸을 데우는 것이 좋습니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 얼마나 걸려야 좋아지나요?</h4>
+      <p>A. 힘줄은 회복이 느린 조직이어서 몇 주에서 수개월이 걸립니다. 통증이 줄어도 힘줄이 튼튼해지는 데는 시간이 더 필요하므로, 최소 3개월을 한 단위로 보고 단계적으로 부하를 올립니다. 중간에 통증이 다시 오르면 한 단계 낮춥니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 주사나 수술은 어떤가요?</h4>
+      <p>A. 스테로이드 주사는 힘줄을 약하게 하고 파열 위험을 높일 수 있어 신중하게 사용하며 반복 주사는 권하지 않습니다. 수술은 충분한 비수술 치료에도 오래 지속되는 통증과 장애가 있을 때 제한적으로 고려합니다. 주사·수술 여부는 의사가 판단합니다.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/pttd/"><b>발 안쪽 통증 — 후경골근 건기능장애 가이드</b><span>발과 발목 힘줄 문제를 함께 이해하기</span></a>
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>하체 점진적 부하 운동의 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

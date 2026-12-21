@@ -525,6 +525,35 @@
   .btn-buy{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:0 10px 22px -14px rgba(21,88,81,.9)}
   .btn-buy:hover{background:var(--teal-deep);border-color:var(--teal-deep)}
   .slot .pdf-badge{font-size:11px;font-weight:800;color:var(--teal);background:var(--teal-soft);border-radius:999px;padding:3px 8px;margin-left:6px;vertical-align:2px}
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E8E0D2; border-radius:20px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 2px rgba(30,43,39,.04), 0 18px 40px -30px rgba(30,43,39,.3); color:#1E2B27}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#155851; background:#E5F0EB; border:1px solid #CFE1D9; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0E403B; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#4E5F58; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0E403B; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#8FB3A2}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#1E2B27; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FAF6EF; border:1px solid #E8E0D2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#4E5F58; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0E403B; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#1E2B27; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#8FB3A2}
+.deep-guide .dg-faq{border-top:1px solid #E8E0D2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0E403B; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#4E5F58; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E5F0EB; border:1px solid #CFE1D9; font-size:12.6px; line-height:1.65; color:#0E403B; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E8E0D2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#8FB3A2; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0E403B; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#7D8B85; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{padding:clamp(10px,2vw,18px) 0 clamp(26px,4.6vw,44px)}
 </style>
 </head>
 <body>
@@ -869,6 +898,62 @@
     </div>
   </section>
 
+<!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="section deep-guide pal-a" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="wrap">
+    <div class="dg-card">
+      <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+      <h2 class="dg-title" id="deep-guide-title">비특이적 만성 요통 — 원인·해부 구조·감별·생활 주의</h2>
+      <p class="dg-intro">3개월 넘게 이어지는 허리 통증은 검사에서 특별한 원인이 보이지 않는 <b>비특이적 요통</b>인 경우가 많습니다. 아픈 부위를 쉬게 하는 것보다 안전한 범위에서 다시 움직이는 것이 회복에 가깝다는 점을 먼저 이해해 주세요.</p>
+      <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+      <p class="dg-p">만성 요통은 조직이 계속 새로 다쳐서라기보다, 통증이 오래가면서 몸이 스스로를 <b>과하게 보호하는 상태</b>로 굳어지는 경우가 많습니다. 오래 앉아 있거나 숙이는 자세가 반복되면 허리 주변 근육과 관절이 뻣뻣해지고, ‘아프니까 쓰지 않기’가 근육을 더 약하게 만듭니다.</p>
+      <p class="dg-p">수면 부족, 스트레스, 활동량 감소, 체중 증가도 통증을 오래 끄는 요인입니다. 통증의 정도와 허리 조직의 손상 정도가 항상 비례하지 않는다는 점도 중요합니다. 영상에서 디스크가 보이더라도 증상이 없는 사람에게도 흔히 보이기 때문에, 사진 소견만으로 원인을 단정하지 않습니다.</p>
+      <p class="dg-p">최근에 시작된 통증이나 다리로 저림이 뻗는 경우에는 2~4주 안에 좋아지는 일이 많지만, 이 시기에 완전히 쉬는 것은 회복을 늦춥니다. 걷기처럼 가벼운 움직임부터 시작하는 것이 기본입니다.</p>
+      <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+      <p class="dg-p">허리는 크고 작은 척추뼈가 쌓여 있고, 그 사이에 쿠션 역할을 하는 디스크가 있습니다. 척추뼈 뒤쪽의 작은 관절과 인대, 그리고 척추를 감싸는 심부 몸통 근육이 허리를 ‘코르셋’처럼 안정시킵니다. 오래 통증이 있으면 이 심부 근육이 얇아지고 반응이 느려집니다.</p>
+      <p class="dg-p">다리로 내려가는 저림이 있다면 척추뼈 사이로 나오는 신경이 자극을 받았을 수 있습니다. 다만 저림이 어디까지 내려가는지, 힘이 빠지는지, 소변·대변 조절이 괜찮은지에 따라 먼저 확인할 것이 달라집니다.</p>
+      <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+      <ul class="dg-diff">
+        <li><b>허리 디스크(신경근병증)</b> — 허리 통증보다 한쪽 다리로 내려가는 저림·당김·힘 빠짐이 두드러집니다. 기침이나 재채기, 앉을 때 다리 증상이 심해지기도 합니다.</li>
+        <li><b>척추관 협착증</b> — 오래 걷거나 서 있으면 다리가 저리고 무거워지며, 앞으로 굽히거나 앉아 쉬면 나아집니다. 주로 중장년 이상에서 나타납니다.</li>
+        <li><b>허리디스크 수술 후 재활</b> — 수술을 받은 뒤 남은 통증이나 회복 과정의 불편함은 수술 시기와 방법에 따라 관리가 달라집니다. 수술한 병원의 안내가 우선입니다.</li>
+        <li><b>염증성 척추관절염</b> — 젊은 나이에 시작해 아침에 30분 넘게 뻣뻣하고, 움직이면 나아지며, 밤에 아파 깨는 경우가 있습니다. 혈액검사와 영상 확인이 필요합니다.</li>
+        <li><b>척추 압박골절·감염·종양</b> — 큰 외상 뒤 통증, 발열, 원인 모르는 체중 감소, 암 병력, 진통제로도 깨는 야간통이 있으면 운동보다 진찰과 영상 검사가 먼저입니다.</li>
+      </ul>
+      <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+      <ul class="dg-tips">
+        <li>한 자세로 <b>40분을 넘기지 말고</b>, 알람을 맞춰 두고 2분씩 걸어 주세요. 통증이 3~4점(0~10) 이하인 범위에서 매일 조금씩 움직이는 것이 기본입니다.</li>
+        <li>다음 날 아침 통증이 2점 이상 오르면 전날 양을 절반으로 줄이세요. 통증을 참고 ‘한 번 더’ 하는 습관이 운동 효과를 가장 크게 깎습니다.</li>
+        <li>물건을 들 때는 허리를 둥글게 숙이지 말고 엉덩이를 뒤로 빼고 무릎을 함께 굽혀 몸 가까이에서 듭니다. 오래 앉을 때는 등받이를 활용하고 발판으로 무릎 높이를 조정합니다.</li>
+        <li>하루 종일 누워 지내는 침상 안정은 피하세요. 잠은 충분히 자되, 낮에는 집안일이나 산책처럼 가벼운 활동을 유지하는 것이 허리를 굳지 않게 합니다.</li>
+        <li>소변·대변 조절이 달라지거나 안장 부위 감각이 둔해지고, 다리 힘이 빠지거나 양쪽 다리가 저리면 즉시 응급 진료를 받으세요.</li>
+      </ul>
+      <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+      <div class="dg-faq">
+        <h4>Q. 검사에서 디스크가 없다는데 왜 아픈가요?</h4>
+        <p>A. 통증은 디스크 같은 구조 손상만으로 생기지 않습니다. 근육·관절의 긴장, 자세와 활동 패턴, 수면과 스트레스, 통증에 대한 몸의 민감도가 함께 작용합니다. 검사에서 눈에 띄는 이상이 없더라도 통증은 실제이며, 움직임을 조정하면 좋아질 수 있습니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 허리 보호대를 계속 차도 되나요?</h4>
+        <p>A. 보호대는 일시적인 안심이나 특정 상황의 보조로는 쓸 수 있지만, 하루 종일 오래 차면 몸통 근육이 일할 기회를 잃어 오히려 불리할 수 있습니다. 착용 시간을 정해 두고, 근육을 쓰는 활동을 함께 늘리는 것이 좋습니다.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 운동은 무엇을 해야 하나요?</h4>
+        <p>A. 걷기·몸통 안정화·복합 운동 등 종류는 골라도 되지만, 스트레칭만 하는 것은 효과가 작습니다. 중요한 것은 통증 3~4 이하에서 시작해 꾸준히 양을 늘려 가는 것입니다. 다리에 저림이 새로 생기거나 힘이 빠지면 멈추고 진료를 받으세요.</p>
+      </div>
+      <div class="dg-faq">
+        <h4>Q. 완전히 낫나요?</h4>
+        <p>A. 많은 분이 몇 주에서 몇 달에 걸쳐 통증이 줄고 일상으로 돌아갑니다. 다만 ‘아주 없어짐’보다 ‘일상에 지장이 없을 만큼 조절됨’을 목표로 삼는 것이 현실적입니다. 통증이 4~6주 이상 이어지거나 야간통·체중 감소가 있으면 진료로 다른 원인을 확인하세요.</p>
+      </div>
+      <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+      <nav class="dg-links" aria-label="관련 가이드">
+        <a href="/guides/cnslbp/"><b>3개월 넘은 허리 통증 — 비특이적 요통 심층 가이드</b><span>오해와 운동의 근거를 더 길게 읽기</span></a>
+        <a href="/guides/tkr/"><b>무릎 인공관절 수술 후 12주 가이드</b><span>수술 후 재활 관리의 공통 원칙 보기</span></a>
+        <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+      </nav>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="site-foot">

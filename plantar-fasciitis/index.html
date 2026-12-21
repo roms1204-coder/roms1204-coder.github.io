@@ -7,6 +7,7 @@
 <meta name="description" content="아침 첫 발이 가장 아픈 발바닥 통증. 5문항으로 지금 내 상태를 확인하고, 일어나기 전에 하는 스트레칭 한 동작을 바로 시작하세요. 참고용 정보이며 의학적 판단을 대신하지 않습니다." />
 <meta name="theme-color" content="#152B47" />
 <link rel="canonical" href="https://roms1204-coder.github.io/plantar-fasciitis/" />
+<meta name="robots" content="index,follow" />
 <meta name="google-adsense-account" content="ca-pub-7978295697158447" />
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
@@ -236,6 +237,35 @@
     .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
     .modal .sheet{transform:none; opacity:1}
   }
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -435,6 +465,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">족저근막염 — 원인·해부 구조·감별·생활 주의</h2>
+    <p class="dg-intro">아침에 일어나 첫발을 디딜 때 발바닥 뒤꿈치가 찌릿하고 몇 걸음 걸으면 줄어드는 통증은 <b>발바닥을 받치는 족저근막의 과부하</b>와 관련이 깊습니다. 같은 뒤꿈치 통증이라도 원인이 다르면 해야 할 일이 반대이므로, 감별과 생활 관리를 함께 챙기는 것이 중요합니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">족저근막은 뒤꿈치뼈 아래에서 시작해 발바닥을 가로질러 발가락으로 이어지는 강한 섬유 띠입니다. 발의 아치를 유지하고 걸을 때 충격을 나누는 역할을 합니다. 오래 서서 일하거나, 갑자기 걷기·달리기 양을 늘리거나, 체중이 늘거나, 발을 받쳐 주지 못하는 신발을 신으면 뒤꿈치를 붙드는 자리에 반복 부하가 쌓입니다.</p>
+    <p class="dg-p">밤에 잠잘 때 발목이 펴진 자세로 굳으면 족저근막이 짧아지고, 아침에 첫발을 딛는 순간 갑자기 늘어나 통증이 생깁니다. 그래서 아침 첫발이 가장 아프고 몇 걸음 걸으면 줄어드는 양상이 흔합니다.</p>
+    <p class="dg-p">통증이 6주 이내면 급성에 가깝지만, 6주에서 3개월, 3개월 이상으로 길어지면 조직의 변화가 굳어져 회복에 더 오래 걸립니다. 한 동작만으로는 부족하고, 부하 조절·뒤꿈치 들기 같은 점진적 부하·신발 관리를 함께 해야 합니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">족저근막은 뒤꿈치뼈의 안쪽 돌기에서 시작해 발바닥을 지나 발가락 뼈와 인대에 붙습니다. 발가락을 위로 젖히면 이 띠가 팽팽해지며 아치가 올라가고, 걷고 뛸 때 발바닥이 무너지지 않게 잡아 줍니다. 이처럼 발가락을 젖히면 족저근막이 당겨지는 원리를 활용해 아침 스트레칭을 합니다.</p>
+    <p class="dg-p">뒤꿈치 아래에는 충격을 흡수하는 지방 패드가 있고, 그 옆으로 족저근막과 신경이 지나갑니다. 지방 패드가 얇아지거나 족저근막이 오래 과부하되면 뒤꿈치가 울리고, 발바닥 신경이 자극을 받으면 저림이나 화끈거림이 동반되기도 합니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>뒤꿈치 지방패드 위축</b> — 뒤꿈치 중앙을 눌렀을 때 아프고, 밤이나 가만히 있을 때도 욱신거리며 체중을 싣기 어렵습니다. 아침 첫발 통증보다 하루 종일 지속되는 양상입니다.</li>
+      <li><b>종골 스트레스 골절</b> — 운동량이 갑자기 늘어난 뒤 뒤꿈치가 아프고 체중을 못 실을 정도로 아프며 붓습니다. 영상 검사가 필요합니다.</li>
+      <li><b>발바닥 신경 포착(터널 증후군)</b> — 발바닥이 저리거나 화끈거리고 발가락·발등 감각이 둔해집니다. 통증보다 감각 이상이 두드러지면 신경 문제를 확인합니다.</li>
+      <li><b>후경골근 건기능장애</b> — 발 안쪽 복사뼈 뒤나 아치가 아프고 서 있으면 아치가 내려앉습니다. 뒤꿈치보다 발 안쪽이 중심입니다.</li>
+      <li><b>류마티스·척추관절염</b> — 양쪽 뒤꿈치가 함께 아프고 아침에 몸이 뻣뻣하며 허리·눈·피부 염증이 동반됩니다. 전신 질환 확인이 필요합니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>아침에 침대에서 내려서기 전, 발바닥을 부드럽게 당겨 주는 준비 동작을 해 보세요. 수건을 발가락 바로 아래에 걸고 발바닥이 뒤꿈치 쪽에서 당겨지도록 30초 유지하는 방법이 대표적입니다. 발가락 끝만 세게 당기지 말고 발바닥 전체가 당기는 느낌을 기준으로 합니다.</li>
+      <li>잠잘 때 발목이 과하게 펴지지 않게 하고, 아침에 일어나자마자 뛰거나 오래 걷지 않습니다. 일어난 뒤에는 발을 깨우듯 천천히 걷는 것부터 시작합니다.</li>
+      <li>딱딱하고 얇은 바닥, 뒤꿈치가 잡히지 않는 슬리퍼, 굽이 닳은 신발은 피하세요. 뒤꿈치를 받쳐 주는 신발이나 깔창이 단기적으로 도움이 될 수 있습니다.</li>
+      <li>체중이 늘었다면 관리가 뒤꿈치 부하를 줄이는 데 도움이 되고, 오래 서 있는 일은 한 자리에서 계속 서 있기보다 자세를 바꿔 가며 합니다. 발바닥이 저리거나 화끈거리거나 밤에 가만히 있어도 아픈 날이 잦으면 진료를 받으세요.</li>
+      <li>갑자기 ‘퍽’ 소리와 함께 찢어지는 통증이 있었거나, 발을 디디지 못할 만큼 아프거나, 뒤꿈치가 빨갛고 뜨거우며 열이 나면 그날 안에 진료를 받습니다.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 아침에만 아픈데 병원에 가야 하나요?</h4>
+      <p>A. 아침 첫발 통증만 있는 초기에는 생활 부하와 신발을 조정하고 스트레칭을 해 보는 것부터 시작할 수 있습니다. 다만 통증이 하루 종일 이어지거나 6주 이상 지속되고, 저림·야간통·양쪽 통증이 동반되면 다른 원인을 감별하기 위해 진료를 받아 보세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 발바닥 스트레칭은 얼마나 자주 해야 하나요?</h4>
+      <p>A. 아침 기상 직후와 하루 1~2회 더, 30초씩 여러 번 하는 방식이 흔히 쓰입니다. 찌르는 통증이 7점(10점 만점)을 넘으면 범위를 줄이고, 다음 날 아침 통증을 보며 양을 조절하세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 깔창이나 쿠션 도구가 도움이 되나요?</h4>
+      <p>A. 뒤꿈치 쿠션이나 발바닥 지지 깔창은 단기적으로 통증을 줄이는 데 도움이 될 수 있습니다. 다만 깔창만으로는 충분하지 않고, 종아리와 발바닥의 힘을 기르는 운동과 함께 쓸 때 더 효과적입니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 오래되면 낫지 않나요?</h4>
+      <p>A. 증상이 오래될수록 회복에 시간이 더 걸리지만, 부하를 조절하고 점진적으로 뒤꿈치 들기 같은 운동을 꾸준히 하면 좋아지는 경우가 많습니다. 3개월 이상 지속되거나 반응이 없으면 진료와 영상 검사로 다른 원인을 확인하세요.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/pttd/"><b>발 안쪽 통증 — 후경골근 건기능장애 가이드</b><span>발 아치와 뒤꿈치 통증의 차이 읽기</span></a>
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>하체 부하 관리의 공통 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

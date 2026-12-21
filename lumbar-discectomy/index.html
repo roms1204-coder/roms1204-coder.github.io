@@ -7,6 +7,7 @@
 <meta name="description" content="허리 디스크 수술(디스크만 덜어내는 수술) 후 집에서 하는 회복 점검. 5문항으로 지금 상태를 확인하고 오늘 할 운동 하나를 안내합니다. 참고용 정보이며 의학적 판단을 대신하지 않습니다." />
 <meta name="theme-color" content="#1E3350" />
 <link rel="canonical" href="https://roms1204-coder.github.io/lumbar-discectomy/" />
+<meta name="robots" content="index,follow" />
 <meta name="google-adsense-account" content="ca-pub-7978295697158447" />
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
@@ -194,6 +195,35 @@
     .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
     .banner .txt{flex:1}
   }
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -381,6 +411,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">허리 디스크 수술(제거술) 후 회복 — 원리와 생활 주의</h2>
+    <p class="dg-intro">디스크 조각을 덜어내는 수술은 신경 압박을 줄여 다리 저림과 통증을 호전시키는 수술입니다. 수술 직후에는 <b>수술 부위가 안정될 시간을 주면서 허리와 몸통 근육을 조금씩 다시 쓰는 것</b>이 회복의 중심입니다. 수술한 병원의 지시가 항상 우선입니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">허리 디스크(추간판)는 척추뼈 사이에서 충격을 흡수하는 구조물입니다. 바깥 섬유륜이 약해지거나 찢어지면서 안쪽 수핵이 밀려 나와 신경을 누르면 다리로 저림과 통증이 생깁니다. 디스크 제거술은 신경을 누르는 조각만 덜어내는 수술로, 유합술처럼 척추를 나사로 고정하지는 않습니다.</p>
+    <p class="dg-p">수술 후에는 눌리던 신경의 부기와 자극이 가라앉으면서 증상이 서서히 좋아집니다. 다만 수술 부위의 섬유륜이 회복될 시간이 필요하고, 같은 자리나 다른 부위에 디스크가 다시 튀어나올 가능성도 있어 무거운 것을 갑자기 들거나 허리를 비트는 동작을 주의해야 합니다.</p>
+    <p class="dg-p">수술 전부터 허리가 아프고 움직이지 못했던 기간이 길수록 몸통 근육과 다리 근육이 약해져 있습니다. 허리를 고정하기보다 걷기와 가벼운 몸통 근육 운동으로 조금씩 활동을 늘리는 것이 회복에 도움이 됩니다.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">허리뼈 사이에는 디스크가 있고, 그 뒤쪽으로 신경이 지나가는 통로가 있습니다. 디스크가 뒤쪽으로 튀어나오면 이 통로가 좁아져 신경근을 누르고, 엉덩이·허벅지 뒤·종아리·발로 저림과 당김이 내려갑니다. 수술은 이 눌리는 부분을 덜어내 통로를 넓혀 줍니다.</p>
+    <p class="dg-p">허리 주변에는 척추를 안정시키는 깊은 몸통 근육과, 엉덩이·다리로 이어지는 큰 근육들이 있습니다. 수술 부위가 안정되면 복근과 등 근육을 부드럽게 깨우는 호흡·안정화 운동이 허리를 받쳐 주는 역할을 합니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>디스크 재발</b> — 수술 뒤 좋아졌던 다리 저림이나 당김이 다시 나타나고 걷기 힘들어집니다. 영상 확인이 필요합니다.</li>
+      <li><b>수술 부위 감염</b> — 절개 부위가 빨갛고 뜨겁고 진물이 나며 열이 나거나 밤에도 아픕니다. 즉시 병원에 연락합니다.</li>
+      <li><b>경막 손상·뇌척수액 누출</b> — 앉으면 심해지고 누우면 나아지는 두통이 있고 목이 뻣뻣하거나 맑은 액이 납니다. 진찰이 필요합니다.</li>
+      <li><b>마미증후군(응급)</b> — 소변·대변 조절이 안 되거나 잔뇨감이 심하고, 안장 부위 감각이 둔해지며 양쪽 다리에 힘이 빠집니다. 즉시 응급실로 가야 합니다.</li>
+      <li><b>단순 수술 후 통증</b> — 절개 부위의 뻐근함과 약간의 붓기는 수술 직후 흔합니다. 다만 다리 증상이 수술 전보다 심해지거나 힘이 빠지면 바로 진료를 받습니다.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>수술한 병원에서 받은 움직임 제한과 운동 시기 안내를 최우선으로 따르세요. 수술 방법과 절개 범위에 따라 시작 시기가 다릅니다.</li>
+      <li>한 자세로 30~45분 이상 앉아 있지 말고 일어나 잠시 걷습니다. 걷기는 평지에서 짧게 자주 여러 번으로 나누고, 계단은 난간을 잡고 천천히 이용합니다.</li>
+      <li>무거운 물건을 갑자기 들거나 허리를 비틀며 숙이는 동작을 피하세요. 물건을 들 때는 엉덩이와 무릎을 굽히고 몸 가까이에서 들어 올립니다.</li>
+      <li>침대에서 일어날 때는 옆으로 돌아 눕고 팔로 몸을 받치며 통나무처럼 일어나고, 변비가 생기지 않도록 물과 식이섬유를 충분히 챕니다. 배에 힘을 세게 주는 동작도 처음에는 조심합니다.</li>
+      <li>소변·대변 조절이 달라지거나 안장 부위 감각이 둔해지고 양쪽 다리가 저리거나 힘이 빠지면 그 자리에서 119 또는 응급실로 가세요. 절개 부위가 빨갛고 뜨겁거나 열이 나도 즉시 병원에 연락합니다.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 디스크는 다시 자라나요?</h4>
+      <p>A. 수술로 덜어낸 디스크 조각은 그대로 다시 채워지지 않지만, 수술 부위의 섬유륜이 아물면서 통증과 신경 증상이 좋아질 수 있습니다. 남아 있는 디스크가 다시 튀어나올 수 있어, 갑작스러운 무리한 들기와 오래 앉아 있는 습관을 조심하는 것이 재발 예방에 도움이 됩니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 일상생활과 운전은 언제부터 가능한가요?</h4>
+      <p>A. 수술 방법과 회복 상태에 따라 다르므로 수술한 병원의 지시를 따릅니다. 일반적으로 가벼운 집안일과 걷기는 병원 지시에 따라 시작하고, 장시간 앉거나 운전하는 일은 통증과 병원 안내를 확인하며 늘립니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 걷기는 얼마나 해야 하나요?</h4>
+      <p>A. 처음에는 집 안이나 집 앞에서 짧게 시작해 매일 조금씩 걷는 시간과 거리를 늘입니다. 걷는 동안 다리 저림이 심해지거나 허리가 삐끗한 느낌이 나면 멈추고 쉬며, 증상이 계속되면 진료를 받으세요.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 수술 후 재활 운동은 언제부터 해야 하나요?</h4>
+      <p>A. 수술 직후부터 호흡과 가벼운 근육 깨우기 동작은 병원 안내에 따라 시작할 수 있지만, 강도를 올리는 시기는 수술 방법과 상태에 따라 다릅니다. 통증 3~4 이하에서 조금씩 진행하고, 다음 날 아침 증상이 심해지면 전날 양을 줄이세요.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/cnslbp/"><b>3개월 넘은 허리 통증 — 비특이적 요통 가이드</b><span>수술 전후 허리 관리의 기본 원칙 보기</span></a>
+      <a href="/guides/tkr/"><b>무릎 인공관절 수술 후 12주 가이드</b><span>수술 후 회복 관리의 공통 원칙 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.

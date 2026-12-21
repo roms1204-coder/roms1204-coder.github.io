@@ -227,6 +227,21 @@
   @media (prefers-reduced-motion: reduce){
     *, *::before, *::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important}
   }
+
+  /* ── 부위별 건강 가이드 링크 섹션(하단) ── */
+  .ghub{margin-top:26px}
+  .ghub .sec-head{margin-bottom:6px}
+  .ghub-lead{margin:0 0 10px; font-size:12.4px; line-height:1.64; color:var(--ink-soft)}
+  .ghub-grid{display:grid; grid-template-columns:1fr; gap:8px}
+  @media (min-width:560px){.ghub-grid{grid-template-columns:1fr 1fr}}
+  .ghub-grid a{display:block; text-decoration:none; background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:12px 13px; transition:border-color .16s ease, transform .16s ease, box-shadow .18s ease}
+  .ghub-grid a:hover{border-color:var(--line-strong); box-shadow:0 2px 10px -6px rgba(30,43,39,.35)}
+  .ghub-grid a:active{transform:scale(.985)}
+  .ghub-grid .reg{display:inline-block; font-size:10.5px; font-weight:700; color:var(--teal); background:var(--teal-wash); border-radius:6px; padding:2px 6px; margin-bottom:5px; letter-spacing:-.01em}
+  .ghub-grid b{display:block; font-size:13.4px; font-weight:800; line-height:1.42; letter-spacing:-.02em; color:var(--ink)}
+  .ghub-grid .d{display:block; font-size:11.8px; line-height:1.55; color:var(--ink-mute); margin-top:3px}
+  .ghub-all{display:inline-flex; align-items:center; gap:4px; margin-top:10px; font-size:12.6px; font-weight:800; color:var(--teal); text-decoration:none; border-bottom:1px solid var(--teal-line); padding-bottom:1px}
+  .ghub-all:hover{color:var(--teal-deep)}
 </style>
 </head>
 <body>
@@ -372,6 +387,26 @@
         <p>위의 내비게이터에서 <b>아픈 부위</b>를 고르고 <b>증상 성격</b>(저림·신경 / 움직일 때 통증·근육 / 수술 후 재활)을 고르면 됩니다. 두 번 누르면 아래 목록이 해당 도구만으로 좁혀집니다. 이명이나 영문 약어(예: 오십견, PTTD, ATFL)로 검색해도 찾을 수 있습니다.</p>
       </details>
     </div>
+  </section>
+
+  <section class="ghub" id="guidesHub" aria-labelledby="guidesTitle">
+    <div class="sec-head">
+      <h2 id="guidesTitle">부위별 건강 가이드</h2>
+      <span class="sec-sub">자가체크 결과를 이해하는 배경 글 · 9편</span>
+    </div>
+    <p class="ghub-lead">3분 자가체크가 ‘내 상태를 정리하는 도구’라면, 건강 가이드는 ‘왜 아픈지, 무엇이 도움이 되는지’를 천천히 읽는 글입니다. 모든 자가체크 페이지 하단에도 원인·해부 구조·비슷한 질환과의 차이·일상 주의사항 해설을 함께 담았습니다.</p>
+    <div class="ghub-grid">
+        <a href="/guides/wrist-check/"><span class="reg">손목·손가락</span><b>엄지 쪽 손목 통증 — 드퀘르벵 건초염</b><span class="d">아기 안기·마우스로 엄지 쪽 힘줄이 붓는 이유와 부하 조절</span></a>
+        <a href="/guides/trigger-finger/"><span class="reg">손목·손가락</span><b>손가락이 딸깍 — 방아쇠수지</b><span class="d">아침에 굽은 손가락, 부목과 주사, 수술까지의 순서</span></a>
+        <a href="/guides/pttd/"><span class="reg">발·발목</span><b>발 안쪽 통증 — 후경골근 건기능장애</b><span class="d">아치가 내려앉을 때 인솔과 편심성 강화를 쓰는 법</span></a>
+        <a href="/guides/cnslbp/"><span class="reg">허리·골반</span><b>3개월 넘은 허리 통증 — 비특이적 요통</b><span class="d">검사에서 원인을 못 찾아도 계속 아픈 허리에 대한 근거</span></a>
+        <a href="/guides/rcrsp/"><span class="reg">어깨</span><b>팔 들 때 찌릿한 어깨 — 회전근개 통증</b><span class="d">충돌·파열이라는 말에 담긴 오해와 점진적 부하</span></a>
+        <a href="/guides/koa/"><span class="reg">무릎</span><b>계단에서 시큰한 무릎 — 골관절염</b><span class="d">운동이 약보다 먼저인 이유와 12주 설계</span></a>
+        <a href="/guides/neck/"><span class="reg">목·경추</span><b>목이 뻐근하고 돌리기 힘들 때 — 경부통</b><span class="d">거북목·목디스크 이야기와 강화 운동의 근거</span></a>
+        <a href="/guides/tkr/"><span class="reg">수술 후 재활</span><b>무릎 인공관절 수술 후 12주</b><span class="d">퇴원 후 붓기·무릎 펴기·계단 보행의 기준</span></a>
+        <a href="/guides/tennis-elbow/"><span class="reg">팔꿈치·전완</span><b>물건만 쥐어도 아픈 팔꿈치 — 테니스 엘보</b><span class="d">자연 경과 89%라는 숫자가 말하는 것</span></a>
+    </div>
+    <a class="ghub-all" href="/guides/">건강 가이드 전체 보기 →</a>
   </section>
 
   <footer>

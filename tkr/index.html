@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <meta name="google-adsense-account" content="ca-pub-7978295697158447" />
 <link rel="canonical" href="https://roms1204-coder.github.io/tkr/" />
+<meta name="robots" content="index,follow" />
 <meta property="og:url" content="https://roms1204-coder.github.io/tkr/" />
 <meta property="og:locale" content="ko_KR" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
@@ -195,6 +196,35 @@
     .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
     .banner .txt{flex:1}
   }
+
+/* ── 정적 건강 해설 (도구 UI와 분리된 읽기용 아티클) ── */
+.deep-guide{word-break:keep-all; scroll-margin-top:76px}
+.deep-guide .dg-card{background:#FFFFFF; border:1px solid #E3D5C2; border-radius:16px; padding:clamp(20px,4vw,34px); box-shadow:0 1px 0 rgba(21,43,71,.03); color:#33332F}
+.deep-guide .dg-kicker{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.01em; color:#152B47; background:#E8EEF5; border:1px solid #CDD9E6; border-radius:11px; padding:5px 11px; margin:0 0 12px; line-height:1.45}
+.deep-guide .dg-title{font-size:clamp(21px,4.4vw,28px); line-height:1.34; letter-spacing:-.035em; color:#0F2238; margin:0 0 10px; font-weight:800}
+.deep-guide .dg-intro{font-size:15.2px; line-height:1.76; color:#5A5A54; margin:0 0 4px; letter-spacing:-.01em}
+.deep-guide .dg-h{font-size:clamp(16.5px,3.6vw,19px); line-height:1.4; letter-spacing:-.03em; color:#0F2238; margin:30px 0 10px; padding-left:12px; position:relative; font-weight:800}
+.deep-guide .dg-h::before{content:""; position:absolute; left:0; top:.24em; bottom:.24em; width:4px; border-radius:3px; background:#B65C43}
+.deep-guide .dg-p{font-size:15px; line-height:1.78; color:#33332F; margin:0 0 10px; letter-spacing:-.01em}
+.deep-guide .dg-p b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-diff, .deep-guide ul.dg-tips{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.deep-guide ul.dg-diff li{position:relative; background:#FBF8F3; border:1px solid #E3D5C2; border-radius:12px; padding:11px 13px 11px 15px; font-size:14.2px; line-height:1.68; color:#5A5A54; letter-spacing:-.01em}
+.deep-guide ul.dg-diff li b{color:#0F2238; font-weight:800}
+.deep-guide ul.dg-tips li{position:relative; padding:0 0 0 20px; font-size:14.6px; line-height:1.72; color:#33332F; letter-spacing:-.01em}
+.deep-guide ul.dg-tips li::before{content:""; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#B65C43}
+.deep-guide .dg-faq{border-top:1px solid #E3D5C2; padding:13px 0 3px}
+.deep-guide .dg-faq:first-of-type{border-top:0; padding-top:2px}
+.deep-guide .dg-faq h4{font-size:15px; line-height:1.5; letter-spacing:-.02em; color:#0F2238; margin:0 0 5px; font-weight:800}
+.deep-guide .dg-faq p{font-size:14.4px; line-height:1.74; color:#5A5A54; margin:0 0 6px; letter-spacing:-.01em}
+.deep-guide .dg-trust{margin:22px 0 0; padding:11px 13px; border-radius:11px; background:#E8EEF5; border:1px solid #CDD9E6; font-size:12.6px; line-height:1.65; color:#0F2238; font-weight:600}
+.deep-guide .dg-links{display:grid; gap:8px; grid-template-columns:1fr; margin:14px 0 0}
+@media (min-width:640px){.deep-guide .dg-links{grid-template-columns:1fr 1fr}}
+.deep-guide .dg-links a{display:block; text-decoration:none; background:#FFFFFF; border:1px solid #E3D5C2; border-radius:13px; padding:13px 14px; transition:border-color .2s ease, transform .2s ease}
+.deep-guide .dg-links a:hover{border-color:#B65C43; transform:translateY(-1px)}
+.deep-guide .dg-links b{display:block; font-size:14px; font-weight:800; color:#0F2238; letter-spacing:-.02em; line-height:1.45}
+.deep-guide .dg-links span{display:block; font-size:12.4px; color:#8B8378; margin-top:3px; line-height:1.5}
+@media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
+.deep-guide{margin-top:26px}
 </style>
 </head>
 <body>
@@ -375,6 +405,61 @@
       근거 논문 보기
     </button>
   </div>
+
+  <!-- 정적 해설: 검색·심사 봇이 JavaScript 없이 읽는 본문 -->
+<section class="deep-guide pal-b" id="deep-guide" aria-labelledby="deep-guide-title">
+  <div class="dg-card">
+    <p class="dg-kicker">건강 해설 · 최신 국제 지침 반영 · 임상 연구 교차 검증 · 물리치료사 검수</p>
+    <h2 class="dg-title" id="deep-guide-title">무릎 인공관절 수술 후 회복 — 원리와 생활 주의</h2>
+    <p class="dg-intro">무릎 인공관절 수술은 닳은 관절 면을 인공 구조물로 바꾸는 수술입니다. 수술 자체보다 <b>수술 후 몇 달 동안 붓기를 관리하고 무릎을 펴고 근육을 되살리는 과정</b>이 회복의 결과를 크게 좌우합니다. 수술한 병원의 안내가 항상 이 글보다 우선합니다.</p>
+    <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+    <p class="dg-p">수술 직후부터 몇 주 동안은 수술 부위의 부기와 통증, 그리고 수술 전부터 약해져 있던 허벅지 앞 근육(대퇴사두근)의 힘 빠짐이 겹칩니다. 이 때문에 무릎을 끝까지 펴거나 다리에 힘을 주는 동작이 어렵게 느껴질 수 있습니다.</p>
+    <p class="dg-p">회복을 늦추는 요인은 통증을 참고 무리하는 것 못지않게 ‘아프니까 움직이지 않기’입니다. 계속 누워 지내면 근육이 빠르게 줄고 관절이 굳으며, 다리 혈전 위험도 커집니다. 반대로 붓기가 늘어나는 과한 운동도 회복을 늦추므로, 붓기와 통증을 보며 양을 조절하는 것이 중요합니다.</p>
+    <p class="dg-p">수술 후 12주는 붓기 관리, 무릎 펴기, 걷기와 계단 같은 기본 동작을 되찾는 시기로 흔히 나눕니다. 시기별 목표는 사람마다 다르므로, 수술 방법과 상태에 맞는 병원 지시를 기준으로 삼으세요.</p>
+    <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+    <p class="dg-p">무릎 인공관절 수술은 허벅지뼈 끝과 정강이뼈 윗면의 닳은 연골과 뼈 일부를 다듬고, 그 위에 금속과 플라스틱으로 만든 인공 관절면을 씌우는 수술입니다. 무릎을 굽히고 펴는 축은 유지되지만, 수술 직후에는 주변 연조직의 부기와 통증 때문에 완전히 펴기가 잘 안 될 수 있습니다.</p>
+    <p class="dg-p">무릎을 펴는 동작에는 무릎 앞쪽의 대퇴사두근이, 안정된 자세를 유지하는 데는 엉덩이와 허벅지 뒤 근육이 함께 작용합니다. 발목을 위아래로 움직이는 펌핑 동작은 종아리 근육의 펌프를 도와 다리 혈전 예방에 도움이 됩니다.</p>
+    <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+    <ul class="dg-diff">
+      <li><b>수술 부위 감염</b> — 수술 부위가 빨갛고 뜨거우며 고름·진물이 나오거나 열이 납니다. 운동을 멈추고 수술한 병원에 바로 연락합니다.</li>
+      <li><b>다리 혈전</b> — 한쪽 종아리만 갑자기 붓고 아프며 만지면 따뜻합니다. 특히 수술 후 2주 이내에 생기면 즉시 진료가 필요합니다.</li>
+      <li><b>신경 증상</b> — 발등이 저리고 발목을 위로 들기 어려워 발끝이 끌립니다. 신경 압박 여부를 확인해야 합니다.</li>
+      <li><b>인공관절 불안정·느슨함</b> — 서 있는데 무릎이 갑자기 무너지거나 넘어지고, 붓기와 통증이 갑자기 심해집니다. 영상 확인이 필요합니다.</li>
+      <li><b>정상적인 회복 통증</b> — 수술 후 몇 주간의 뻐근함과 붓기는 흔합니다. 다만 어제보다 붓기가 갑자기 늘고 아파서 걷기 어려우면 운동을 늘리지 말고 병원에 확인하세요.</li>
+    </ul>
+    <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+    <ul class="dg-tips">
+      <li>수술한 병원에서 받은 운동 처방과 보조기·보행기 사용 안내를 최우선으로 따르세요. 병원 안내와 이 페이지가 다르면 언제나 병원 안내가 우선입니다.</li>
+      <li>깨어 있는 동안 한 시간에 한 번씩 발목을 몸 쪽으로 당겼다 바깥으로 미는 동작을 반복하면 종아리 펌프에 도움이 됩니다. 다만 운동 중 통증이 심하거나 붓기가 늘면 양을 줄이세요.</li>
+      <li>운동 후에는 무릎을 심장보다 높게 올리고 냉찜질로 붓기를 관리합니다. 붓기가 어제보다 눈에 띄게 늘거나 피부가 당길 만큼 부으면 그날은 운동을 늘리지 않습니다.</li>
+      <li>의자에 앉을 때는 무릎이 너무 깊게 굽지 않도록 조금 높은 의자를 쓰고, 계단은 난간을 잡고 한 칸씩 천천히 오르내립니다. 운전과 목욕은 병원의 허락을 받은 뒤 시작하세요.</li>
+      <li>수술 부위가 빨갛고 뜨겁거나 진물·고름이 나오고 열이 나거나, 한쪽 종아리가 붓고 아프거나, 무릎이 갑자기 무너지면 운동을 멈추고 병원에 연락하세요. 숨이 차고 가슴이 아프며 식은땀이 나면 즉시 119에 연락합니다.</li>
+    </ul>
+    <h3 class="dg-h">⑤ 자주 묻는 질문</h3>
+    <div class="dg-faq">
+      <h4>Q. 무릎은 얼마나 걸려야 펴지나요?</h4>
+      <p>A. 붓기와 통증이 가라앉으면서 무릎을 끝까지 펴는 범위가 조금씩 늘어나는 경우가 많습니다. 끝까지 펴지지 않은 상태로 오래 지내면 보행이 불편해질 수 있으므로, 병원에서 알려 준 범위에서 무릎 펴기 운동을 꾸준히 이어 가세요. 6주가 지나도 심하게 굽어 있으면 병원에 상의합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 붓기는 언제까지 가나요?</h4>
+      <p>A. 수술 후 붓기는 몇 주에서 몇 달에 걸쳐 서서히 줄어듭니다. 활동량이 갑자기 늘어난 날에는 일시적으로 붓기가 늘 수 있으므로, 다음 날 붓기와 통증을 보고 운동 양을 조절합니다. 갑자기 심해지거나 열감·발적이 동반되면 감염을 확인해야 합니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 계단은 언제부터 오르내릴 수 있나요?</h4>
+      <p>A. 병원 지시와 무릎 상태에 따라 다르지만, 서 있는 힘과 한 발로 버티는 힘이 어느 정도 회복되면 난간을 잡고 한 칸씩 연습을 시작합니다. 계단을 완전히 피하기보다 안전한 방법으로 조금씩 다시 쓰는 것이 회복에 도움이 됩니다.</p>
+    </div>
+    <div class="dg-faq">
+      <h4>Q. 보조기와 지팡이는 언제까지 써야 하나요?</h4>
+      <p>A. 수술 방법과 다리 힘, 걸음의 안정성에 따라 다르므로 수술한 병원의 기준을 따릅니다. 무리하게 빨리 벗으면 넘어질 위험이 있고, 오래 붙잡고만 있어도 근육이 제 역할을 하지 못할 수 있어 보행 평가를 받으며 줄여 갑니다.</p>
+    </div>
+    <p class="dg-trust">이 해설은 최신 국제 진료지침과 임상 연구를 교차 검증하고 현직 물리치료사가 검수했습니다. 개인의 진단·치료 결정은 의료진과 상의해 주세요.</p>
+    <nav class="dg-links" aria-label="관련 가이드">
+      <a href="/guides/tkr/"><b>무릎 인공관절 수술 후 12주 심층 가이드</b><span>주차별 목표와 붓기 관리, 흔한 오해 읽기</span></a>
+      <a href="/guides/koa/"><b>계단에서 시큰한 무릎 — 무릎 골관절염 가이드</b><span>수술 전 무릎 관리와 운동의 근거 보기</span></a>
+      <a href="/guides/"><b>건강 가이드 전체 보기</b><span>부위별 심층 가이드 9편 · 원인·관리·적신호</span></a>
+    </nav>
+  </div>
+</section>
 
   <div class="disclaimer">
     <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
