@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T09:47:47+09:00",
+  "updated_at": "2026-12-21T09:56:06+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -804,7 +804,11 @@
       "tiktok_url": null,
       "coupang_links": [
         {
-          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "name": "슬개 스트랩",
+          "url": "https://link.coupang.com/a/jEoqw8Zx2P"
+        },
+        {
+          "name": "탄력 저항 밴드",
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
