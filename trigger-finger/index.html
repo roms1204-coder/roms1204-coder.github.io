@@ -504,6 +504,28 @@
 @media (prefers-reduced-motion: reduce){.deep-guide .dg-links a:hover{transform:none}}
 .deep-guide{padding:clamp(10px,2vw,18px) 0 clamp(26px,4.6vw,44px)}
 </style>
+<style id="ia-style">
+/* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
+.ia-crumbs{margin:0;line-height:1.5}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
+.ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
+.ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
+.ia-crumbs a:hover{text-decoration:underline}
+.ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
+.ia-same{padding:4px 0 8px;word-break:keep-all}
+.ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
+.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
+@media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
+.ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
+.ia-same-grid a:hover{border-color:#8FB3A2}
+.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-more:hover{text-decoration:underline}
+</style>
+<script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "팔꿈치·손목·손", "item": "https://bodychecknote.com/directory/#arm"}, {"@type": "ListItem", "position": 4, "name": "방아쇠수지", "item": "https://bodychecknote.com/trigger-finger/"}]}</script>
 </head>
 <body>
 
@@ -518,6 +540,10 @@
     <span class="head-tag">무료 · 로그인 없음</span>
   </div>
 </header>
+
+<!-- IA:CRUMB-START -->
+<nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><div class="wrap"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#arm">팔꿈치·손목·손</a></li><li aria-current="page">방아쇠수지</li></ol></div></nav>
+<!-- IA:CRUMB-END -->
 
 <main>
 
@@ -1052,13 +1078,28 @@
     </div>
   </div>
 </section>
+
+<!-- IA:SAME-START -->
+<section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">
+<div class="wrap">
+  <h2 id="ia-same-title">같은 부위 다른 자가체크</h2>
+  <p class="ia-lead">팔꿈치·손목·손 자가체크 4종 중 함께 보면 좋은 도구입니다.</p>
+  <div class="ia-same-grid">
+    <a href="/wrist-check/"><b>드퀘르벵 건초염</b><span>엄지 쪽 손목 통증 3분 자가체크</span></a>
+    <a href="/cts/"><b>손목터널증후군(CTS)</b><span>밤마다 손이 저려 깬다면 · 손목터널증후군 3분 확인</span></a>
+    <a href="/tennis-elbow/"><b>테니스 엘보</b><span>물건만 쥐어도 팔꿈치 바깥쪽이 찌릿할 때 · 3분 확인</span></a>
+  </div>
+  <a class="ia-same-more" href="/directory/#arm">팔꿈치·손목·손 자가체크 4종 전체 보기 →</a>
+</div>
+</section>
+<!-- IA:SAME-END -->
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand">다정한 하루 <span>· 물리치료사 미캔러</span></div>
     <p class="disclaimer">본 페이지는 교육 목적의 정보이며 의학적 진단·처방을 대신하지 않습니다. 손가락이 잠긴 채 풀리지 않거나 붓기·열감·발열, 손끝 감각 저하가 있으면 의료기관을 방문하세요.</p>
-    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 10px;padding-top:12px;border-top:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">자가체크 도구</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">문의</a></nav>
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 10px;padding-top:12px;border-top:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">자가체크 도구</a><a href="/directory/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">전체 도구 디렉토리</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#155851;text-decoration:none">문의</a></nav>
     <p class="foot-meta">© 2026 다정한 하루 · 무단 복제 및 재배포 금지</p>
     <p class="foot-meta">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   </div>
