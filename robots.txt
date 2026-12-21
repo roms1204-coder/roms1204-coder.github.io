@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://roms1204-coder.github.io/sitemap.xml
+Sitemap: https://bodychecknote.com/sitemap.xml
