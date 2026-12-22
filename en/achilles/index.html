@@ -188,6 +188,7 @@
       margin-top: 6px;
       flex-shrink: 0;
     }
+    .swatch-outline { background: transparent; border: 1.5px dashed #8A5A12; }
     .step-section { margin-top: 40px; }
     .step-label {
       font-size: 0.76rem;
@@ -505,14 +506,14 @@
         <div class="hero-visual">
           <div class="diagram-box">
             <img src="../../achilles/assets/achilles-anatomy.png" alt="Side-view anatomical illustration of the calf muscles and the Achilles tendon, with the mid-portion 2–6 cm above the heel bone highlighted in orange" width="232" height="446" fetchpriority="high" style="max-width:100%;height:auto;">
-            <p class="fig-caption">Orange marks the mid-portion of the tendon, 2–6 cm (about 1–2.5 in) above the heel bone.</p>
+            <p class="fig-caption">Orange marks the mid-portion of the tendon, 2–6 cm (about 1–2.5 in) above the heel bone. The attachment zone within 2 cm of the heel bone is not highlighted here.</p>
           </div>
           <div>
             <h3>Where it hurts matters</h3>
             <p style="margin:0;color:var(--ink-muted);font-size:0.95rem;">Before starting any exercise, confirm the exact tender spot along the back of your ankle:</p>
             <ul class="zone-legend">
-              <li><span class="swatch" style="background:#B85A3A;"></span><span><strong>Mid-portion (2–6 cm / 1–2.5 in above heel bone):</strong> Classic Achilles tendinopathy zone, often stiff on your first steps in the morning.</span></li>
-              <li><span class="swatch" style="background:#8A5A12;"></span><span><strong>Attachment zone (within 2 cm / 0.8 in of heel bone):</strong> Needs flat-ground exercises only — avoid dropping your heel off a step edge.</span></li>
+              <li><span class="swatch" style="background:#B85A3A;" aria-hidden="true"></span><span><strong>Mid-portion (2–6 cm / 1–2.5 in above heel bone):</strong> Classic Achilles tendinopathy zone, often stiff on your first steps in the morning.</span></li>
+              <li><span class="swatch swatch-outline" aria-hidden="true"></span><span><strong>Attachment zone (within 2 cm / 0.8 in of heel bone):</strong> Needs flat-ground exercises only — avoid dropping your heel off a step edge.</span></li>
             </ul>
           </div>
         </div>
