@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T09:56:06+09:00",
+  "updated_at": "2026-12-22T21:46:41+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 26,
+  "count": 27,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -308,8 +308,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/tennis-elbow/",
       "groble_url": "https://www.groble.im/products/JWAakR",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/qxRDXLeqV1Q",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721978064145616149",
       "coupang_links": [
         {
           "name": "저중량 덤벨(0.5kg 두 개)",
@@ -320,7 +320,7 @@
           "url": "https://link.coupang.com/a/jxMjxxmtIi"
         }
       ],
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "2026-12-17-lumbar-discectomy",
@@ -343,8 +343,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/lumbar-discectomy/",
       "groble_url": "https://www.groble.im/products/VAWpLk",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/MTTg20S1Sgg",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722066113152060692",
       "coupang_links": [
         {
           "name": "두꺼운 요가매트 (10mm 이상 NBR)",
@@ -355,7 +355,7 @@
           "url": "https://link.coupang.com/a/jyyq4WJ2nA"
         }
       ],
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "2026-12-17-plantar-fasciitis",
@@ -376,8 +376,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/plantar-fasciitis/",
       "groble_url": "https://www.groble.im/products/ZrB3hC",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/NqMiYaJqrnc",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721700106541600020",
       "coupang_links": [
         {
           "name": "아치 지지·뒤꿈치 쿠션 기성 깔창",
@@ -388,7 +388,7 @@
           "url": "https://link.coupang.com/a/jyGoc85Gfs"
         }
       ],
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "2026-12-18-achilles",
@@ -443,8 +443,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/hamstring/",
       "groble_url": "https://www.groble.im/products/QZ4CnF",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/0RVwt9Sk_v4",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721319675551927572",
       "coupang_links": [
         {
           "name": "폼롤러 (허벅지·엉덩이 근육 이완용)",
@@ -455,7 +455,7 @@
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
-      "updated_at": "2026-12-18"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "2026-12-18-aclr",
@@ -476,8 +476,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/aclr/",
       "groble_url": "https://www.groble.im/products/KLWRDL",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/zdi6pzyrMjg",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721599242451586325",
       "coupang_links": [
         {
           "name": "무릎 냉찜질 팩·냉찜질 랩",
@@ -488,7 +488,7 @@
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
-      "updated_at": "2026-12-18"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "2026-12-18-cts",
@@ -813,6 +813,35 @@
         }
       ],
       "updated_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-22-lss",
+      "slug": "lss",
+      "title_ko": "요추 척추관 협착증(LSS · 신경인성 간헐성 파행)",
+      "aliases": [
+        "요추 척추관 협착증",
+        "척추관 협착증",
+        "허리 척추관 협착증",
+        "간헐성 파행",
+        "신경인성 간헐성 파행",
+        "신경인성 파행",
+        "Lumbar Spinal Stenosis",
+        "LSS",
+        "Neurogenic Claudication"
+      ],
+      "part": "신경",
+      "status": "rnd_pending",
+      "web_url": "https://bodychecknote.com/lss/",
+      "groble_url": "https://www.groble.im/products/axTGpJ",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "updated_at": "2026-12-22"
     }
   ]
 }
