@@ -9,7 +9,7 @@
        - hreflang 5쌍(ko-KR / en-US / x-default) 상호 연결
        - og:url 누락 페이지 보완(canonical 값) — og:image·twitter 카드는 2주 차(B안)
        - 도구 페이지 BLUF 요약 스타일(geo-style), 영문 페이지 Gumroad CTA 숨김 플래그 스타일
-  2. 도구 18종 본문: 히어로 직후에 BLUF 3줄 요약 + 가시 검수/수정일 블록(BLUF) 주입/교체
+  2. 도구 19종 본문: 히어로 직후에 BLUF 3줄 요약 + 가시 검수/수정일 블록(BLUF) 주입/교체
   3. 영문 5편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
   4. en/index.html: 영문 5종 허브 신설(빌드 산출물, HTTP 404 해소)
   5. sitemap.xml: /en/ 허브 등록
@@ -515,7 +515,7 @@ def apply_head_block(html_text: str, block: str) -> str:
     return s.replace("</head>", block + "\n</head>", 1)
 
 
-# ────────────────────────────── BLUF (도구 18종) ──────────────────────────────
+# ────────────────────────────── BLUF (도구 19종) ──────────────────────────────
 def find_hero_end(s: str) -> tuple[int, int] | None:
     """첫 <section class="hero"...> 블록의 시작·끝(닫는 태그 다음 위치) 인덱스."""
     m = re.search(r'<section class="hero"', s)
@@ -650,7 +650,7 @@ def build_en_hub(meta: dict) -> str:
         <li>No login · no install · nothing sent to a server</li>
         <li>Educational only — not a diagnosis</li>
       </ul>
-      <p class="lang-note">Looking for the full Korean library of 18 self-checks and 9 health guides? <a href="/" hreflang="ko-KR" lang="ko-KR">Go to 다정한 하루 (Korean home) →</a></p>
+      <p class="lang-note">Looking for the full Korean library of 19 self-checks and 9 health guides? <a href="/" hreflang="ko-KR" lang="ko-KR">Go to 다정한 하루 (Korean home) →</a></p>
     </section>
 
     <section aria-labelledby="checks-heading">
