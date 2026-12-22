@@ -482,6 +482,20 @@
       *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
     }
   </style>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<link rel="alternate" hreflang="ko-KR" href="https://bodychecknote.com/achilles/" />
+<link rel="alternate" hreflang="en-US" href="https://bodychecknote.com/en/achilles/" />
+<link rel="alternate" hreflang="x-default" href="https://bodychecknote.com/achilles/" />
+<meta property="og:url" content="https://bodychecknote.com/en/achilles/" />
+<style id="geo-gumroad-flag">
+/* GEO: Gumroad 상품 미발행(HTTP 404) 동안 깨진 CTA를 숨긴다(삭제 아님).
+   상품 발행 시 data/geo-meta.json 의 en.<slug>.gumroad_live=true 로 바꾸고 build_geo.py 재실행 → data-geo-gumroad-cta="live" */
+[data-geo-gumroad-cta="hidden"]{display:none !important}
+/* CTA 상자만 남아 빈 박스가 되지 않도록, CTA가 숨겨진 2칸 상자는 1칸으로 */
+.offer-box:has(> .offer-cta[data-geo-gumroad-cta="hidden"]){grid-template-columns:1fr}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/en/achilles/#webpage", "url": "https://bodychecknote.com/en/achilles/", "name": "Achilles Tendon Self-Check & Starter Exercise | Gentle Day", "description": "Free 5-question self-check for mid-portion Achilles tendon pain 2–6 cm above the heel. Red-flag safety screen, pain rules, and one starter 3-second heel drop.", "inLanguage": "en-US", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "Mid-portion Achilles tendinopathy", "alternateName": ["Achilles tendinitis", "Achilles tendon pain"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "Pain 2–6 cm above the heel"}, {"@type": "MedicalSignOrSymptom", "name": "Morning stiffness in the Achilles"}]}, "mainEntity": {"@type": "WebApplication", "name": "Achilles Tendon 5-Question Self-Check", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/#organization"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22"}</script>
+<!-- geo:end -->
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -652,8 +666,8 @@
             <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>12-week progression table, printable weekly morning-pain log &amp; clinic memo sheet</span></li>
             <li><span class="offer-check" aria-hidden="true">&#10003;</span><span>Footwear, stairs, shockwave, injection &amp; return-to-running guidance + clinical references</span></li>
           </ul>
-          <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/achilles" target="_blank" rel="noopener noreferrer">Get the full 12-week guide</a>
-          <p class="offer-meta">Instant PDF download &middot; $5 USD &middot; Educational patient guide</p>
+          <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/achilles" target="_blank" rel="noopener noreferrer" data-geo-gumroad-cta="hidden">Get the full 12-week guide</a>
+          <p class="offer-meta" data-geo-gumroad-cta="hidden">Instant PDF download &middot; $5 USD &middot; Educational patient guide</p>
         </div>
       </section>
 

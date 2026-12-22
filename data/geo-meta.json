@@ -1,0 +1,653 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-22",
+  "notes": {
+    "last_reviewed": "HTML에 이미 명시된 실제 검수·확인일만 기록. 없으면 null(지어내지 않음).",
+    "date_modified": "해당 페이지의 실제 변경 커밋일(2026-12-22 GEO 배포) 또는 HTML 표기 날짜.",
+    "citation": "각 페이지 근거 섹션에 이미 언급된 대표 지침/연구 1개. 지침명·저널·연도만, DOI/PMID 미노출.",
+    "same_as": "실제 운영 중임을 HTTP 200으로 확인한 공개 프로필만."
+  },
+  "site": {
+    "url": "https://bodychecknote.com/",
+    "name": "다정한 하루",
+    "name_en": "Gentle Day",
+    "alternate_name": [
+      "Gentle Day",
+      "BodyCheckNote"
+    ],
+    "email": "roms1204@gmail.com",
+    "author_id": "https://bodychecknote.com/about/#author",
+    "author_name": "미캔러",
+    "author_job_title": "현직 물리치료사",
+    "same_as": [
+      "https://x.com/BodyCheckNote",
+      "https://www.instagram.com/body.check.note/",
+      "https://www.threads.com/@body.check.note",
+      "https://www.youtube.com/@bodychecknote",
+      "https://www.tiktok.com/@body.check.note",
+      "https://book-start.tistory.com/"
+    ],
+    "organization_id": "https://bodychecknote.com/#organization",
+    "website_id": "https://bodychecknote.com/#website"
+  },
+  "tools": {
+    "wrist-check": {
+      "condition_ko": "드퀘르벵 건초염",
+      "condition_en": "De Quervain tenosynovitis",
+      "alias": [
+        "드퀘르벵",
+        "엄지 쪽 손목 통증",
+        "De Quervain tenosynovitis"
+      ],
+      "symptoms_ko": [
+        "엄지 쪽 손목 통증",
+        "엄지를 쓰거나 손목을 꺾을 때 통증"
+      ],
+      "last_reviewed": "2026-12-11",
+      "date_modified": "2026-12-22",
+      "en_slug": "wrist-check",
+      "webapp_name": "엄지 쪽 손목 통증 3분 자가체크",
+      "citation": {
+        "name": "보존 치료 중 무엇이 가장 효과적인가 — 드퀘르벵 건초염 네트워크 메타분석(21개 연구·1,178명)",
+        "journal": "J Hand Ther",
+        "year": "2026"
+      },
+      "bluf": "<strong>아기를 안거나 마우스·스마트폰을 오래 쓸 때 엄지 쪽 손목이 찌릿하다면</strong> 엄지 힘줄이 지나가는 좁은 터널에 부하가 쌓인 드퀘르벵 건초염과 관련이 깊습니다. 오늘은 손목은 중립(0°), 엄지는 약 30° 벌린 자세로 잡아 주는 엄지 고정 부목(스파이카)을 활동 시간에 착용하고 아픈 동작의 양을 줄여 보세요. 손목이 붓고 열이 나거나 감각이 저리고 다친 뒤 극심하게 아프면 부목·마사지를 멈추고 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "trigger-finger": {
+      "condition_ko": "방아쇠수지(협착성 건초염)",
+      "condition_en": "Trigger finger",
+      "alias": [
+        "방아쇠 수지",
+        "방아쇠 손가락",
+        "Trigger finger"
+      ],
+      "symptoms_ko": [
+        "손가락을 펼 때 손바닥 뿌리에서 딸깍 걸림",
+        "아침에 손가락이 굽은 채 굳음"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": "trigger-finger",
+      "webapp_name": "방아쇠수지 3분 자가체크",
+      "citation": {
+        "name": "치료법 비교 메타분석 — 방아쇠수지(무작위 연구 16편·1,185명)",
+        "journal": "Clin Rehabil",
+        "year": "2020"
+      },
+      "bluf": "<strong>아침에 손가락이 굽은 채 굳거나 펼 때 손바닥 뿌리에서 딸깍 걸린다면</strong> 힘줄과 이를 잡아 주는 고리(활차) 사이에 문제가 생긴 방아쇠수지와 관련이 깊습니다. 오늘은 아픈 손가락의 뿌리(MCP) 한 관절만 편 자세로 막는 부목을 하루 8시간 이상(잠잘 때가 가장 중요) 착용해 보세요. 손가락이 굽은 채 펴지지 않거나 붓고 열이 나고 당뇨가 있다면 운동보다 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "pttd": {
+      "condition_ko": "후경골근 건기능장애(PTTD)",
+      "condition_en": "Posterior tibial tendon dysfunction",
+      "alias": [
+        "후경골근 기능부전",
+        "성인 편평족",
+        "Posterior tibial tendon dysfunction"
+      ],
+      "symptoms_ko": [
+        "발 안쪽 통증",
+        "서 있으면 아치가 내려앉는 느낌"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": "pttd",
+      "webapp_name": "후경골근 건기능장애 3분 자가체크",
+      "citation": {
+        "name": "편심성 강화·스트레칭·보조기 병용 — 후경골근 건기능장애 체계적 문헌고찰(RCT 3편·93명)",
+        "journal": "BMJ Open Sport Exerc Med",
+        "year": "2018"
+      },
+      "bluf": "<strong>발 안쪽이 욱신하고 서 있으면 아치가 내려앉는 느낌이라면</strong> 아치를 받치는 후경골근 힘줄의 힘이 약해진 후경골근 건기능장애(PTTD)와 관련이 깊습니다. 오늘은 안쪽 아치를 받쳐 주는 인솔을 신발에 넣고(첫 3일은 1~2시간씩), 서 있는 일은 30분마다 1분 앉기로 나눠 보세요. 붓고 열이 나거나 갑자기 체중을 못 싣고 감각이 저리면 운동보다 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "cnslbp": {
+      "condition_ko": "비특이적 만성 요통",
+      "condition_en": "Chronic nonspecific low back pain",
+      "alias": [
+        "만성 요통",
+        "만성 허리 통증",
+        "Chronic nonspecific low back pain"
+      ],
+      "symptoms_ko": [
+        "3개월 넘게 이어지는 허리 통증",
+        "검사에서 특별한 원인이 보이지 않는 허리 통증"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": "cnslbp",
+      "webapp_name": "비특이적 만성 요통 3분 상태 확인",
+      "citation": {
+        "name": "비특이적·만성 요통 임상진료지침",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2021"
+      },
+      "bluf": "<strong>3개월 넘게 허리가 아프다면</strong> 검사에서 특별한 원인이 보이지 않는 비특이적 만성 요통과 관련이 깊습니다. 아프다고 다 쉬기보다 통증 3~4점 이하 범위에서 브리지 같은 안전한 움직임을 하루 10분부터 해 보세요. 소변·대변 조절이 안 되거나 다리 힘이 빠지면 운동을 멈추고 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "rcrsp": {
+      "condition_ko": "회전근개 어깨 통증",
+      "condition_en": "Rotator cuff related shoulder pain",
+      "alias": [
+        "회전근개 질환",
+        "어깨 충돌증후군",
+        "Rotator cuff related shoulder pain"
+      ],
+      "symptoms_ko": [
+        "팔을 어깨 위로 들 때 찌릿한 어깨 통증",
+        "밤에 쑤시는 어깨 통증"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "회전근개 어깨 통증 3분 상태 확인",
+      "citation": {
+        "name": "회전근개 어깨 통증 임상진료지침 (2025)",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2025"
+      },
+      "bluf": "<strong>팔을 어깨 위로 들 때 찌릿하거나 밤에 쑤신다면</strong> 어깨 위쪽 힘줄(회전근개)에 부하가 쌓인 회전근개 어깨 통증과 관련이 깊습니다. 오늘은 앉아서 어깨를 ‘으쓱’ 올렸다가 천천히 내리는 견갑 설정을 10초 유지×5회, 하루 3회(통증 3 이하) 해 보세요. 외상 뒤 갑자기 팔을 못 들거나 팔 저림·손 힘이 빠지면 운동보다 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "koa": {
+      "condition_ko": "무릎 골관절염",
+      "condition_en": "Knee osteoarthritis",
+      "alias": [
+        "무릎 관절염",
+        "퇴행성 무릎관절염",
+        "Knee osteoarthritis"
+      ],
+      "symptoms_ko": [
+        "계단 내려갈 때 시큰한 무릎 통증",
+        "오래 앉았다 일어설 때 아픈 무릎"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "무릎 골관절염 3분 상태 확인",
+      "citation": {
+        "name": "무릎 골관절염 국제 진료지침(OARSI 2019)",
+        "journal": "Osteoarthritis Cartilage",
+        "year": "2019"
+      },
+      "bluf": "<strong>계단 내려갈 때, 오래 앉았다 일어설 때 무릎이 시큰하다면</strong> 연골이 닳은 정도보다 허벅지 근육과 움직임 방식이 크게 작용하는 무릎 골관절염과 관련이 깊습니다. 오늘은 의자에 앉아 발뒤꿈치 아래 수건 롤을 받치고 다리를 펴는 동작을 10회×2세트, 하루 두 번(통증 3 이하) 해 보세요. 무릎이 뜨겁게 붓거나 다친 뒤 체중을 못 싣거나 한쪽 다리가 부으면 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "neck": {
+      "condition_ko": "비특이적 경부통",
+      "condition_en": "Nonspecific neck pain",
+      "alias": [
+        "경부통",
+        "목 통증",
+        "Nonspecific neck pain"
+      ],
+      "symptoms_ko": [
+        "목이 뻐근함",
+        "고개 돌리기 힘듦"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "비특이적 경부통 3분 상태 확인",
+      "citation": {
+        "name": "비특이적 경부통 — 2025 독일 S3 임상진료지침",
+        "journal": "Dtsch Arztebl Int",
+        "year": "2025"
+      },
+      "bluf": "<strong>목이 뻐근하고 고개 돌리기 힘들다면</strong> 디스크보다 오래 같은 자세로 굳은 근육과 움직이지 않기(비특이적 경부통)가 크게 작용하는 경우가 많습니다. 오늘은 누워서 목 아래 수건 롤을 받치고 턱을 살짝 당겨 10초 유지×10회, 하루 두 번(통증 3 이하) 해 보세요. 사고 뒤 팔에 힘이 안 들어오거나 양손이 저리고 걸음이 이상하거나 열이 나면 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "tennis-elbow": {
+      "condition_ko": "외측 상과 건병증(테니스 엘보)",
+      "condition_en": "Lateral epicondylalgia",
+      "alias": [
+        "테니스 엘보",
+        "외측 상과염",
+        "Lateral epicondylalgia"
+      ],
+      "symptoms_ko": [
+        "팔꿈치 바깥쪽 통증",
+        "물건을 쥐거나 악수할 때 찌릿한 팔꿈치 통증"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "테니스 엘보 3분 상태 확인",
+      "citation": {
+        "name": "외측 상과 건병증 미국 스포츠·손 물리치료 학회 임상진료지침",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2022"
+      },
+      "bluf": "<strong>물건을 쥐거나 악수할 때 팔꿈치 바깥쪽이 찌릿하다면</strong> 손목을 펴는 힘줄이 팔꿈치 뼈에 붙는 자리의 과부하(외측 상과 건병증)와 관련이 깊습니다. 오늘은 전완을 식탁에 대고 0.5~1kg 아령을 든 채 손목을 3~4초에 천천히 내리는 동작을 10~15회×2세트, 격일(통증 3 이하)로 해 보세요. 부딪힌 뒤 붓고 팔이 안 펴지거나 손가락 펴는 힘이 빠지고 열감이 있으면 진찰을 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "tkr": {
+      "condition_ko": "슬관절 전치환술 후 재활",
+      "condition_en": "Total knee arthroplasty rehabilitation",
+      "alias": [
+        "무릎 인공관절 수술",
+        "무릎 인공관절 치환술",
+        "Total knee arthroplasty"
+      ],
+      "symptoms_ko": [
+        "수술 후 무릎 붓기와 통증",
+        "무릎이 덜 펴지고 허벅지 힘이 약함"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "무릎 인공관절 수술 후 5문항 자가 점검",
+      "citation": {
+        "name": "2026년 무릎 인공관절 수술 후 물리치료 지침 개정판",
+        "publisher": "미국 물리치료사협회(APTA)",
+        "year": "2026"
+      },
+      "bluf": "<strong>무릎 인공관절 수술 뒤 몇 주가 지나도 붓고 무릎이 덜 펴진다면</strong> 붓기 관리와 무릎 펴기·허벅지 근육 회복이 늦어지는 단계와 관련이 있습니다. 오늘은 수술한 병원의 안내를 우선으로 두고, 누워서 발끝을 몸 쪽으로 당겼다가 바깥으로 미는 동작을 5초씩 10회(깨어 있는 동안 한 시간에 한 번) 해 보세요. 수술 부위가 빨갛고 뜨거우며 고름·열이 나거나 한쪽 종아리만 붓고 아프면 운동을 멈추고 병원에 먼저 연락하세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "lumbar-discectomy": {
+      "condition_ko": "요추 추간판 제거술 후 재활",
+      "condition_en": "Lumbar discectomy rehabilitation",
+      "alias": [
+        "요추 디스크 수술",
+        "허리 디스크 수술",
+        "Lumbar discectomy"
+      ],
+      "symptoms_ko": [
+        "수술 후 허리 통증과 뻣뻣함",
+        "수술 후 다리 저림의 회복"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "허리 디스크 수술 후 5문항 자가 점검",
+      "citation": {
+        "name": "2025 한국형 허리 디스크(신경근병증) 진료지침 — 핵심질문 4-2",
+        "journal": "Neurospine",
+        "year": "2025"
+      },
+      "bluf": "<strong>허리 디스크 수술 뒤 허리가 불안하고 뻣뻣하다면</strong> 수술 부위가 안정되는 동안 허리·몸통 근육을 다시 쓰는 회복 단계와 관련이 있습니다. 오늘은 수술한 병원의 지시를 우선으로 두고, 무릎을 굽혀 누워 숨을 내쉬며 아랫배에 살짝 힘을 주는 동작을 5초 유지×10회, 하루 2회 해 보세요. 소변·대변 조절 변화, 안장 부위 감각 이상, 발목이 안 올라가고 발끝이 끌리면 병원에 먼저 연락하세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "plantar-fasciitis": {
+      "condition_ko": "족저근막염",
+      "condition_en": "Plantar fasciitis",
+      "alias": [
+        "족저 근막염",
+        "발바닥 뒤꿈치 통증",
+        "Plantar fasciitis"
+      ],
+      "symptoms_ko": [
+        "아침 첫발에 찌릿한 발바닥 뒤꿈치 통증",
+        "몇 걸음 걸으면 줄어드는 아침 통증"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "족저근막염 5문항 자가 점검",
+      "citation": {
+        "name": "족저 뒤꿈치 통증 · 족저근막염 임상진료지침 (2023 개정판)",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2023"
+      },
+      "bluf": "<strong>아침에 일어나 첫발을 디딜 때 발바닥 뒤꿈치가 찌릿하고 몇 걸음 걸으면 줄어든다면</strong> 족저근막에 부하가 쌓인 족저근막염과 관련이 깊습니다. 오늘은 일어나기 전 침대에서 수건으로 발바닥 앞부분을 몸 쪽으로 당겨 30초×3회 스트레칭해 보세요. 밤에 가만히 있어도 아프거나 저림·화끈거림, 양쪽 뒤꿈치 통증, ‘퍽’ 소리와 함께 찢어지는 통증이 있으면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "achilles": {
+      "condition_ko": "중간부 아킬레스 건병증",
+      "condition_en": "Mid-portion Achilles tendinopathy",
+      "alias": [
+        "아킬레스건염",
+        "아킬레스 건병증",
+        "Mid-portion Achilles tendinopathy"
+      ],
+      "symptoms_ko": [
+        "뒤꿈치뼈 위 2~6cm 통증",
+        "아침 첫발 뻣뻣함"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": "achilles",
+      "webapp_name": "아킬레스 힘줄 5문항 자가 점검",
+      "citation": {
+        "name": "아킬레스 힘줄 중간부 통증 · 뻣뻣함 · 근력 저하 — 임상진료지침 2024 개정판",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2024"
+      },
+      "bluf": "<strong>뒤꿈치뼈 위 2~6cm가 아프고 아침 첫발이 뻣뻣하다면</strong> 아킬레스건 중간부에 부하가 쌓인 상태(중간부 건병증)와 관련이 깊습니다. 완전히 쉬기보다 통증 0~3점 범위에서 점진적으로 부하를 주는 운동(예: 평지에서 3초 세며 뒤꿈치를 천천히 내리기)이 회복에 도움이 됩니다. ‘뚝’ 소리·발끝으로 서지 못함·붓고 열이 나면 운동을 멈추고 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "hamstring": {
+      "condition_ko": "햄스트링 좌상",
+      "condition_en": "Hamstring strain",
+      "alias": [
+        "햄스트링 부상",
+        "허벅지 뒤 근육 손상",
+        "Hamstring strain"
+      ],
+      "symptoms_ko": [
+        "허벅지 뒤 통증",
+        "무릎을 펴거나 앉았다 일어날 때 당기는 느낌"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "햄스트링 좌상 5문항 자가 점검",
+      "citation": {
+        "name": "햄스트링 좌상 — 임상진료지침 2022",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2022"
+      },
+      "bluf": "<strong>뛰거나 공을 차다 허벅지 뒤가 당기거나 찢어지는 느낌이 있었다면</strong> 허벅지 뒤 근육과 힘줄이 만나는 자리의 부분 손상(햄스트링 좌상)이 흔합니다. 오늘은 바닥에 누워 무릎을 천천히 펴는 동작을 통증이 오기 직전에서 멈추며 하루 2번, 3세트×12회 해 보세요. 다치던 순간 ‘뚝’ 소리와 함께 체중을 못 싣거나 멍·큰 부종, 다리 저림·힘이 빠짐이 있으면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "aclr": {
+      "condition_ko": "전방십자인대 재건술 후 재활",
+      "condition_en": "ACL reconstruction rehabilitation",
+      "alias": [
+        "전방십자인대 재건술",
+        "십자인대 수술",
+        "ACL reconstruction"
+      ],
+      "symptoms_ko": [
+        "수술 후 무릎 붓기",
+        "무릎이 끝까지 펴지지 않음"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "전방십자인대 재건술 5문항 자가 점검",
+      "citation": {
+        "name": "전방십자인대 재건술 후 재활 — 아스페타르 임상진료지침 2023",
+        "journal": "Br J Sports Med",
+        "year": "2023"
+      },
+      "bluf": "<strong>전방십자인대 재건술 뒤 무릎이 붓고 끝까지 펴지지 않는다면</strong> 이식건이 제 인대가 되기 전 붓기 관리와 무릎 펴기, 허벅지 힘 회복이 늦어지는 단계와 관련이 있습니다. 오늘은 등을 대고 누워 종아리 아래 수건을 받치고 무릎 뒤(오금)를 바닥 쪽으로 천천히 눌러 5초 버티기를 10회×3세트 해 보세요. 수술 부위가 빨갛고 뜨겁거나 무릎이 잠기고 힘이 빠지고 한쪽 종아리만 붓고 아프면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "cts": {
+      "condition_ko": "손목터널증후군",
+      "condition_en": "Carpal tunnel syndrome",
+      "alias": [
+        "수근관증후군",
+        "정중신경 압박",
+        "Carpal tunnel syndrome"
+      ],
+      "symptoms_ko": [
+        "밤에 엄지·검지·중지가 저려 깸",
+        "손을 털면 나아지는 손 저림"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "손목터널증후군 5문항 자가 점검",
+      "citation": {
+        "name": "손 통증과 감각 저하 — 손목터널증후군 임상진료지침 2026 개정판",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2026"
+      },
+      "bluf": "<strong>밤마다 엄지·검지·중지가 저려 깨고 손을 털면 나아진다면</strong> 손목 한가운데 좁은 터널에서 정중신경이 눌리는 손목터널증후군과 관련이 깊습니다. 오늘은 손목을 0°로 곧게 받쳐 재우는 밤 중립 부목을 끼고, 깨어 있을 때는 주먹 쥐기 5초→손가락 펴기 5초를 10회 해 보세요. 엄지 두덩이 꺼져 보이거나 새끼손가락까지 저리고 힘이 빠지면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "ankle-sprain": {
+      "condition_ko": "외측 발목 염좌·만성 발목 불안정성",
+      "condition_en": "Lateral ankle sprain",
+      "alias": [
+        "발목 염좌",
+        "만성 발목 불안정성",
+        "Lateral ankle sprain"
+      ],
+      "symptoms_ko": [
+        "발목을 삐끗한 뒤 오래가는 붓기",
+        "발목이 자꾸 꺾여 불안한 느낌"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "외측 발목 염좌 5문항 자가 점검",
+      "citation": {
+        "name": "발목 안정성과 움직임 협응 장애 — 외측 발목 인대 염좌 개정판 2021",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2021"
+      },
+      "bluf": "<strong>발목을 삐끗한 뒤 붓기가 오래가거나 자꾸 꺾여 불안하다면</strong> 발목 바깥쪽 인대와 비골근 기능이 떨어진 외측 발목 염좌·만성 발목 불안정성과 관련이 깊습니다. 오늘은 통증 3점 이하이고 붓기가 가라앉은 뒤 의자에 앉아 밴드로 발을 바깥쪽으로 미는 비골근 운동을 12~15회×3세트, 주 3회 해 보세요(급성기 2주 이내면 보호·부기 관리 먼저). 체중을 실을 수 없거나 뼈를 누르면 아프고 ‘뚝’ 소리가 났다면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "frozen-shoulder": {
+      "condition_ko": "유착성 관절낭염(동결견)",
+      "condition_en": "Adhesive capsulitis",
+      "alias": [
+        "오십견",
+        "동결견",
+        "Adhesive capsulitis"
+      ],
+      "symptoms_ko": [
+        "팔이 안 올라감",
+        "밤에 아픈 어깨"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "유착성 관절낭염 5문항 자가 점검",
+      "citation": {
+        "name": "어깨 통증과 움직임 제한 — 유착성 관절낭염 임상진료지침 2013",
+        "journal": "J Orthop Sports Phys Ther",
+        "year": "2013"
+      },
+      "bluf": "<strong>팔을 몸통에 붙인 채 바깥으로 돌리거나 위로 들기가 몇 달째 막히고 밤에 아프다면</strong> 어깨 관절낭이 두꺼워지고 오그라든 유착성 관절낭염(동결견)과 관련이 깊습니다. 오늘은 통증 3점 이하 범위에서 등을 대고 누워 양손으로 막대를 잡고 머리 위로 천천히 들어 올리는 누워서 막대 들기를 10회×2~3세트 해 보세요. 다친 뒤 팔을 전혀 들지 못하거나 붓고 열이 나고 원인 모르게 체중이 줄며 밤에 깰 만큼 아프면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    },
+    "patellar-tendinopathy": {
+      "condition_ko": "슬개건병증(점퍼스 니)",
+      "condition_en": "Patellar tendinopathy",
+      "alias": [
+        "점퍼스 니",
+        "슬개건염",
+        "Patellar tendinopathy"
+      ],
+      "symptoms_ko": [
+        "무릎뼈 아래 통증",
+        "점프·착지·계단에서 시큰한 무릎"
+      ],
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "en_slug": null,
+      "webapp_name": "슬개건병증 5문항 자가 점검",
+      "citation": {
+        "name": "전방 무릎 통증 — 슬개대퇴 통증과 슬개건병증 (네덜란드 다학제 임상진료지침 2025)",
+        "journal": "Knee Surg Sports Traumatol Arthrosc",
+        "year": "2025"
+      },
+      "bluf": "<strong>무릎뼈 바로 아래를 짚으면 아프고 점프·착지·계단에서 시큰하다면</strong> 슬개건 부착부에 부하가 쌓인 슬개건병증(점퍼스 니)과 관련이 깊습니다. 오늘은 통증 3점 이하 범위에서 3초 내려가고 3초 올라오는 천천히 앉았다 일어나기를 8~15회×3~4세트, 주 3회 해 보세요. 무릎이 붓거나 잠기고 빠지는 느낌, 붓고 열이 나며 가만히 있어도 심하게 아프면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다."
+    }
+  },
+  "guides": {
+    "wrist-check": {
+      "about_ko": "드퀘르벵 건초염",
+      "alias": [
+        "De Quervain tenosynovitis",
+        "엄지 쪽 손목 통증"
+      ],
+      "related_tool": "wrist-check",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "trigger-finger": {
+      "about_ko": "방아쇠수지",
+      "alias": [
+        "Trigger finger",
+        "협착성 건초염"
+      ],
+      "related_tool": "trigger-finger",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "pttd": {
+      "about_ko": "후경골근 건기능장애(PTTD)",
+      "alias": [
+        "Posterior tibial tendon dysfunction"
+      ],
+      "related_tool": "pttd",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "cnslbp": {
+      "about_ko": "비특이적 만성 요통",
+      "alias": [
+        "Nonspecific chronic low back pain"
+      ],
+      "related_tool": "cnslbp",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "rcrsp": {
+      "about_ko": "회전근개 어깨 통증",
+      "alias": [
+        "Rotator cuff related shoulder pain"
+      ],
+      "related_tool": "rcrsp",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "koa": {
+      "about_ko": "무릎 골관절염",
+      "alias": [
+        "Knee osteoarthritis"
+      ],
+      "related_tool": "koa",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "neck": {
+      "about_ko": "비특이적 경부통",
+      "alias": [
+        "Nonspecific neck pain"
+      ],
+      "related_tool": "neck",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "tkr": {
+      "about_ko": "슬관절 전치환술 후 재활",
+      "alias": [
+        "Total knee arthroplasty"
+      ],
+      "related_tool": "tkr",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    "tennis-elbow": {
+      "about_ko": "외측 상과 건병증(테니스 엘보)",
+      "alias": [
+        "Lateral epicondylalgia",
+        "Tennis elbow"
+      ],
+      "related_tool": "tennis-elbow",
+      "last_reviewed": "2026-12-17",
+      "date_modified": "2026-12-17"
+    }
+  },
+  "en": {
+    "achilles": {
+      "condition_en": "Mid-portion Achilles tendinopathy",
+      "alias": [
+        "Achilles tendinitis",
+        "Achilles tendon pain"
+      ],
+      "symptoms": [
+        "Pain 2–6 cm above the heel",
+        "Morning stiffness in the Achilles"
+      ],
+      "webapp_name": "Achilles Tendon 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "card_title": "Achilles tendon pain (mid-portion)",
+      "card_desc": "Stiff, aching Achilles 2–6 cm above your heel? Free 5-question self-check, red-flag screen, and one starter flat-ground 3-second heel drop.",
+      "gumroad_url": "https://gentleday.gumroad.com/l/achilles",
+      "gumroad_live": false
+    },
+    "pttd": {
+      "condition_en": "Posterior tibial tendon dysfunction (PTTD)",
+      "alias": [
+        "PTTD",
+        "Adult-acquired flatfoot deformity"
+      ],
+      "symptoms": [
+        "Inner ankle pain",
+        "Arch feeling flatter when standing"
+      ],
+      "webapp_name": "PTTD 5-Question Arch Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "card_title": "Inner ankle pain & arch check (PTTD)",
+      "card_desc": "Inner ankle aching or arch dropping when you stand? Free 5-question PTTD self-check, safety screen, and one gentle starter exercise.",
+      "gumroad_url": "https://gentleday.gumroad.com/l/pttd",
+      "gumroad_live": false
+    },
+    "cnslbp": {
+      "condition_en": "Chronic nonspecific low back pain",
+      "alias": [
+        "Persistent low back pain",
+        "Chronic LBP"
+      ],
+      "symptoms": [
+        "Low back pain lasting past 3 months",
+        "Pain without a specific cause on imaging"
+      ],
+      "webapp_name": "Low Back Pain 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "card_title": "Low back pain self-check (3 months+)",
+      "card_desc": "Low back pain lasting past 3 months? Screen red flags, organize your symptoms, and try one gentle starter move (glute bridge).",
+      "gumroad_url": "https://gentleday.gumroad.com/l/cnslbp",
+      "gumroad_live": false
+    },
+    "trigger-finger": {
+      "condition_en": "Trigger finger",
+      "alias": [
+        "Stenosing tenosynovitis",
+        "Trigger digit"
+      ],
+      "symptoms": [
+        "Finger stuck bent or clicking when waking up",
+        "Catching at the base of the palm"
+      ],
+      "webapp_name": "Trigger Finger 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "card_title": "Trigger finger self-check",
+      "card_desc": "Finger stuck bent or clicking when you wake up? Screen 6 red flags, take a 5-question check, and try one gentle morning starter exercise.",
+      "gumroad_url": "https://gentleday.gumroad.com/l/trigger-finger",
+      "gumroad_live": false
+    },
+    "wrist-check": {
+      "condition_en": "De Quervain tenosynovitis",
+      "alias": [
+        "Thumb-side wrist pain",
+        "De Quervain's tenosynovitis"
+      ],
+      "symptoms": [
+        "Sharp pinch below the thumb",
+        "Pain when lifting a baby or scrolling"
+      ],
+      "webapp_name": "Thumb-Side Wrist 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-22",
+      "card_title": "Thumb-side wrist pain self-check",
+      "card_desc": "Sharp pinch below your thumb when you lift your baby or scroll? Free 3-minute self-check, red-flag screen, and one gentle starter hold.",
+      "gumroad_url": "https://gentleday.gumroad.com/l/wrist-check",
+      "gumroad_live": false
+    }
+  },
+  "pages": {
+    "about": {
+      "type": "AboutPage",
+      "date_modified": "2026-12-17"
+    },
+    "privacy": {
+      "type": "WebPage",
+      "date_modified": "2026-12-22"
+    },
+    "disclaimer": {
+      "type": "WebPage",
+      "date_modified": "2026-12-17"
+    },
+    "contact": {
+      "type": "ContactPage",
+      "date_modified": "2026-12-17"
+    },
+    "directory": {
+      "type": "WebPage",
+      "date_modified": "2026-12-21"
+    },
+    "guides": {
+      "type": "CollectionPage",
+      "date_modified": "2026-12-17"
+    }
+  }
+}

@@ -510,6 +510,20 @@
     .hidden { display: none !important; }
     .muted { color: var(--ink-muted); font-size: 14px; }
   </style>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<link rel="alternate" hreflang="ko-KR" href="https://bodychecknote.com/pttd/" />
+<link rel="alternate" hreflang="en-US" href="https://bodychecknote.com/en/pttd/" />
+<link rel="alternate" hreflang="x-default" href="https://bodychecknote.com/pttd/" />
+<meta property="og:url" content="https://bodychecknote.com/en/pttd/" />
+<style id="geo-gumroad-flag">
+/* GEO: Gumroad 상품 미발행(HTTP 404) 동안 깨진 CTA를 숨긴다(삭제 아님).
+   상품 발행 시 data/geo-meta.json 의 en.<slug>.gumroad_live=true 로 바꾸고 build_geo.py 재실행 → data-geo-gumroad-cta="live" */
+[data-geo-gumroad-cta="hidden"]{display:none !important}
+/* CTA 상자만 남아 빈 박스가 되지 않도록, CTA가 숨겨진 2칸 상자는 1칸으로 */
+.offer-box:has(> .offer-cta[data-geo-gumroad-cta="hidden"]){grid-template-columns:1fr}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/en/pttd/#webpage", "url": "https://bodychecknote.com/en/pttd/", "name": "Inner Ankle Pain & Arch Check | 3-Minute PTTD Self-Check — Gentle Day", "description": "Inner ankle aching or arch feeling flatter when you stand? Use this free 3-minute educational self-check for posterior tibial tendon dysfunction (PTTD) to screen red flags, organize symptoms, and try one gentle starter exercise.", "inLanguage": "en-US", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "Posterior tibial tendon dysfunction (PTTD)", "alternateName": ["PTTD", "Adult-acquired flatfoot deformity"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "Inner ankle pain"}, {"@type": "MedicalSignOrSymptom", "name": "Arch feeling flatter when standing"}]}, "mainEntity": {"@type": "WebApplication", "name": "PTTD 5-Question Arch Self-Check", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/#organization"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22"}</script>
+<!-- geo:end -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -694,7 +708,7 @@
           <li>One-page clinic memo sheet &amp; full cited research references</li>
         </ul>
         <div class="btn-row" style="margin-top:8px;">
-          <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/pttd" target="_blank" rel="noopener noreferrer">Full 12-week guide &mdash; $5 PDF</a>
+          <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/pttd" target="_blank" rel="noopener noreferrer" data-geo-gumroad-cta="hidden">Full 12-week guide &mdash; $5 PDF</a>
         </div>
       </div>
     </section>

@@ -624,6 +624,20 @@ details.faq-item p {
   }
 }
 </style>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<link rel="alternate" hreflang="ko-KR" href="https://bodychecknote.com/cnslbp/" />
+<link rel="alternate" hreflang="en-US" href="https://bodychecknote.com/en/cnslbp/" />
+<link rel="alternate" hreflang="x-default" href="https://bodychecknote.com/cnslbp/" />
+<meta property="og:url" content="https://bodychecknote.com/en/cnslbp/" />
+<style id="geo-gumroad-flag">
+/* GEO: Gumroad 상품 미발행(HTTP 404) 동안 깨진 CTA를 숨긴다(삭제 아님).
+   상품 발행 시 data/geo-meta.json 의 en.<slug>.gumroad_live=true 로 바꾸고 build_geo.py 재실행 → data-geo-gumroad-cta="live" */
+[data-geo-gumroad-cta="hidden"]{display:none !important}
+/* CTA 상자만 남아 빈 박스가 되지 않도록, CTA가 숨겨진 2칸 상자는 1칸으로 */
+.offer-box:has(> .offer-cta[data-geo-gumroad-cta="hidden"]){grid-template-columns:1fr}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/en/cnslbp/#webpage", "url": "https://bodychecknote.com/en/cnslbp/", "name": "Low Back Pain Self-Check (3 Minutes) | Gentle Day", "description": "Persistent low back pain rarely improves with total rest. Use this free 3-minute educational self-check to screen red flags, organize your symptoms, and try one gentle starter exercise reviewed by a licensed physical therapist.", "inLanguage": "en-US", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "Chronic nonspecific low back pain", "alternateName": ["Persistent low back pain", "Chronic LBP"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "Low back pain lasting past 3 months"}, {"@type": "MedicalSignOrSymptom", "name": "Pain without a specific cause on imaging"}]}, "mainEntity": {"@type": "WebApplication", "name": "Low Back Pain 5-Question Self-Check", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/#organization"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22"}</script>
+<!-- geo:end -->
 </head>
 <body>
 <header class="topbar">
@@ -788,9 +802,9 @@ details.faq-item p {
             <li>Clinic visit memo sheet, Q&amp;A, and full clinical reference list</li>
           </ul>
         </div>
-        <div class="offer-cta">
-          <p class="offer-meta">Instant digital PDF · Printable · Personal use</p>
-          <a class="btn btn-primary" style="width:100%;" href="https://gentleday.gumroad.com/l/cnslbp" target="_blank" rel="noopener noreferrer">Get the full 12-week guide</a>
+        <div class="offer-cta" data-geo-gumroad-cta="hidden">
+          <p class="offer-meta" data-geo-gumroad-cta="hidden">Instant digital PDF · Printable · Personal use</p>
+          <a class="btn btn-primary" style="width:100%;" href="https://gentleday.gumroad.com/l/cnslbp" target="_blank" rel="noopener noreferrer" data-geo-gumroad-cta="hidden">Get the full 12-week guide</a>
         </div>
       </div>
     </div>

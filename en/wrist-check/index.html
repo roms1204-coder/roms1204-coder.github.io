@@ -125,6 +125,20 @@ h1{font-size:40px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
 </style>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<link rel="alternate" hreflang="ko-KR" href="https://bodychecknote.com/wrist-check/" />
+<link rel="alternate" hreflang="en-US" href="https://bodychecknote.com/en/wrist-check/" />
+<link rel="alternate" hreflang="x-default" href="https://bodychecknote.com/wrist-check/" />
+<meta property="og:url" content="https://bodychecknote.com/en/wrist-check/" />
+<style id="geo-gumroad-flag">
+/* GEO: Gumroad 상품 미발행(HTTP 404) 동안 깨진 CTA를 숨긴다(삭제 아님).
+   상품 발행 시 data/geo-meta.json 의 en.<slug>.gumroad_live=true 로 바꾸고 build_geo.py 재실행 → data-geo-gumroad-cta="live" */
+[data-geo-gumroad-cta="hidden"]{display:none !important}
+/* CTA 상자만 남아 빈 박스가 되지 않도록, CTA가 숨겨진 2칸 상자는 1칸으로 */
+.offer-box:has(> .offer-cta[data-geo-gumroad-cta="hidden"]){grid-template-columns:1fr}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/en/wrist-check/#webpage", "url": "https://bodychecknote.com/en/wrist-check/", "name": "Thumb-Side Wrist Pain 3-Minute Self-Check | Gentle Day", "description": "Check thumb-side wrist pain in 3 minutes with a PT-reviewed self-check. Screen red flags, learn what to calm first, and try one gentle starter hold. Educational only.", "inLanguage": "en-US", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "De Quervain tenosynovitis", "alternateName": ["Thumb-side wrist pain", "De Quervain's tenosynovitis"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "Sharp pinch below the thumb"}, {"@type": "MedicalSignOrSymptom", "name": "Pain when lifting a baby or scrolling"}]}, "mainEntity": {"@type": "WebApplication", "name": "Thumb-Side Wrist 5-Question Self-Check", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/#organization"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22"}</script>
+<!-- geo:end -->
 </head>
 <body>
 <header>
@@ -315,8 +329,8 @@ h1{font-size:40px}
       <p class="section-label">Complete Digital Patient Guide</p>
       <h2 id="offer-heading">Want the full 12-week roadmap?</h2>
       <p>This free page only shares one starter hold and safety screening. The Gentle Day PDF guide covers all 4 progressive exercises (isometric, eccentric band lowering, grip control, and functional carry), thumb spica splint fitting specs, Day 1 &amp; Day 3 habit swaps, a printable 12-week morning pain log, clinic visit scripts, and formatted clinical references.</p>
-      <a class="btn offer-btn" href="https://gentleday.gumroad.com/l/wrist-check" target="_blank" rel="noopener noreferrer">Full 12-week guide ($5 PDF)</a>
-      <p class="offer-meta">Instant PDF download on Gumroad · Educational self-care guide · No ads or upsells</p>
+      <a class="btn offer-btn" href="https://gentleday.gumroad.com/l/wrist-check" target="_blank" rel="noopener noreferrer" data-geo-gumroad-cta="hidden">Full 12-week guide ($5 PDF)</a>
+      <p class="offer-meta" data-geo-gumroad-cta="hidden">Instant PDF download on Gumroad · Educational self-care guide · No ads or upsells</p>
     </div>
   </section>
 

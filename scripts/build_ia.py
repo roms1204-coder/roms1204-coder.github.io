@@ -576,8 +576,15 @@ def main():
     changed = []
 
     # 1) /directory/index.html
+    #    build_geo.py가 주입한 <!-- geo:start -->…<!-- geo:end --> 블록은 템플릿에 없으므로,
+    #    기존 파일에 있으면 그대로 보존해 재생성 시 GEO 블록이 사라지지 않게 한다.
     dpath = site / "directory" / "index.html"
     dhtml = build_directory(items, date)
+    if dpath.exists():
+        _prev = dpath.read_text(encoding="utf-8")
+        _gm = re.search(r"<!-- geo:start.*?<!-- geo:end -->", _prev, re.S)
+        if _gm and "<!-- geo:start" not in dhtml:
+            dhtml = dhtml.replace("</head>", _gm.group(0) + "\n</head>", 1)
     if not dpath.exists() or dpath.read_text(encoding="utf-8") != dhtml:
         changed.append("directory/index.html")
         if not args.check:

@@ -115,6 +115,20 @@ svg.diagram{display:block;align-self:stretch;height:auto}
   .ev-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 </style>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<link rel="alternate" hreflang="ko-KR" href="https://bodychecknote.com/trigger-finger/" />
+<link rel="alternate" hreflang="en-US" href="https://bodychecknote.com/en/trigger-finger/" />
+<link rel="alternate" hreflang="x-default" href="https://bodychecknote.com/trigger-finger/" />
+<meta property="og:url" content="https://bodychecknote.com/en/trigger-finger/" />
+<style id="geo-gumroad-flag">
+/* GEO: Gumroad 상품 미발행(HTTP 404) 동안 깨진 CTA를 숨긴다(삭제 아님).
+   상품 발행 시 data/geo-meta.json 의 en.<slug>.gumroad_live=true 로 바꾸고 build_geo.py 재실행 → data-geo-gumroad-cta="live" */
+[data-geo-gumroad-cta="hidden"]{display:none !important}
+/* CTA 상자만 남아 빈 박스가 되지 않도록, CTA가 숨겨진 2칸 상자는 1칸으로 */
+.offer-box:has(> .offer-cta[data-geo-gumroad-cta="hidden"]){grid-template-columns:1fr}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/en/trigger-finger/#webpage", "url": "https://bodychecknote.com/en/trigger-finger/", "name": "Trigger Finger 3-Minute Self-Check | Morning Stiffness & Clicking", "description": "Finger clicking at the base of your palm or stiff when you wake up? Screen 6 safety red flags, take a 5-question educational self-check, and try one gentle morning starter exercise from Gentle Day.", "inLanguage": "en-US", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "Trigger finger", "alternateName": ["Stenosing tenosynovitis", "Trigger digit"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "Finger stuck bent or clicking when waking up"}, {"@type": "MedicalSignOrSymptom", "name": "Catching at the base of the palm"}]}, "mainEntity": {"@type": "WebApplication", "name": "Trigger Finger 5-Question Self-Check", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/#organization"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22"}</script>
+<!-- geo:end -->
 </head>
 <body>
 <header class="topbar">
@@ -275,7 +289,7 @@ svg.diagram{display:block;align-self:stretch;height:auto}
           <li>6-week progression roadmap plus 14-day &amp; biweekly morning logs</li>
           <li>Printable clinic visit memo sheet and formatted clinical reference list</li>
         </ul>
-        <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/trigger-finger" rel="noopener noreferrer">Get the full 6-week guide ($5 PDF)</a>
+        <a class="btn btn-primary" href="https://gentleday.gumroad.com/l/trigger-finger" rel="noopener noreferrer" data-geo-gumroad-cta="hidden">Get the full 6-week guide ($5 PDF)</a>
       </div>
 
       <div class="quiz-controls" style="margin-top:20px">
