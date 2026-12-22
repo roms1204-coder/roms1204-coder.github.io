@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T21:46:41+09:00",
+  "updated_at": "2026-12-23T07:35:11+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -830,18 +830,22 @@
         "Neurogenic Claudication"
       ],
       "part": "신경",
-      "status": "rnd_pending",
+      "status": "live",
       "web_url": "https://bodychecknote.com/lss/",
       "groble_url": "https://www.groble.im/products/axTGpJ",
       "youtube_url": null,
       "tiktok_url": null,
       "coupang_links": [
         {
+          "name": "냉온 겸용 찜질팩 (허리·허벅지 대형)",
+          "url": "https://link.coupang.com/a/jHydb1ttEy"
+        },
+        {
           "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
-      "updated_at": "2026-12-22"
+      "updated_at": "2026-12-23"
     }
   ]
 }
