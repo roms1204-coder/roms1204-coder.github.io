@@ -114,6 +114,24 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .hero {
   padding: 52px 0 38px;
 }
+.hero-grid {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+@media (min-width: 860px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.25fr) minmax(260px, 0.75fr); }
+}
+.hero-figure {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 16px 14px;
+  box-shadow: var(--shadow);
+}
+.hero-figure img { display: block; width: 100%; max-width: 320px; height: auto; margin: 0 auto; border-radius: 10px; }
+.hero-figure figcaption { margin-top: 10px; font-size: 0.86rem; line-height: 1.5; color: var(--muted); text-align: center; }
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -459,10 +477,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   border-radius: 14px;
   padding: 16px;
 }
-.svg-frame svg {
+.svg-frame img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  border-radius: 10px;
 }
 .rx-row {
   display: grid;
@@ -615,19 +635,25 @@ details.faq-item p {
 
 <main id="top">
   <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Free 3-Minute Self-Check · Licensed PT Reviewed</div>
-      <h1>When low back pain lasts past 3 months, resting it all day backfires.</h1>
-      <p class="hero-lead">Persistent, non-specific low back pain is often a sensitized alarm system—not ongoing tissue damage. Answer 5 quick questions to screen for warning signs, map your next step, and try one gentle starter exercise today.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#safety-screen">Start the 3-minute check</a>
-        <a class="btn btn-secondary" href="#evidence">How this guide works</a>
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Free 3-Minute Self-Check · Licensed PT Reviewed</div>
+        <h1>When low back pain lasts past 3 months, resting it all day backfires.</h1>
+        <p class="hero-lead">Persistent, non-specific low back pain is often a sensitized alarm system—not ongoing tissue damage. Answer 5 quick questions to screen for warning signs, map your next step, and try one gentle starter exercise today.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#safety-screen">Start the 3-minute check</a>
+          <a class="btn btn-secondary" href="#evidence">How this guide works</a>
+        </div>
+        <div class="trust-strip" aria-label="Quality and privacy standards">
+          <span class="trust-item">Aligned with current US physical therapy guidelines</span>
+          <span class="trust-item">Reviewed by a licensed PT</span>
+          <span class="trust-item">Private: answers stay on your device</span>
+        </div>
       </div>
-      <div class="trust-strip" aria-label="Quality and privacy standards">
-        <span class="trust-item">Aligned with current US physical therapy guidelines</span>
-        <span class="trust-item">Reviewed by a licensed PT</span>
-        <span class="trust-item">Private: answers stay on your device</span>
-      </div>
+      <figure class="hero-figure">
+        <img src="../../cnslbp/figs/corset.png" alt="Back-view anatomical illustration of the lumbar spine and pelvis, with the deep trunk muscles wrapping around the spine like a corset" width="438" height="438" fetchpriority="high" style="max-width:100%;height:auto;">
+        <figcaption>Deep trunk muscles wrap the spine like a natural corset—and graded movement helps wake them back up.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -732,23 +758,7 @@ details.faq-item p {
         <p>Rather than arching your low back upward, drive smoothly through your heels so your hips lift in one steady line. Deep trunk muscles help support your spine like a natural corset, and graded movement helps wake them back up.</p>
         <div class="exercise-layout">
           <div class="svg-frame">
-            <svg viewBox="0 0 420 220" role="img" aria-labelledby="bridge-svg-title bridge-svg-desc">
-              <title id="bridge-svg-title">Glute bridge alignment diagram</title>
-              <desc id="bridge-svg-desc">Side-view illustration showing a person lying on an exercise mat with knees bent and hips lifted in a straight line from shoulders to knees, driving through the heels without arching the low back.</desc>
-              <rect x="12" y="180" width="396" height="14" rx="7" fill="#e6dfd3"/>
-              <line x1="84" y1="132" x2="266" y2="86" stroke="#2b5d56" stroke-width="2" stroke-dasharray="5 5" opacity="0.65"/>
-              <circle cx="66" cy="158" r="16" fill="#d9e4e1" stroke="#2b5d56" stroke-width="2.5"/>
-              <path d="M80 162 C98 156, 130 140, 178 118 C196 110, 212 104, 224 102 L268 88 C279 85, 287 90, 290 100 L310 174 L288 176 L266 114 L222 126 C188 138, 136 164, 92 174 Z" fill="#c8dcd7" stroke="#2b5d56" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M175 119 C190 112, 206 106, 222 102 L226 124 C208 129, 192 135, 179 141 Z" fill="#2b5d56" opacity="0.22"/>
-              <path d="M286 174 L334 174 C338 174, 340 180, 332 180 L286 180 Z" fill="#2b5d56"/>
-              <path d="M98 172 L205 172" stroke="#2b5d56" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
-              <path d="M205 90 L205 56" stroke="#2b5d56" stroke-width="2.5" stroke-linecap="round"/>
-              <path d="M198 63 L205 54 L212 63" fill="none" stroke="#2b5d56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <text x="205" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#2b5d56" font-family="Arial, sans-serif">Drive hips up smoothly</text>
-              <text x="166" y="92" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Neutral line: shoulders to knees</text>
-              <text x="316" y="208" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Push through heels</text>
-              <text x="82" y="208" text-anchor="middle" font-size="10.5" fill="#52605c" font-family="Arial, sans-serif">Head &amp; ribs stay relaxed</text>
-            </svg>
+            <img src="../../cnslbp/figs/bridge.png" alt="Side-view illustration of a person lying on their back with knees bent, lifting the hips into a straight line from shoulders to knees and pushing through the heels, with the glutes highlighted" width="460" height="404" loading="lazy" style="max-width:100%;height:auto;">
           </div>
           <div>
             <div class="rx-row" aria-label="Starting exercise prescription">

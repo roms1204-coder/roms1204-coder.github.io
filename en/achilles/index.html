@@ -166,10 +166,12 @@
       border-radius: var(--radius-sm);
       padding: 12px;
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
     }
-    .diagram-box svg { width: 100%; max-width: 210px; height: auto; display: block; }
+    .diagram-box img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; }
+    .fig-caption { margin: 8px 0 0; font-size: 0.8rem; line-height: 1.45; color: var(--ink-muted); text-align: center; }
     .zone-legend {
       list-style: none;
       padding: 0;
@@ -502,23 +504,8 @@
         </div>
         <div class="hero-visual">
           <div class="diagram-box">
-            <svg viewBox="0 0 220 220" role="img" aria-labelledby="anat-title anat-desc">
-              <title id="anat-title">Mid-portion Achilles tendon location</title>
-              <desc id="anat-desc">Editorial side profile of a lower leg and heel highlighting the mid-portion zone 2 to 6 cm above the heel bone and the lower attachment zone.</desc>
-              <path d="M92 22 C88 60, 84 96, 86 128 C88 148, 84 166, 74 176 C66 184, 70 198, 88 200 C118 202, 166 202, 184 196 C192 193, 190 182, 178 179 C158 174, 134 166, 124 146 C118 134, 118 110, 122 86 C128 58, 126 36, 120 22" fill="#EFE5D8" stroke="#1D2B36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M93 34 C93 66, 93 96, 95 128 C96 146, 94 166, 88 182" fill="none" stroke="#7F8C94" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
-              <rect x="84" y="110" width="20" height="42" rx="10" fill="#B85A3A" opacity="0.24" stroke="#B85A3A" stroke-width="2"/>
-              <circle cx="91" cy="175" r="8" fill="#8A5A12" opacity="0.24" stroke="#8A5A12" stroke-width="1.8"/>
-              <line x1="78" y1="110" x2="56" y2="110" stroke="#B85A3A" stroke-width="1.4"/>
-              <line x1="78" y1="152" x2="56" y2="152" stroke="#B85A3A" stroke-width="1.4"/>
-              <line x1="62" y1="110" x2="62" y2="152" stroke="#B85A3A" stroke-width="1.6"/>
-              <text x="12" y="128" font-size="10.5" font-weight="700" fill="#B85A3A" font-family="sans-serif">2–6 cm</text>
-              <text x="12" y="141" font-size="9.5" fill="#52606B" font-family="sans-serif">(1–2.5 in)</text>
-              <line x1="98" y1="175" x2="134" y2="175" stroke="#8A5A12" stroke-width="1.2" stroke-dasharray="3 2"/>
-              <text x="138" y="178" font-size="9.5" font-weight="600" fill="#8A5A12" font-family="sans-serif">Attachment</text>
-              <text x="142" y="100" font-size="9.5" fill="#52606B" font-family="sans-serif">Calf</text>
-              <text x="142" y="112" font-size="9.5" fill="#52606B" font-family="sans-serif">muscle</text>
-            </svg>
+            <img src="../../achilles/assets/achilles-anatomy.png" alt="Side-view anatomical illustration of the calf muscles and the Achilles tendon, with the mid-portion 2–6 cm above the heel bone highlighted in orange" width="232" height="446" fetchpriority="high" style="max-width:100%;height:auto;">
+            <p class="fig-caption">Orange marks the mid-portion of the tendon, 2–6 cm (about 1–2.5 in) above the heel bone.</p>
           </div>
           <div>
             <h3>Where it hurts matters</h3>
@@ -619,20 +606,8 @@
           </div>
           <div class="exercise-layout">
             <div class="diagram-box">
-              <svg viewBox="0 0 220 200" role="img" aria-labelledby="ex-svg-title ex-svg-desc">
-                <title id="ex-svg-title">Flat-ground 3-second eccentric heel drop</title>
-                <desc id="ex-svg-desc">Illustration of lifting up on both feet beside a wall and lowering slowly on the sore leg over 3 seconds to flat ground.</desc>
-                <line x1="16" y1="172" x2="204" y2="172" stroke="#1D2B36" stroke-width="2"/>
-                <line x1="178" y1="24" x2="178" y2="172" stroke="#9AA6AE" stroke-width="3"/>
-                <path d="M62 42 L68 118 L70 144 C70 154, 78 164, 96 168 L124 168 C130 168, 130 159, 122 157 L96 153 C88 150, 84 138, 84 120 L84 42" fill="#EFE5D8" stroke="#1D2B36" stroke-width="2" stroke-linejoin="round"/>
-                <path d="M104 42 L112 114 L120 138 C122 146, 132 158, 150 166 L160 166 C166 166, 166 158, 158 155 L140 146 C132 140, 128 122, 124 102 L120 42" fill="#DDE6E3" stroke="#2F6655" stroke-width="1.8" stroke-linejoin="round" opacity="0.85"/>
-                <path d="M48 114 L48 154" stroke="#B85A3A" stroke-width="2.6" stroke-linecap="round"/>
-                <polyline points="41,146 48,156 55,146" fill="none" stroke="#B85A3A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <text x="18" y="130" font-size="11" font-weight="700" fill="#B85A3A" font-family="sans-serif">3 sec</text>
-                <text x="18" y="143" font-size="9.5" fill="#52606B" font-family="sans-serif">lower</text>
-                <text x="18" y="28" font-size="10" font-weight="700" fill="#1D2B36" font-family="sans-serif">1. Rise on 2 feet</text>
-                <text x="18" y="42" font-size="10" fill="#2F6655" font-family="sans-serif">2. Lower on 1 foot</text>
-              </svg>
+              <img src="../../achilles/assets/flat-drop.png" alt="Side-view illustration of a person standing on flat ground with one hand on a wall, one heel lifted on tiptoe with a curved arrow pointing down to the floor, showing the slow lowering phase of a heel drop" width="485" height="542" loading="lazy" style="max-width:100%;height:auto;">
+              <p class="fig-caption">Shown: the lowering phase (knee straight). Rise on both feet, then lower on the sore foot alone for 3 seconds.</p>
             </div>
             <div>
               <p style="margin:0 0 8px;font-size:0.95rem;"><strong>Optional warm-up:</strong> Light wall calf stretch, 30 seconds &times; 2 reps (gentle tension only, never bounce).</p>
