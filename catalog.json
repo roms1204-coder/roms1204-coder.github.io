@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T07:35:11+09:00",
+  "updated_at": "2026-12-23T10:33:36+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 27,
+  "count": 28,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -843,6 +843,36 @@
         {
           "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
           "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-hip-oa",
+      "slug": "hip-oa",
+      "title_ko": "고관절 골관절염(Hip OA · 사타구니 통증)",
+      "aliases": [
+        "고관절 골관절염",
+        "고관절염",
+        "사타구니 통증",
+        "Hip Osteoarthritis",
+        "Hip OA",
+        "coxarthrosis"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/hip-oa/",
+      "groble_url": "https://www.groble.im/products/VAQmLk",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        },
+        {
+          "name": "지팡이 (보행 보조)",
+          "url": "https://link.coupang.com/a/jHJYZyylki"
         }
       ],
       "updated_at": "2026-12-23"
