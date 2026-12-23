@@ -540,6 +540,12 @@
 .geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/trigger-finger/#webpage", "url": "https://bodychecknote.com/trigger-finger/", "name": "손가락이 딸깍, 아침에 굽은 채 굳는다면 | 방아쇠수지 3분 자가체크", "description": "병뚜껑을 돌릴 때, 아침에 손가락이 굽은 채 굳을 때. 5개 질문으로 걸리는 자리와 적신호를 정리하고, 지금 단계에서 해도 되는 부목·보호와 피해야 할 동작을 확인하세요. 현직 물리치료사가 임상 논문을 바탕으로 만든 무료 교육용 자가체크입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "방아쇠수지(협착성 건초염)", "alternateName": ["방아쇠 수지", "방아쇠 손가락", "Trigger finger"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "손가락을 펼 때 손바닥 뿌리에서 딸깍 걸림"}, {"@type": "MedicalSignOrSymptom", "name": "아침에 손가락이 굽은 채 굳음"}]}, "mainEntity": {"@type": "WebApplication", "name": "방아쇠수지 3분 자가체크", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22", "citation": [{"@type": "CreativeWork", "name": "치료법 비교 메타분석 — 방아쇠수지(무작위 연구 16편·1,185명)", "isPartOf": {"@type": "Periodical", "name": "Clin Rehabil"}, "datePublished": "2020"}]}</script>
 <!-- geo:end -->
@@ -1058,13 +1064,28 @@
       <h2 class="dg-title" id="deep-guide-title">방아쇠수지 — 원인·해부 구조·감별·생활 주의</h2>
       <p class="dg-intro">손가락을 펼 때 뿌리에서 딸깍 걸리거나 아침에 굽은 채 굳는 증상은 <b>힘줄과 그 힘줄을 잡아 주는 고리(활차)</b> 사이의 문제인 경우가 많습니다. 언제 병원을 가야 하는지, 집에서 무엇을 조심해야 하는지 함께 정리했습니다.</p>
       <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>손가락을 굽히는 힘줄은 손바닥을 지나 손가락으로 들어가는데, 손가락 뿌리에서 빠져나올 때 A1 활차라는 단단한 고리를 지납니다. 손가락 끝에 힘을 모아 쥐고 비트는 동작이 반복되면 힘줄과 활차 사이에 마찰이 생기고, 힘줄이 붓거나 활차가 두꺼워져 통과가 좁아집니다. 병뚜껑 돌리기, 프라이팬 손잡이 쥐기, 가위질, 오래 스마트폰 들기가 흔한 계기입니다. 아침에 가장 심하고 몇 번 움직이면 나아지는 이유는 밤새 움직이지 않아 부기가 늘고 힘줄이 굳어 있다가 움직이며 마찰이 풀리기 때문입니다. 당뇨·갑상선 질환·투석 치료가 있으면 더 잘 생기고 오래갑니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <p class="dg-p">손가락을 굽히는 힘줄은 손바닥을 지나 손가락으로 들어가는데, 이 힘줄이 손가락 뿌리에서 빠져나올 때 <b>A1 활차</b>라는 단단한 고리를 지납니다. 반복적으로 손가락 끝에 힘을 모아 쥐고 비트는 동작이 쌓이면 힘줄과 활차 사이에 마찰이 생기고, 힘줄이 붓거나 활차가 두꺼워져 통과가 좁아집니다.</p>
       <p class="dg-p">병뚜껑 돌리기, 프라이팬 손잡이 쥐기, 가위질, 오래 스마트폰 들기처럼 손가락 뿌리에 부하가 집중되는 일이 흔한 계기입니다. 아침에 가장 심하고 몇 번 움직이면 나아지는 이유는, 밤새 움직이지 않아 부기가 늘고 힘줄이 굳어 있다가 움직이면서 마찰이 풀리기 때문입니다.</p>
       <p class="dg-p">당뇨, 갑상선 질환, 투석 치료를 받는 경우에는 같은 동작에도 방아쇠수지가 더 잘 생기고 오래갑니다. 이 경우에는 손가락만 보지 말고 동반 질환 관리도 함께 챙겨야 합니다.</p>
       <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>손바닥 뼈와 손가락뼈를 잇는 자리에는 힘줄이 튀어나오지 않도록 잡아 주는 활차가 여러 개 있습니다. 손가락 뿌리의 A1 활차는 힘줄이 가장 크게 방향을 바꾸는 지점이라 부하가 집중되기 쉽습니다. 손가락을 펴는 힘줄과 굽히는 힘줄이 손가락 양쪽을 따라 지나며, 굽히는 힘줄이 A1 활차를 지나면서 좁아진 통로에 걸리면 손가락을 펴는 순간 ‘딸깍’ 소리나 튕김, 걸림이 생깁니다. 아주 심해지면 다른 손으로 펴 줘야 할 만큼 걸릴 수도 있습니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <p class="dg-p">손바닥 뼈와 손가락뼈를 잇는 자리에는 힘줄이 튀어나오지 않도록 잡아 주는 <b>활차</b>가 여러 개 있습니다. 손가락 뿌리의 A1 활차는 힘줄이 가장 크게 방향을 바꾸는 지점이라 부하가 집중되기 쉽습니다.</p>
       <p class="dg-p">손가락을 펴는 힘줄과 굽히는 힘줄이 손가락 양쪽을 따라 지나며, 굽히는 힘줄이 A1 활차를 지나면서 좁아진 통로에 걸리면 손가락을 펴는 순간 ‘딸깍’ 소리나 튕김, 걸림이 생깁니다. 아주 심해지면 다른 손으로 펴 줘야 할 만큼 걸릴 수도 있습니다.</p>
       <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>드퀘르벵 건초염은 손목 엄지 쪽 볼록한 뼈 주변 통증이 중심이고, 손목을 새끼손가락 쪽으로 꺾을 때 아픕니다. 손가락 관절염은 손가락 마디가 붓고 뻣뻣하며 아침에 굳는 시간이 깁니다. 손목터널증후군은 엄지·검지·중지·약지 절반의 저림이 밤에 심해지고 손을 털면 나아집니다. 듀피트렌 구축은 손바닥에 단단한 결절이 생기고 딸깍 소리 없이 서서히 굳습니다. 손바닥이 붓고 빨개지고 뜨거우며 열이 나는 감염성 건초염은 즉시 진료가 먼저입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <ul class="dg-diff">
         <li><b>드퀘르벵 건초염</b> — 엄지 쪽 손목 볼록한 뼈 주변의 통증으로, 손목을 새끼손가락 쪽으로 꺾을 때 아픕니다. 손가락 뿌리에서 딸깍 걸리는 느낌보다 손목 통증이 중심입니다.</li>
         <li><b>손가락 관절염</b> — 손가락 마디가 붓고 뻣뻣하며 아침에 굳는 시간이 깁니다. 마디가 굵어지고 구부러지는 변화가 동반될 수 있어, 힘줄 걸림과는 위치와 양상이 다릅니다.</li>
@@ -1073,6 +1094,11 @@
         <li><b>감염성 건초염</b> — 손바닥이 붓고 빨개지고 만지면 뜨거우며 열이 날 수 있습니다. 이 경우는 24시간 안에 상태가 달라질 수 있어 즉시 진료가 먼저입니다.</li>
       </ul>
       <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>아픈 손가락의 뿌리 관절 하나만 편 자세로 잡아 주는 부목을 하루 8시간 이상, 잠잘 때를 중심으로 착용하면 마찰을 줄이는 데 도움이 됩니다. 낮에는 쥐는 일을 할 때만 추가하고 끝마디는 자유롭게 두세요. 병뚜껑은 손바닥으로 감싸 돌리고, 프라이팬 손잡이나 가위·펜은 굵은 그립을 사용해 손가락 끝에 힘이 쏠리지 않게 합니다. 걸린 손가락을 다른 손으로 세게 당겨 펴지 마세요. 따뜻한 물수건으로 손을 데운 뒤 천천히 펴고 굽히는 정도가 안전하며, 붓고 뜨거운 시기에는 찜질과 마사지를 미루고 아픈 손으로 악력기나 무거운 봉지를 들지 않도록 합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <ul class="dg-tips">
         <li>아픈 손가락의 뿌리 관절 하나만 편 자세로 잡아 주는 부목을 <b>하루 8시간 이상, 잠잘 때를 중심으로</b> 착용하면 마찰을 줄이는 데 도움이 됩니다. 낮에는 쥐는 일을 할 때만 추가하고, 끝마디는 자유롭게 두세요.</li>
         <li>병뚜껑은 손바닥으로 감싸 돌리고, 프라이팬 손잡이나 가위·펜은 굵은 그립을 사용해 손가락 끝에 힘이 쏠리지 않게 합니다. 20분 정도 쥐는 일을 했다면 1분은 손을 털어 주세요.</li>

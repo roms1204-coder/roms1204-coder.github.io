@@ -304,6 +304,12 @@
 .geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/lss/#webpage", "url": "https://bodychecknote.com/lss/", "name": "걸으면 다리가 아프고 앉으면 괜찮아질 때 — 척추관 협착증 5문항 자가 점검 | 다정한 하루", "description": "걷거나 서 있으면 엉덩이·다리가 무겁고 저리고 아프다가 앉거나 앞으로 숙이면 괜찮아지는 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해 볼 골반 기울임을 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "요추 척추관 협착증(LSS · 신경인성 간헐성 파행)", "alternateName": ["요추 척추관 협착증", "척추관 협착증", "허리 척추관 협착증", "신경인성 간헐성 파행", "Lumbar spinal stenosis", "LSS"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "걷거나 서 있을 때 엉덩이·다리가 무겁고 저리고 아프다가 앉거나 앞으로 숙이면 좋아지는 증상"}, {"@type": "MedicalSignOrSymptom", "name": "걸으면 아파서 쉬어 가며 걷는 간헐성 파행"}]}, "mainEntity": {"@type": "WebApplication", "name": "요추 척추관 협착증 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-23", "citation": [{"@type": "CreativeWork", "name": "요추 척추관 협착증으로 신경인성 간헐성 파행이 있는 성인 — 비수술 치료 (다학제 임상진료지침 2021)", "isPartOf": {"@type": "Periodical", "name": "J Pain"}, "datePublished": "2021"}]}</script>
 <!-- geo:end -->
@@ -369,12 +375,32 @@
         <h2>허리뼈 속 신경 통로가 좁아지면 생기는 일</h2>
         <p>허리뼈(요추) 속에는 신경 다발이 지나가는 관이 있습니다. 이 관이 좁아진 것이 <b>척추관 협착증</b>이고, 그 결과 걷거나 서 있을 때 엉덩이와 다리가 무겁고 저리고 아프다가 앉거나 앞으로 숙이면 풀리는 증상이 <b>신경인성 간헐성 파행</b>입니다. 65세 이상에서 척추 수술의 가장 흔한 원인이고, 50대 이후 흔히 생깁니다.</p>
         <h3><span class="pick">①</span>왜 좁아지나요</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>나이가 들며 디스크가 뒤로 밀려 나오고(추간판 팽윤), 척추뼈 뒤쪽 관절이 굵어지고(후관절 비대), 황색인대가 두꺼워집니다. 이 세 가지가 겹치면 척추관이 좁아져 신경 다발(마미총)을 누르며, 허리 4~5번 사이가 가장 흔합니다. 통로의 어느 부위가 좁아졌느냐에 따라 중앙관 협착, 측와 협착, 추간공 협착으로 나뉩니다. 허리 디스크 탈출증, 고관절·무릎 관절염, 말초혈관 질환도 비슷하게 아플 수 있어 구분이 필요합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
         <p>나이가 들며 디스크가 뒤로 밀려 나오고(추간판 팽윤), 척추뼈 뒤쪽 관절이 굵어지고(후관절 비대), 황색인대가 두꺼워집니다. 앞·뒤·옆에서 이 세 가지가 겹치면 관이 좁아져 신경 다발(마미총)을 누릅니다. 통로의 어느 부위가 좁아졌느냐에 따라 중앙관 협착, 측와 협착, 추간공 협착으로 나뉘며 허리 4~5번 사이가 가장 흔합니다. 허리 디스크 탈출증, 고관절·무릎 관절염, 말초혈관 질환도 비슷하게 아플 수 있어 구분이 필요합니다.</p>
         <h3><span class="pick">②</span>왜 펴면 아프고 굽히면 괜찮아지나요</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>허리를 뒤로 펴면 황색인대가 안쪽으로 접히고 디스크가 더 밀려 나와 관이 좁아집니다. 반대로 앉거나 앞으로 숙이거나 골반을 살짝 말아 허리 전만을 줄이면 관이 넓어져 눌려 있던 신경으로 피가 다시 돌아 증상이 풀립니다. 그래서 쇼핑카트를 잡고 걸으면 편하다, 자전거를 타면 괜찮다는 특징이 나타납니다. 통증은 염증보다 신경으로 가는 피가 일시적으로 부족해지는 허혈 때문이며, 아프기 직전 1~2분만 미리 앉아 쉬는 분할 보행이 더 멀리 걷는 방법입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
         <p>허리를 뒤로 펴면 황색인대가 안쪽으로 접히고 디스크가 더 밀려 나와 관이 좁아집니다. 반대로 앉거나 앞으로 숙이거나 골반을 살짝 말아 허리 전만을 줄이면 관이 넓어져, 눌려 있던 신경으로 피가 다시 돌아 증상이 풀립니다. 그래서 ‘쇼핑카트를 잡고 걸으면 편하다’, ‘자전거를 타면 괜찮다’가 이 병의 특징입니다. 통증의 원인은 염증이 아니라 신경으로 가는 피가 일시적으로 부족해지는 허혈이어서, 항염 진통제나 스테로이드 주사가 잘 듣지 않습니다. 허리를 굽힌 자세는 앉을 때뿐 아니라 서 있을 때도 골반을 살짝 말아 흉내 낼 수 있습니다. 그래서 같은 거리를 걸어도 사람마다 100m에서 멈추거나 500m까지 걷게 되며, 통증이 시작되기 직전에 멈춰 쉬는 ‘분할 보행’이 한 번에 몰아 걷는 것보다 멀리 갈 수 있는 방법입니다. 아프기 직전에 1~2분만 미리 앉아 쉬었다가 다시 걸으면, 신경에 피가 돌아 결국 더 멀리 걸을 수 있습니다.</p>
         <h3><span class="pick">③</span>왜 운동이고, 왜 오래 해야 하나요</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>3명 중 1명은 저절로 좋아지고 1명은 그대로, 1명은 나빠집니다. 진료지침은 교육·행동 변화, 수기치료, 개별 운동을 묶은 재활을 먼저 권하며, 연구에서 6주 집중 프로그램 후 6개월 보행 거리가 평균 400m 넘게 늘었고 주 2회 감독 운동이 가정운동보다 우수했습니다. 반면 경막외 스테로이드 주사는 위약과 차이가 없었습니다. 운동은 통증이 0~3점일 때 계획대로 진행하고, 다음 날 아침 더 아프면 그날 양이 과했던 것이며, 보행·근력·체력은 최소 6~12주를 꾸준히 해야 바뀝니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
         <p>3명 중 1명은 저절로 좋아지고, 1명은 그대로, 1명은 나빠집니다. 진료지침은 교육·행동 변화 + 수기치료 + 개별 운동을 묶은 재활을 먼저 권합니다. 연구에서 6주 집중 프로그램 후 6개월 보행 거리가 평균 400m 넘게 늘었고, 주 2회 감독 운동이 가정운동보다 우수했습니다. 반면 경막외 스테로이드 주사는 위약과 차이가 없었고, 진통제·신경통 약도 효과가 확인되지 않았습니다. 운동은 통증이 0~3점일 때 계획대로 진행하고, 다음 날 아침에 더 아프면 그날의 양이 과했던 것입니다. 보행·근력·체력은 최소 6~12주를 꾸준히 해야 바뀌고, 그 뒤에도 매일 유지가 필요합니다. 수술은 6~12주 충실한 비수술 치료 뒤에도 보행이 심하게 제한되거나 신경 마비가 진행될 때 전문의와 상담하는 선택지입니다.</p>
         <h3><span class="pick">④</span>이럴 때는 먼저 병원</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>회음부(안장 부위) 감각 저하, 소변·대변을 참기 어렵거나 못 가리는 느낌, 양쪽 다리 마비가 갑자기 생기면 즉시 응급실로 가세요. 발열, 원인 모름 체중 감소·암 병력, 자세와 무관한 야간통, 외상 뒤 통증, 다리에 힘이 빠지거나 보행이 급격히 나빠지는 경우도 운동보다 진료가 먼저입니다. 발등 맥박이 약하고 발이 차갑거나 상처가 잘 낫지 않으면 말초동맥질환을 확인해야 하며, 6~12주 꾸준히 해도 보행이 전혀 늘지 않으면 영상·전문의 진료를 고려하세요.</p>
+  </div>
+  <!-- GEO:ANS-END -->
         <p>회음부(안장 부위) 감각 저하, 소변·대변을 참기 어렵거나 못 가리는 느낌, 양쪽 다리 마비가 갑자기 생기면 즉시 응급실로 가세요. 발열, 원인 모름 체중 감소·암 병력, 자세와 무관한 야간통, 외상 뒤 통증, 다리에 힘이 빠지거나 보행이 급격히 나빠지는 경우도 운동보다 진료가 먼저입니다. 발등 맥박이 약하고 발이 차갑거나 상처가 잘 낫지 않으면 말초동맥질환을 확인해야 합니다. 6~12주 꾸준히 해도 보행이 전혀 늘지 않으면 영상·전문의 진료를 고려하세요.</p>
         <h3><span class="pick">⑤</span>피해야 할 동작</h3>
         <p>허리 뒤로 젖히기(높은 베개로 엎드리기, 과신전 스트레칭), 오래 서 있기, 한 번에 몰아서 걷거나 아픈 것을 참고 계속 걷기, 무거운 것을 들며 허리 펴기, 한 자세로 30분 넘게 앉거나 오래 누워 있기입니다. 운동 전후 5분은 천천히 걷고, 허리를 젖히는 스트레칭 대신 누워서 무릎을 가슴으로 당기는 스트레칭을 하세요.</p>

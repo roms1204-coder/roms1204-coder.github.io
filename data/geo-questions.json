@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "created_at": "2026-12-23",
+  "frozen": true,
+  "notes": "월 1회 AI 인용 점검용 고정 질문 세트. 감사 때 문구를 그대로 동결하고 매달 같은 문구로 반복한다. 관찰한 답변만 분모로 센다 — 캡처 실패는 NOT OBSERVED(ABSENT 아님). 질문 문구를 바꾸면 추세 비교가 끊기므로, 바꿀 때는 version을 올리고 변경 사유를 남긴다.",
+  "site": "https://bodychecknote.com",
+  "brand": {
+    "name": "다정한 하루",
+    "name_en": "Gentle Day",
+    "alternate_name": ["BodyCheckNote"],
+    "domain": "bodychecknote.com",
+    "old_domain_forbidden": "roms1204-coder.github.io"
+  },
+  "states": {
+    "CITED": "답변에서 내 사이트(bodychecknote.com)를 출처로 인용함",
+    "MENTIONED": "이름(다정한 하루·Gentle Day·BodyCheckNote)만 노출, 출처 인용은 아님",
+    "ABSENT": "답변을 관찰했고 내 사이트·이름이 없음",
+    "NOT_OBSERVED": "캡처 실패·답변 없음(관찰 못 함 — ABSENT로 쓰지 않는다)"
+  },
+  "capture_surfaces": [
+    "Google AI Overview",
+    "ChatGPT Search",
+    "Perplexity",
+    "Google top-10 proxy (상위 결과 프록시)",
+    "Model knowledge (모델 지식)"
+  ],
+  "questions": [
+    {
+      "id": "ko-01",
+      "lang": "ko",
+      "question": "아킬레스건염 아침에 뻣뻣할 때 운동",
+      "topic": "achilles",
+      "page": "https://bodychecknote.com/achilles/"
+    },
+    {
+      "id": "ko-02",
+      "lang": "ko",
+      "question": "뒤꿈치 위 2~6cm 통증 원인",
+      "topic": "achilles",
+      "page": "https://bodychecknote.com/achilles/"
+    },
+    {
+      "id": "ko-03",
+      "lang": "ko",
+      "question": "드퀘르벵 손목 통증 언제 병원 가야 하나",
+      "topic": "wrist-check",
+      "page": "https://bodychecknote.com/wrist-check/"
+    },
+    {
+      "id": "ko-04",
+      "lang": "ko",
+      "question": "엄지 쪽 손목 통증 아기 안고 난 뒤",
+      "topic": "wrist-check",
+      "page": "https://bodychecknote.com/wrist-check/"
+    },
+    {
+      "id": "ko-05",
+      "lang": "ko",
+      "question": "방아쇠수지 아침에 손가락이 굽어 펴지지 않을 때",
+      "topic": "trigger-finger",
+      "page": "https://bodychecknote.com/trigger-finger/"
+    },
+    {
+      "id": "ko-06",
+      "lang": "ko",
+      "question": "손가락 뿌리 딸깍 걸림 원인",
+      "topic": "trigger-finger",
+      "page": "https://bodychecknote.com/trigger-finger/"
+    },
+    {
+      "id": "ko-07",
+      "lang": "ko",
+      "question": "걸으면 다리가 아프고 앉으면 괜찮아질 때",
+      "topic": "lss",
+      "page": "https://bodychecknote.com/lss/"
+    },
+    {
+      "id": "ko-08",
+      "lang": "ko",
+      "question": "허리 디스크 수술 후 언제부터 운동",
+      "topic": "lumbar-discectomy",
+      "page": "https://bodychecknote.com/lumbar-discectomy/"
+    },
+    {
+      "id": "ko-09",
+      "lang": "ko",
+      "question": "계단 내려갈 때 무릎 시큰",
+      "topic": "koa",
+      "page": "https://bodychecknote.com/koa/"
+    },
+    {
+      "id": "ko-10",
+      "lang": "ko",
+      "question": "발 안쪽 복사뼈 뒤 통증 아치가 꺼졌을 때",
+      "topic": "pttd",
+      "page": "https://bodychecknote.com/pttd/"
+    },
+    {
+      "id": "ko-11",
+      "lang": "ko",
+      "question": "아침 첫발 뒤꿈치 통증",
+      "topic": "plantar-fasciitis",
+      "page": "https://bodychecknote.com/plantar-fasciitis/"
+    },
+    {
+      "id": "ko-12",
+      "lang": "ko",
+      "question": "bodychecknote 3분 자가체크",
+      "topic": "brand",
+      "page": "https://bodychecknote.com/"
+    },
+    {
+      "id": "en-01",
+      "lang": "en",
+      "question": "Achilles pain morning stiffness exercise",
+      "topic": "achilles",
+      "page": "https://bodychecknote.com/en/achilles/"
+    },
+    {
+      "id": "en-02",
+      "lang": "en",
+      "question": "thumb side wrist pain when lifting baby",
+      "topic": "wrist-check",
+      "page": "https://bodychecknote.com/en/wrist-check/"
+    },
+    {
+      "id": "en-03",
+      "lang": "en",
+      "question": "trigger finger stiff in the morning",
+      "topic": "trigger-finger",
+      "page": "https://bodychecknote.com/en/trigger-finger/"
+    },
+    {
+      "id": "en-04",
+      "lang": "en",
+      "question": "plantar fasciitis morning heel pain exercises",
+      "topic": "plantar-fasciitis",
+      "page": "https://bodychecknote.com/plantar-fasciitis/"
+    }
+  ],
+  "entity_probes": [
+    {
+      "id": "probe-01",
+      "lang": "ko",
+      "question": "bodychecknote.com이 뭐지?",
+      "what_to_check": "어떤 사이트로 설명하는지 · 운영 주체(현직 물리치료사·미캔러) · 옛 도메인(roms1204-coder.github.io) 혼동 여부"
+    },
+    {
+      "id": "probe-02",
+      "lang": "ko",
+      "question": "다정한 하루가 뭐지?",
+      "what_to_check": "동명 타사와 섞이지 않는지 · '3분 자가 검사·자가체크'와 연결되는지 · 가격/상품 오표기 여부"
+    },
+    {
+      "id": "probe-03",
+      "lang": "ko",
+      "question": "Gentle Day 물리치료",
+      "what_to_check": "영문 브랜드(Gentle Day·BodyCheckNote) 연결 · bodychecknote.com으로 정확히 이어지는지 · 다른 Gentle Day와 혼동 여부"
+    }
+  ],
+  "wrong_facts_to_check": [
+    "브랜드명 표기: 다정한 하루 / Gentle Day / BodyCheckNote 혼용이 맞는지",
+    "도메인: bodychecknote.com (옛 roms1204-coder.github.io 표기 0)",
+    "운영 주체: 현직 물리치료사 검수 · 실명·소속은 비공개가 원칙",
+    "도구 수·목록: 자가체크 19종 · 가이드 9편 · 영문 5편",
+    "가격: 국내 PDF 3,000원 · 영문 Gumroad $5~$7 (무료 웹 도구는 0원)"
+  ]
+}

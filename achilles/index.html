@@ -319,6 +319,12 @@
 .geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/achilles/#webpage", "url": "https://bodychecknote.com/achilles/", "name": "뒤꿈치 위가 아플 때 — 아킬레스 힘줄 자가 점검 | 다정한 하루", "description": "뒤꿈치 위 2~6cm 아킬레스 힘줄이 아프고 아침에 뻣뻣한 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해도 되는 동작 하나를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "중간부 아킬레스 건병증", "alternateName": ["아킬레스건염", "아킬레스 건병증", "Mid-portion Achilles tendinopathy"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "뒤꿈치뼈 위 2~6cm 통증"}, {"@type": "MedicalSignOrSymptom", "name": "아침 첫발 뻣뻣함"}]}, "mainEntity": {"@type": "WebApplication", "name": "아킬레스 힘줄 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22", "citation": [{"@type": "CreativeWork", "name": "아킬레스 힘줄 중간부 통증 · 뻣뻣함 · 근력 저하 — 임상진료지침 2024 개정판", "isPartOf": {"@type": "Periodical", "name": "J Orthop Sports Phys Ther"}, "datePublished": "2024"}]}</script>
 <!-- geo:end -->
@@ -559,13 +565,28 @@
     <h2 class="dg-title" id="deep-guide-title">중간부 아킬레스 건병증 — 원인·해부 구조·감별·생활 주의</h2>
     <p class="dg-intro">뒤꿈치뼈 위 2~6cm가 아프고 아침에 뻣뻣한 증상은 <b>아킬레스건 중간부에 부하가 쌓인 상태</b>와 관련이 깊습니다. ‘아킬레스건염’이라는 말로 불리던 상태이지만, 최근에는 힘줄의 퇴행성 변화를 함께 보아 건병증이라고 부릅니다.</p>
     <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>아킬레스건은 종아리 비복근과 가자미근이 합쳐져 뒤꿈치뼈에 붙는 힘줄입니다. 뒤꿈치뼈 위 2~6cm는 근육이 힘줄로 바뀌며 꼬이는 자리이고 혈액 순환이 적어 반복 부하에 먼저 지칩니다. 걷기·달리기 양을 갑자기 늘리거나 경사로·계단 반복, 뒤꿈치가 깎인 신발이 흔한 계기입니다. 아침에 뻣뻣하다 몇 걸음 걸으면 나아지고, 쉬기만 하면 힘줄은 더 약해집니다. 점진적 부하와 천천히 내리기 운동이 회복의 핵심이며, 붓고 열이 나거나 걸을 수 없을 만큼 아픈 급성기에는 진료가 먼저입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
     <p class="dg-p">아킬레스건은 종아리의 비복근과 가자미근이 하나로 합쳐져 뒤꿈치뼈에 붙는 힘줄입니다. 그중 뒤꿈치뼈 위 2~6cm는 근육이 힘줄로 바뀌며 꼬이는 자리이고 혈액 순환이 상대적으로 덜해 반복 부하에 가장 먼저 지칩니다.</p>
     <p class="dg-p">걷기·달리기 양을 갑자기 늘리거나, 경사로·계단을 반복하거나, 딱딱한 신발이나 뒤꿈치가 깎인 신발을 신는 것이 흔한 계기입니다. 아침에 뻣뻣하다가 몇 걸음 걸으면 나아지는 양상이 흔하며, 활동 중 통증이 3~5점 정도로 견딜 만하다가 다음 날 아침 더 아파지기도 합니다.</p>
     <p class="dg-p">쉬기만 하면 힘줄은 더 약해집니다. 힘줄 세포에 ‘다시 튼튼하게 짜라’는 신호를 보내는 점진적인 부하가 회복의 핵심이며, 특히 천천히 내리는 동작이 중요합니다. 다만 붓고 열이 나거나 걸을 수 없을 만큼 아픈 급성기에는 진료가 먼저입니다.</p>
     <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>아킬레스건은 발뒤꿈치뼈에 붙어 발끝으로 서는 동작과 걷고 뛸 때 발을 앞으로 밀어내는 힘을 전달합니다. 몸에서 가장 굵고 강한 힘줄이지만, 중간부는 단면이 좁고 혈액 공급이 적어 반복 부하로 미세 손상이 쌓이기 쉽습니다. 힘줄이 뒤꿈치뼈에 붙는 자리(삽입부)는 중간부와 특성이 달라, 삽입부 통증은 뼈에 붙는 2cm 안쪽이 아프고 뒤꿈치가 깎인 신발이나 경사로에서 악화되기 쉬워 관리 방법이 조금 다릅니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
     <p class="dg-p">아킬레스건은 발뒤꿈치뼈에 붙어 발끝으로 서는 동작과 걷고 뛸 때 발을 앞으로 밀어내는 힘을 전달합니다. 몸에서 가장 굵고 강한 힘줄이지만, 중간부는 단면이 좁고 혈액 공급이 적어 반복 부하로 미세 손상이 쌓이기 쉽습니다.</p>
     <p class="dg-p">힘줄이 뒤꿈치뼈에 붙는 자리(삽입부)는 중간부와 다른 특성이 있습니다. 삽입부 통증은 뼈에 붙는 2cm 안쪽이 아프고, 뒤꿈치 깎은 신발이나 경사로에서 악화되기 쉬워 관리 방법이 조금 다릅니다.</p>
     <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>삽입부 아킬레스 건병증은 뒤꿈치뼈에 붙는 2cm 안쪽을 누르면 아프고 신발 뒤축·오르막에서 심해집니다. 아킬레스건 파열은 다친 순간 ‘뚝’ 소리나 뒤에서 걷어차인 느낌과 함께 발끝으로 서지 못해 응급 진료가 필요합니다. 종아리 근육 좌상은 종아리 중간이 아프거나 붓고 멍이 듭니다. 후경골근 건기능장애는 발 안쪽 복사뼈 뒤와 아치가 아픕니다. 양쪽 아킬레스가 함께 아프거나 항생제 복용 뒤 생겼다면 진찰이 필요합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
     <ul class="dg-diff">
       <li><b>삽입부 아킬레스 건병증</b> — 뒤꿈치뼈에 붙는 2cm 안쪽을 누르면 아프고, 신발 뒤축이 닿거나 오르막에서 심해집니다. 계단 끝 운동보다 평지에서 시작합니다.</li>
       <li><b>아킬레스건 파열</b> — 다친 순간 ‘뚝’ 소리나 뒤에서 걷어차인 느낌이 있고, 발끝으로 서지 못하거나 걸을 수 없습니다. 응급 진료가 필요합니다.</li>
@@ -574,6 +595,11 @@
       <li><b>염증성 질환·약물 관련</b> — 양쪽 아킬레스가 함께 아프고 아침에 몸이 뻣뻣하거나, 최근 항생제(플루오로퀴놀론계) 복용 뒤 생겼거나 스테로이드 주사를 맞은 적이 있으면 진찰이 필요합니다.</li>
     </ul>
     <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>평지에서 편하고 뒤꿈치가 안정적으로 잡히는 신발을 신고, 뒤꿈치가 깎인 신발·딱딱한 슬리퍼는 피하세요. 달리기·줄넘기·경사 걷기·계단 운동의 양을 갑자기 늘리지 말고, 통증이 6점 이상이거나 다음 날 아침 더 뻣뻣하면 무게와 횟수를 20% 줄입니다. 운동 중 통증이 0~3점이면 진행해도 되고, 4~5점이면 다음 날 아침이 더 아프지 않을 때만 이어갑니다. 아픈 자리가 뒤꿈치뼈에 붙는 2cm 안쪽이면 계단 끝 운동은 하지 말고 평지에서만 합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
     <ul class="dg-tips">
       <li>평지에서 편하고 뒤꿈치가 안정적으로 잡히는 신발을 신으세요. 뒤꿈치가 깎인 신발, 딱딱한 슬리퍼, 갑자기 새로 바꾼 신발은 피하고, 뒤꿈치가 올라간 신발은 증상을 줄이는 데 도움이 될 수 있습니다.</li>
       <li>달리기·줄넘기·경사 걷기·계단 운동의 양을 갑자기 늘리지 마세요. 통증이 6점 이상이거나 다음 날 아침 더 뻣뻣하면 무게와 횟수를 20% 줄입니다.</li>

@@ -590,6 +590,12 @@
 .geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/pttd/#webpage", "url": "https://bodychecknote.com/pttd/", "name": "발 안쪽이 욱신, 아치가 내려앉는다면 | 후경골근 건기능장애 3분 자가체크", "description": "발 안쪽·아치가 아프고 서 있으면 발이 무너지는 느낌. 5개 질문으로 아치 지지 상태와 적신호를 정리하고, 지금 해도 되는 보조와 피해야 할 동작을 확인하세요. 현직 물리치료사가 임상 논문을 바탕으로 만든 무료 교육용 자가체크입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "후경골근 건기능장애(PTTD)", "alternateName": ["후경골근 기능부전", "성인 편평족", "Posterior tibial tendon dysfunction"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "발 안쪽 통증"}, {"@type": "MedicalSignOrSymptom", "name": "서 있으면 아치가 내려앉는 느낌"}]}, "mainEntity": {"@type": "WebApplication", "name": "후경골근 건기능장애 3분 자가체크", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22", "citation": [{"@type": "CreativeWork", "name": "편심성 강화·스트레칭·보조기 병용 — 후경골근 건기능장애 체계적 문헌고찰(RCT 3편·93명)", "isPartOf": {"@type": "Periodical", "name": "BMJ Open Sport Exerc Med"}, "datePublished": "2018"}]}</script>
 <!-- geo:end -->
@@ -955,13 +961,28 @@
       <h2 class="dg-title" id="deep-guide-title">후경골근 건기능장애(PTTD) — 원인·해부 구조·감별·생활 주의</h2>
       <p class="dg-intro">발 안쪽이 욱신하고 서 있으면 아치가 내려앉는 느낌은 <b>아치를 위로 당기는 힘줄의 힘이 약해진 상태</b>와 관련이 깊습니다. 편평족이라는 말만 듣고 단념하기보다, 지금 어느 단계인지 이해하고 생활 부하를 조정하는 것이 중요합니다.</p>
       <h3 class="dg-h">① 원인 — 왜 이 부위가 아플까</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>복사뼈 뒤를 돌아 발등 안쪽 주상골에 붙는 후경골근 힘줄은 발 안쪽 아치를 위로 당겨 주는 가장 중요한 구조물입니다. 오래 서서 일하거나 아이를 안고 다니거나 최근 체중이 늘었거나 신발이 발을 받쳐 주지 못하면 이 힘줄에 반복 부하가 쌓입니다. 처음에는 힘줄 주변에 염증과 부기가 생기고, 오래되면 힘줄이 닳고 늘어나 아치를 버티는 힘이 떨어집니다. 아치가 내려앉고 발이 바깥쪽으로 돌아가 걸음이 달라지며 뒤꿈치나 발 바깥쪽이 아파지기도 합니다. 뼈가 약해서라기보다 아치를 버티는 힘줄이 피로해진 상태로 보는 것이 맞습니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <p class="dg-p">복사뼈 뒤를 돌아 발등 안쪽 주상골에 붙는 <b>후경골근 힘줄</b>은 발 안쪽 아치를 위로 당겨 주는 가장 중요한 구조물입니다. 오래 서서 일하거나, 아이를 안고 다니거나, 최근 체중이 늘었거나, 신발이 발을 제대로 받쳐 주지 못하면 이 힘줄에 반복 부하가 쌓입니다.</p>
       <p class="dg-p">처음에는 힘줄 주변에 염증과 부기가 생기고, 오래되면 힘줄이 닳고 늘어나면서 아치를 버티는 힘이 떨어집니다. 아치가 점점 내려앉고 발이 바깥쪽으로 돌아가 걸음이 달라지며, 뒤꿈치나 발 바깥쪽이 아파지기도 합니다.</p>
       <p class="dg-p">‘뼈가 약해서’라기보다 <b>아치를 버티는 힘줄이 피로해진 상태</b>로 보는 것이 맞습니다. 그래서 강한 운동으로 밀어붙이기보다 부하를 줄이고, 아치를 받쳐 주는 인솔과 점진적인 힘 기르기를 함께 쓰는 것이 기본입니다.</p>
       <h3 class="dg-h">② 해부학적 구조 — 어디에 무슨 일이 일어나나</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>후경골근은 종아리뼈 뒤쪽 깊은 곳에서 시작해 복사뼈 뒤를 돌아 발바닥 안쪽으로 들어와 주상골과 여러 뼈에 붙습니다. 걸을 때 발이 바깥으로 넘어가지 않게 잡아 주고, 발을 안쪽으로 들이는 동작과 발뒤꿈치를 들어 올리는 동작에 함께 관여합니다. 발 안쪽 세로 아치는 뼈, 인대, 힘줄이 함께 만든 구조로, 힘줄이 약해지면 인대에 부하가 옮겨가 시간이 지나며 아치가 내려앉고 뒤꿈치가 바깥으로 기울면서 걸음의 방향이 변합니다. 뒤에 있는 정강이신경이 압박되면 발바닥 저림이 동반될 수도 있습니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <p class="dg-p">후경골근은 종아리뼈 뒤쪽 깊은 곳에서 시작해 복사뼈 뒤를 돌아 발바닥 안쪽으로 들어와 주상골과 여러 뼈에 붙습니다. 걸을 때 발이 바깥으로 넘어가지 않게 잡아 주고, 발을 안쪽으로 들이는 동작과 발뒤꿈치를 들어 올리는 동작에 함께 관여합니다.</p>
       <p class="dg-p">발 안쪽 세로 아치는 뼈, 인대, 힘줄이 함께 만든 구조입니다. 힘줄이 약해지면 인대에 부하가 옮겨가 시간이 지나며 아치가 내려앉고, 뒤꿈치가 바깥으로 기울면서 걸음의 방향이 변합니다. 뒤에 있는 정강이신경이 압박되면 발바닥 저림이 동반될 수도 있습니다.</p>
       <h3 class="dg-h">③ 비슷한 질환과의 차이 — 같은 부위라도 원인이 다르면</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>족저근막염은 아침 첫발을 디딜 때 발바닥 뒤꿈치가 찌릿하고 몇 걸음 걸으면 줄어듭니다. 아킬레스 건병증은 뒤꿈치뼈 위 2~6cm 힘줄을 누르면 아프고 아침에 뻣뻣합니다. 발목 염좌 후유증은 발목 바깥쪽이 꺾이는 느낌과 붓기가 중심입니다. 당뇨 신경병증·샤르코 관절은 발 감각이 둔하거나 발등이 붓고 변형이 빠르게 진행되어 당뇨가 있으면 운동 전에 진료로 확인해야 합니다. 갑자기 체중을 못 싣거나 ‘퍽’ 소리와 함께 찢어지는 통증이 있었으면 운동보다 영상 검사가 먼저입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <ul class="dg-diff">
         <li><b>족저근막염</b> — 아침 첫발을 디딜 때 발바닥 뒤꿈치가 찌릿하고 몇 걸음 걸으면 줄어듭니다. 통증이 발 안쪽 복사뼈 뒤나 아치보다 발바닥 뒤꿈치에 모입니다.</li>
         <li><b>아킬레스 건병증</b> — 뒤꿈치뼈 위 2~6cm 힘줄을 누르면 아프고 아침에 뻣뻣합니다. 발바닥보다 뒤꿈치 위쪽이 불편합니다.</li>
@@ -970,6 +991,11 @@
         <li><b>힘줄 파열·골절</b> — 갑자기 체중을 못 싣거나“퍽” 소리와 함께 찢어지는 통증이 있었던 경우로, 운동보다 영상 검사가 먼저입니다.</li>
       </ul>
       <h3 class="dg-h">④ 일상생활 주의사항 — 오늘부터 바꾸면 좋은 것</h3>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>발 안쪽 아치를 받쳐 주는 인솔을 신발에 넣어 보세요. 처음 3일은 1~2시간씩 착용하고 발이 적응하면 시간을 늘립니다. 서 있는 일은 30분마다 1분 앉기, 한 발씩 번갈아 딛기로 나누고, 바닥이 얇고 딱딱한 슬리퍼나 뒤꿈치가 잡히지 않는 신발은 피하세요. 붓기와 열감이 있는 시기에는 뜨겁게 찜질하거나 주무르지 말고 발을 심장보다 높게 올려 쉬게 합니다. 맨발로 딱딱한 바닥을 오래 걷거나 발끝으로 서는 동작도 피하고, 걷기는 10~15분씩 짧게 여러 번 평지 위주로 나눕니다. 아침 첫발이 아프면 일어나기 전에 발목을 부드럽게 돌려 발을 깨워 주세요.</p>
+  </div>
+  <!-- GEO:ANS-END -->
       <ul class="dg-tips">
         <li>발 안쪽 아치를 받쳐 주는 인솔을 신발에 넣어 보세요. 처음 3일은 1~2시간씩 착용하고 발이 적응하면 시간을 늘립니다. 딱딱한 평평한 깔창보다 내 아치에 맞는 지지가 중요합니다.</li>
         <li>서 있는 일은 30분마다 1분 앉기, 한 발씩 번갈아 딛기로 나눕니다. 바닥이 얇고 딱딱한 슬리퍼나 뒤꿈치가 잡히지 않는 신발은 피하세요.</li>

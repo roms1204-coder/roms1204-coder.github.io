@@ -10,6 +10,9 @@
        - og:url 누락 페이지 보완(canonical 값) — og:image·twitter 카드는 2주 차(B안)
        - 도구 페이지 BLUF 요약 스타일(geo-style), 영문 페이지 Gumroad CTA 숨김 플래그 스타일
   2. 도구 19종 본문: 히어로 직후에 BLUF 3줄 요약 + 가시 검수/수정일 블록(BLUF) 주입/교체
+  2-b. 도구 중 answer_blocks 가 있는 6종: 해설 소제목 직후에 40~80어절 자기완결 답변 캡슐 주입/교체
+     (문안은 data/geo-meta.json tools.<slug>.answer_blocks. 형식은 boringmarketer/boring-marketing-skills
+      v4.1.1 — MIT © 2026 Boring Marketing, LLC seo-content 지침 발췌·적용)
   3. 영문 5편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
   4. en/index.html: 영문 5종 허브 신설(빌드 산출물, HTTP 404 해소)
   5. sitemap.xml: /en/ 허브 등록
@@ -38,6 +41,8 @@ HEAD_START = "<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 d
 HEAD_END = "<!-- geo:end -->"
 BLUF_START = "<!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->"
 BLUF_END = "<!-- GEO:BLUF-END -->"
+ANS_START = "<!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->"
+ANS_END = "<!-- GEO:ANS-END -->"
 
 # 영문 ↔ 국문 짝 (hreflang 상호 지정)
 EN_PAIRS = ["achilles", "pttd", "cnslbp", "trigger-finger", "wrist-check"]
@@ -53,6 +58,12 @@ GEO_STYLE = """<style id="geo-style">
 .geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>"""
 
 GUMROAD_FLAG_STYLE = """<style id="geo-gumroad-flag">
@@ -569,6 +580,60 @@ def apply_bluf(html_text: str, slug: str, meta: dict) -> str:
     return s[:end] + "\n\n" + block + "\n" + s[end:]
 
 
+# ────────────────────────────── 답변 캡슐 (G1) ──────────────────────────────
+HEADING_TAG_RE = re.compile(r"<(h2|h3)\b[^>]*>(.*?)</\1>", re.S)
+
+
+def answer_block_block(text: str) -> str:
+    """해설 소제목 직후에 넣는 자기완결 답변 캡슐(40~80어절). 문안은 geo-meta.json 발췌·압축본."""
+    return (
+        f"  {ANS_START}\n"
+        f'  <div class="geo-answer" role="note">\n'
+        f"    <p>{text}</p>\n"
+        f"  </div>\n"
+        f"  {ANS_END}"
+    )
+
+
+def strip_ans_blocks(html_text: str) -> str:
+    """기존 답변 캡슐(마커 포함)을 모두 걷어낸다 — 재실행해도 같은 결과(멱등)."""
+    return re.sub(r"\n?[ \t]*<!-- GEO:ANS-START.*?<!-- GEO:ANS-END -->[ \t]*\n?", "\n", html_text, flags=re.S)
+
+
+def find_heading_hits(s: str, needle: str) -> list[tuple[int, int]]:
+    """h2/h3 요소 텍스트에 needle(공백 정규화)을 포함하는 제목의 (시작, 끝) 인덱스 목록."""
+    n = re.sub(r"\s+", " ", strip_tags(needle)).strip()
+    hits = []
+    for m in HEADING_TAG_RE.finditer(s):
+        if n in re.sub(r"\s+", " ", strip_tags(m.group(2))).strip():
+            hits.append((m.start(), m.end()))
+    return hits
+
+
+def apply_answer_blocks(html_text: str, slug: str, meta: dict) -> str:
+    """tools.<slug>.answer_blocks 를 각 소제목 직후에 주입. heading 이 페이지에 정확히 1번 매칭돼야 한다."""
+    blocks = meta["tools"][slug].get("answer_blocks") or []
+    s = strip_ans_blocks(html_text)
+    if not blocks:
+        return s
+    inserts = []
+    for b in blocks:
+        needle = b.get("heading", "")
+        text = (b.get("text") or "").strip()
+        if not needle or not text:
+            raise SystemExit(f"{slug}: answer_blocks heading/text 비어 있음")
+        if "<" in text or ">" in text:
+            raise SystemExit(f"{slug}: answer_blocks text에 HTML 태그 문자 금지 — {needle!r}")
+        hits = find_heading_hits(s, needle)
+        if len(hits) != 1:
+            raise SystemExit(f"{slug}: answer_blocks heading 매칭 {len(hits)}건(정확히 1건이어야 함) — {needle!r}")
+        inserts.append((hits[0][1], answer_block_block(text)))
+    # 뒤에서부터 끼워 넣어 앞쪽 인덱스가 밀리지 않게 한다
+    for end, block in sorted(inserts, key=lambda x: -x[0]):
+        s = s[:end] + "\n" + block + s[end:]
+    return s
+
+
 # ────────────────────────────── Gumroad CTA 플래그 ──────────────────────────────
 def apply_gumroad_flag(html_text: str, live: bool) -> str:
     """영문 페이지의 깨진 Gumroad CTA(링크·가격 안내)에 숨김 플래그 부여. 삭제·href 변경 없음."""
@@ -889,6 +954,7 @@ def main():
             new = apply_head_block(new, head_block(kind, slug, meta, head_info, {"guide_infos": guide_infos}))
             if kind == "tool":
                 new = apply_bluf(new, slug, meta)
+                new = apply_answer_blocks(new, slug, meta)
             elif kind == "en":
                 new = apply_gumroad_flag(new, bool(meta["en"][slug].get("gumroad_live")))
         if new != orig:
