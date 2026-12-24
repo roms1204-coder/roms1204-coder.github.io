@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T12:44:32+09:00",
+  "updated_at": "2026-12-25T00:54:29+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 29,
+  "count": 30,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -36,6 +36,9 @@
       "groble_url": "https://www.groble.im/products/AMq36y",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "엄지 스파이카 부목·보호대",
@@ -70,6 +73,9 @@
       "groble_url": "https://www.groble.im/products/x7kfcK",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "손가락 부목(핑거 스플린트)",
@@ -107,6 +113,9 @@
       "groble_url": "https://www.groble.im/products/da4XsY",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "아치 서포트 기능성 인솔",
@@ -142,6 +151,9 @@
       "groble_url": "https://www.groble.im/products/aUETpJ",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "두꺼운 운동 매트",
@@ -174,8 +186,11 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/rcrsp/",
       "groble_url": "https://www.groble.im/products/ejvKiv",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/l-9l1OhFEtM",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722810699830971669",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "고무 밴드(튜빙 세트)",
@@ -186,7 +201,7 @@
           "url": "https://link.coupang.com/a/js5pRM8H6q"
         }
       ],
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-24"
     },
     {
       "id": "2026-12-15-koa",
@@ -205,8 +220,11 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/koa/",
       "groble_url": "https://www.groble.im/products/daEmsY",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/lgdgcSwZAlI",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722715956186795284",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "저항 밴드(루프밴드) 세트",
@@ -217,7 +235,7 @@
           "url": "https://link.coupang.com/a/juvqzK7964"
         }
       ],
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-24"
     },
     {
       "id": "2026-12-16-neck",
@@ -240,6 +258,9 @@
       "groble_url": "https://www.groble.im/products/f4Nvge",
       "youtube_url": "https://youtube.com/shorts/EEaakJt345I",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722434751667260692",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "탄력 밴드(저항 밴드) 세트",
@@ -275,6 +296,9 @@
       "groble_url": "https://www.groble.im/products/hr2wft",
       "youtube_url": "https://youtube.com/shorts/tOseZNn1xGk",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722341801729805588",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "무릎 전용 냉찜질 랩 (젤 아이스팩)",
@@ -310,6 +334,9 @@
       "groble_url": "https://www.groble.im/products/JWAakR",
       "youtube_url": "https://youtube.com/shorts/qxRDXLeqV1Q",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721978064145616149",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "저중량 덤벨(0.5kg 두 개)",
@@ -345,6 +372,9 @@
       "groble_url": "https://www.groble.im/products/VAWpLk",
       "youtube_url": "https://youtube.com/shorts/MTTg20S1Sgg",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722066113152060692",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "두꺼운 요가매트 (10mm 이상 NBR)",
@@ -378,6 +408,9 @@
       "groble_url": "https://www.groble.im/products/ZrB3hC",
       "youtube_url": "https://youtube.com/shorts/NqMiYaJqrnc",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721700106541600020",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "아치 지지·뒤꿈치 쿠션 기성 깔창",
@@ -412,6 +445,9 @@
       "groble_url": "https://www.groble.im/products/pc8k39",
       "youtube_url": "https://youtube.com/shorts/UeQt7lZDr74",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721227685543857460",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "뒤꿈치 리프트 패드 (뒤꿈치 쿠션)",
@@ -445,6 +481,9 @@
       "groble_url": "https://www.groble.im/products/QZ4CnF",
       "youtube_url": "https://youtube.com/shorts/0RVwt9Sk_v4",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721319675551927572",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "폼롤러 (허벅지·엉덩이 근육 이완용)",
@@ -478,6 +517,9 @@
       "groble_url": "https://www.groble.im/products/KLWRDL",
       "youtube_url": "https://youtube.com/shorts/zdi6pzyrMjg",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7721599242451586325",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "무릎 냉찜질 팩·냉찜질 랩",
@@ -512,6 +554,9 @@
       "groble_url": "https://www.groble.im/products/4EA9BV",
       "youtube_url": "https://youtube.com/shorts/79AIOFgMLb4",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7720682683549945109",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "손목 고정 부목 (전완형 야간 부목)",
@@ -547,6 +592,9 @@
       "groble_url": "https://www.groble.im/products/rCAY4q",
       "youtube_url": "https://youtube.com/shorts/4gpN6-2JePQ",
       "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7720948902941166869",
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "반강성·스트랩형 발목 보호대",
@@ -579,6 +627,9 @@
       "groble_url": "https://www.groble.im/products/WsexvT",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": "https://www.instagram.com/p/DhT42McDDl-/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhT5w6HGR0X",
+      "tistory_url": "https://book-start.tistory.com/19",
       "coupang_links": [
         {
           "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
@@ -589,7 +640,7 @@
           "url": "https://link.coupang.com/a/js5pRM8H6q"
         }
       ],
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "rnd-cubital-tunnel",
@@ -614,6 +665,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-19"
     },
@@ -642,6 +696,9 @@
       "groble_url": "https://www.groble.im/products/Au476y",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "각도조절 무릎 보조기 (힌지형)",
@@ -676,6 +733,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-19"
     },
@@ -699,6 +759,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-19"
     },
@@ -725,6 +788,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-19"
     },
@@ -746,6 +812,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-20"
     },
@@ -766,6 +835,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-20"
     },
@@ -785,6 +857,9 @@
       "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [],
       "updated_at": "2026-12-20"
     },
@@ -811,6 +886,9 @@
       "groble_url": "https://www.groble.im/products/CF5NEY",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "슬개 스트랩",
@@ -844,6 +922,9 @@
       "groble_url": "https://www.groble.im/products/axTGpJ",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "냉온 겸용 찜질팩 (허리·허벅지 대형)",
@@ -874,6 +955,9 @@
       "groble_url": "https://www.groble.im/products/VAQmLk",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
@@ -907,6 +991,9 @@
       "groble_url": "https://www.groble.im/products/RtkrzG",
       "youtube_url": null,
       "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
       "coupang_links": [
         {
           "name": "경추 베개(목 지지 베개)",
@@ -915,6 +1002,36 @@
         {
           "name": "가정용 경추 견인기·견인 쿠션",
           "url": "https://link.coupang.com/a/jJxVOleIcS"
+        }
+      ],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-shoulder-er-horabd",
+      "slug": "shoulder-er-horabd",
+      "title_ko": "어깨 외회전 제한·수평외전 통증 (오구상완인대·앞쪽 관절낭 구축)",
+      "aliases": [
+        "어깨 외회전 제한",
+        "수평외전 통증",
+        "오구상완인대",
+        "앞쪽 관절낭",
+        "Shoulder external rotation restriction",
+        "Horizontal abduction pain",
+        "Coracohumeral ligament"
+      ],
+      "part": "관절·근육",
+      "status": "rnd_pending",
+      "web_url": null,
+      "groble_url": "https://www.groble.im/products/4EZKBV",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
       "updated_at": "2026-12-24"
