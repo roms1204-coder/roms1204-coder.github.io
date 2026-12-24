@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T12:26:23+09:00",
+  "updated_at": "2026-12-24T12:44:32+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -902,7 +902,7 @@
         "Spurling"
       ],
       "part": "신경",
-      "status": "rnd_pending",
+      "status": "live",
       "web_url": "https://bodychecknote.com/cervical-radiculopathy/",
       "groble_url": "https://www.groble.im/products/RtkrzG",
       "youtube_url": null,
@@ -911,6 +911,10 @@
         {
           "name": "경추 베개(목 지지 베개)",
           "url": "https://link.coupang.com/a/jwa67PKvHE"
+        },
+        {
+          "name": "가정용 경추 견인기·견인 쿠션",
+          "url": "https://link.coupang.com/a/jJxVOleIcS"
         }
       ],
       "updated_at": "2026-12-24"
