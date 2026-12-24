@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<!--
+  반월상연골 수술 후 재활 자가 점검 (/meniscus-rehab/) — 라이브 배포본 (2026-12-24)
+  1) SITE_CONFIG 반영 현황(2026-12-24):
+     · groble.url = https://www.groble.im/products/Au476y (3,000원 판매중)
+     · coupang[0] hinged-brace(각도조절 무릎 보조기) = https://link.coupang.com/a/jJxKDquatM
+     · coupang[1] loop-band(루프형 저항 밴드) = https://link.coupang.com/a/jqAFEKApjM (기존 링크 재활용)
+  2) 외부 CDN·외부 폰트·외부 스크립트가 없습니다(Google AdSense 제외). 폰트는 기기 시스템 한글 폰트로 표시됩니다.
+  3) GEO BLUF·JSON-LD·breadcrumb·「같은 부위 다른 자가체크」는 배포 저장소의
+     scripts/build_geo.py · scripts/build_ia.py 가 data/geo-meta.json 과 catalog.json 을 보고 주입합니다.
+  4) URL: https://bodychecknote.com/meniscus-rehab/
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>반월상연골 수술 후 재활 자가 점검 — 절제술·봉합술 언제부터 걸어도 될까 | 다정한 하루</title>
+<meta name="description" content="반월상연골 부분 절제술·봉합술 후 언제부터 걸어도 되는지 5문항으로 확인하고, 오늘 해 볼 대퇴사두근 등척성 수축 한 동작을 바로 해 보세요. 집도의 지시가 언제나 우선입니다." />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="현직 물리치료사" />
+<meta name="theme-color" content="#152B47" />
+<link rel="canonical" href="https://bodychecknote.com/meniscus-rehab/" />
+<meta name="google-adsense-account" content="ca-pub-7978295697158447" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
+<meta property="og:type" content="article" />
+<meta property="og:title" content="반월상연골 수술 후, 언제부터 걸어도 될까" />
+<meta property="og:description" content="절제술과 봉합술은 회복 속도가 다릅니다. 5문항으로 지금 내 단계를 확인하고, 오늘 동작 하나를 시작하세요." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://bodychecknote.com/meniscus-rehab/" />
+<style>
+  :root{
+    --ivory:#FBF8F3; --cream:#F3EBDD; --sand:#E3D5C2; --navy:#152B47; --navy-soft:#3D5473;
+    --terra:#B65C43; --terra-soft:#E8C6B4; --green:#4C6B52; --green-soft:#DDE5DB;
+    --red:#A23F2E; --red-soft:#F2D9D1; --ink:#33332F; --ink-soft:#5A5A54; --white:#fff;
+    --radius:16px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    --ease-soft:cubic-bezier(.4,0,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%; scroll-padding-top:78px}
+  body{
+    margin:0; background:var(--ivory); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Nanum Gothic","Segoe UI",sans-serif;
+    font-size:16px; line-height:1.72;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
+  a{color:var(--terra)}
+  ::selection{background:var(--terra-soft); color:var(--navy)}
+
+  /* ── 최상단 고정 안내: 집도의 지시 최우선 ── */
+  .topbar{position:sticky; top:0; z-index:30; background:var(--navy); color:#fff;
+          box-shadow:0 2px 10px rgba(21,43,71,.14)}
+  .topbar-in{max-width:680px; margin:0 auto; padding:9px 20px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap}
+  .topbar b{font-size:12.5px; color:#F0B9A4; letter-spacing:.02em; white-space:nowrap}
+  .topbar span{font-size:12px; color:#DAE2EB; line-height:1.45; flex:1; min-width:200px}
+
+  /* ── 머리글 ── */
+  header.site{padding:22px 0 6px}
+  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
+  .brand span{font-size:13px; color:var(--navy-soft)}
+  .brand .dot{color:var(--sand)}
+
+  /* ── 히어로 ── */
+  .hero{padding:24px 0 4px}
+  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
+  h1{font-size:30px; line-height:1.34; color:var(--navy); margin:10px 0 12px; letter-spacing:-.025em}
+  h1 em{font-style:normal; color:var(--terra)}
+  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 14px}
+  .hero-note{border:1px solid var(--terra-soft); background:var(--cream); border-radius:12px;
+             padding:11px 14px; font-size:13.5px; color:var(--ink); margin:0 0 14px}
+  .hero-note b{color:var(--terra); font-weight:700}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
+        border-radius:999px; padding:6px 13px; transition:border-color .3s var(--ease), color .3s var(--ease)}
+  .chip:hover{border-color:var(--terra-soft); color:var(--navy)}
+
+  /* ── 한눈에 보는 답 (GEO BLUF) ── */
+  .bluf{background:var(--white); border:1px solid var(--sand); border-left:4px solid var(--navy);
+        border-radius:var(--radius); padding:18px 20px; margin:18px 0}
+  .bluf-title{font-size:13px; font-weight:700; color:var(--navy); letter-spacing:.02em; margin-bottom:8px}
+  .bluf ul{margin:0; padding:0; list-style:none}
+  .bluf li{position:relative; padding-left:16px; font-size:14.5px; line-height:1.62; margin:7px 0}
+  .bluf li::before{content:""; position:absolute; left:2px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .bluf b{color:var(--navy); font-weight:700}
+
+  /* ── 카드 ── */
+  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
+               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(21,43,71,.03)}
+  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em; line-height:1.42}
+  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
+          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
+          vertical-align:2px; font-weight:700}
+  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
+
+  /* ── Why: 답변 캡슐 ── */
+  section.why{padding-top:6px}
+  .why h2{font-size:18px; margin:26px 0 8px; padding-top:20px; border-top:1px solid #F0E7DA}
+  .why h2:first-of-type{margin-top:6px; padding-top:0; border-top:0}
+  .capsule{background:var(--green-soft); border-left:3px solid var(--green); border-radius:0 10px 10px 0;
+           padding:11px 14px; font-size:14.5px; line-height:1.62; color:#263A2B; margin:0 0 9px}
+  .capsule b{color:var(--navy)}
+  .why p{margin:0 0 8px; font-size:14.8px}
+  .compare{display:grid; gap:10px; margin:4px 0 10px}
+  .cmp{border:1px solid var(--sand); border-radius:12px; padding:12px 14px; background:var(--ivory)}
+  .cmp h3{margin:0 0 4px; font-size:14.5px; color:var(--navy)}
+  .cmp p{margin:0; font-size:13.8px; color:var(--ink); line-height:1.6}
+  .cmp.ok{border-left:3px solid var(--green)}
+  .cmp.warn{border-left:3px solid var(--terra)}
+
+  /* ── 안전 신호 ── */
+  .flags{display:grid; gap:10px}
+  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
+        padding:13px 14px; background:var(--ivory); cursor:pointer;
+        transition:border-color .28s var(--ease), background .28s var(--ease), transform .28s var(--ease-out)}
+  .flag:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
+              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer;
+              transition:background .2s var(--ease), border-color .2s var(--ease)}
+  .flag input:checked{background:var(--red); border-color:var(--red)}
+  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
+              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .flag.on{background:var(--red-soft); border-color:#DFB5A7}
+  .flag .txt{font-size:14.5px; line-height:1.58}
+  .flag .txt b{color:var(--navy); font-weight:600}
+  .flag .txt small{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+
+  /* ── 경고 패널 ── */
+  .alert{display:none; border:1px solid #DFB5A7; background:var(--red-soft); border-radius:var(--radius);
+         padding:20px; margin:16px 0}
+  .alert.show{display:block; animation:rise .5s var(--ease-out) both}
+  .alert h2{color:var(--red); margin-bottom:8px}
+  .alert h2 .num{background:var(--red)}
+  .alert p{font-size:15px; margin:0 0 10px}
+  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
+  .alert li{margin:4px 0}
+  .alert .urgent{font-weight:700; color:var(--red)}
+
+  /* ── 문항 ── */
+  .q{padding:16px 0; border-bottom:1px solid #F0E7DA}
+  .q:last-of-type{border-bottom:0}
+  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
+  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
+  .opts{display:grid; gap:8px}
+  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
+       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer;
+       transition:border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease-out)}
+  .opt:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
+  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
+             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative;
+             transition:border-width .18s var(--ease), border-color .18s var(--ease)}
+  .opt input:checked{border-color:var(--terra); border-width:5.5px}
+  .opt.on{border-color:var(--terra); background:#fff}
+
+  /* ── 버튼 ── */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
+       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
+       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
+       text-decoration:none; transition:transform .22s var(--ease-out), filter .25s var(--ease), box-shadow .25s var(--ease)}
+  .btn:hover{filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 6px 16px rgba(21,43,71,.14)}
+  .btn:active{transform:translateY(0) scale(.995); box-shadow:none}
+  .btn:focus-visible{outline:2.5px solid var(--terra); outline-offset:3px}
+  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand); box-shadow:none}
+  .btn.secondary:hover{filter:none; border-color:var(--terra-soft); box-shadow:0 4px 12px rgba(21,43,71,.07)}
+  .btn.terra{background:var(--terra)}
+  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
+  .hint.show{display:block; animation:rise .3s var(--ease-out) both}
+
+  /* ── 결과 ── */
+  .result{display:none}
+  .result.show{display:block; animation:rise .55s var(--ease-out) both}
+  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
+                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto;
+                transition:background .4s var(--ease)}
+  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
+  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
+  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
+  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
+  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
+  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
+  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
+        border-radius:50%; background:var(--terra)}
+  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
+           padding:12px 14px; font-size:14px; margin:6px 0 0}
+  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
+  .callout:empty{display:none}
+  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
+             padding:12px 14px; margin-top:12px}
+  .func-note.show{display:block; animation:rise .45s var(--ease-out) both}
+
+  /* ── 맛보기 동작 ── */
+  .ex{display:grid; gap:14px}
+  .ex .figure{margin:0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
+  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
+  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
+  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
+  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
+       border-radius:50%; background:var(--terra-soft); color:#7C3E28; font-size:12px; font-weight:700;
+       display:flex; align-items:center; justify-content:center}
+  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
+  .caution{font-size:13.5px; color:var(--ink-soft); margin-top:9px}
+  .ex-rule{font-size:13px; color:var(--terra); background:var(--red-soft); border-radius:9px;
+           padding:9px 12px; margin-top:10px; font-weight:600}
+  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px;
+          color:var(--ink-soft); background:var(--ivory)}
+  .locked b{color:var(--navy)}
+
+  /* ── 판매 영역 ── */
+  .sales{display:block}
+  .sales.hide{display:none}
+  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
+  .banner .kicker{font-size:12.5px; color:#A9BDD4; letter-spacing:.04em; margin-bottom:6px}
+  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.38; letter-spacing:-.01em}
+  .banner p{margin:0 0 14px; font-size:14px; color:#DAE2EB}
+  .banner .price{font-weight:800; color:#fff}
+  .banner .btn{background:var(--terra)}
+  .banner .soon{font-size:12.5px; color:#A9BDD4; margin-top:10px}
+  .items{display:grid; gap:12px; margin:14px 0 6px}
+  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px;
+        transition:border-color .3s var(--ease), transform .3s var(--ease-out), box-shadow .3s var(--ease)}
+  .item:hover{border-color:var(--terra-soft); transform:translateY(-2px); box-shadow:0 8px 20px rgba(21,43,71,.06)}
+  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
+  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
+  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
+             padding:3px 9px; white-space:nowrap}
+  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
+  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
+  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
+             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
+  .item a.go:hover{border-bottom-color:var(--terra)}
+  .item a.go.wait{opacity:.55; cursor:default; border-bottom-color:var(--sand)}
+  .ad-note{font-size:12px; color:#8B8378; margin:10px 0 0}
+
+  /* ── 근거 ── */
+  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
+
+  /* ── 모달 ── */
+  .modal{position:fixed; inset:0; background:rgba(20,28,40,.55); display:none; z-index:50;
+         padding:16px; overflow-y:auto; opacity:0; transition:opacity .32s var(--ease)}
+  .modal.open{display:block; opacity:1}
+  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
+                padding:22px 20px 26px; position:relative;
+                transform:translateY(14px) scale(.99); opacity:0;
+                transition:transform .42s var(--ease-out), opacity .42s var(--ease-out)}
+  .modal.open .sheet{transform:none; opacity:1}
+  .modal h2{font-size:19px; margin-bottom:4px}
+  .modal .sub{margin-bottom:16px}
+  .paper{border-bottom:1px solid #EFE5D7; padding:14px 0}
+  .paper:last-of-type{border-bottom:0}
+  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
+  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
+  .paper .meta{font-size:12.5px; color:#8B8378; margin-bottom:7px}
+  .paper p{font-size:14px; margin:0 0 8px}
+  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
+  .paper a:hover{border-bottom-color:var(--terra)}
+  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
+         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer;
+         line-height:1; transition:transform .25s var(--ease-out), border-color .25s var(--ease)}
+  .close:hover{transform:rotate(90deg); border-color:var(--terra-soft)}
+  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
+
+  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8B8378}
+  footer.site strong{color:var(--navy)}
+  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
+              color:#5A5A54; margin:16px 0 0}
+
+  @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .ex{grid-template-columns:1fr 1fr; align-items:start}
+    .items{grid-template-columns:1fr 1fr}
+    .compare{grid-template-columns:1fr 1fr}
+    .compare .cmp.wide{grid-column:1 / -1}
+    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
+    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
+    .banner .txt{flex:1}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important; animation-delay:0ms !important;
+      transition-duration:.001ms !important; transition-delay:0ms !important}
+    .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
+    .modal .sheet{transform:none; opacity:1}
+  }
+</style>
+<style id="ia-style">
+/* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
+.ia-crumbs{margin:0;line-height:1.5}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
+.ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
+.ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
+.ia-crumbs a:hover{text-decoration:underline}
+.ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
+.ia-same{padding:4px 0 8px;word-break:keep-all}
+.ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
+.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
+@media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
+.ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
+.ia-same-grid a:hover{border-color:#8FB3A2}
+.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-more:hover{text-decoration:underline}
+</style>
+<script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "무릎", "item": "https://bodychecknote.com/directory/#knee"}, {"@type": "ListItem", "position": 4, "name": "반월상연골 수술 후 재활", "item": "https://bodychecknote.com/meniscus-rehab/"}]}</script>
+<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
+<style id="geo-style">
+/* GEO: BLUF 3줄 요약 (scripts/build_geo.py) */
+.geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-bluf *{box-sizing:border-box}
+.geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
+.geo-bluf strong{color:#0F2238;font-weight:800}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer strong{color:#0F2238;font-weight:800}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
+</style>
+<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/meniscus-rehab/#webpage", "url": "https://bodychecknote.com/meniscus-rehab/", "name": "반월상연골 수술 후 재활 자가 점검 — 절제술·봉합술 언제부터 걸어도 될까 | 다정한 하루", "description": "반월상연골 부분 절제술·봉합술 후 언제부터 걸어도 되는지 5문항으로 확인하고, 오늘 해 볼 대퇴사두근 등척성 수축 한 동작을 바로 해 보세요. 집도의 지시가 언제나 우선입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "반월상연골 수술 후 재활 (부분 절제술·봉합술)", "alternateName": ["반월상연골", "반월상연골 파열", "반월상연골 수술", "반월상연골 봉합술", "반월상연골 절제술", "반월상연골 봉합", "반월판", "Meniscus Repair", "Meniscectomy", "Meniscus Surgery"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "수술 기록에 부분 절제술 또는 봉합술이라고 적혀 있어 언제부터 걷고 굽혀도 되는지 궁금하다"}, {"@type": "MedicalSignOrSymptom", "name": "수술 후 무릎이 붓고 굽힘 범위·체중부하 제한이 있다"}]}, "mainEntity": {"@type": "WebApplication", "name": "반월상연골 수술 후 재활 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-24", "lastReviewed": "2026-12-24", "citation": [{"@type": "CreativeWork", "name": "2024 EU-US 반월상연골 재활 합의 Part I — 절제술·봉합술·재건술 후 관리", "isPartOf": {"@type": "Periodical", "name": "Knee Surg Sports Traumatol Arthrosc"}, "datePublished": "2025"}]}</script>
+<!-- geo:end -->
+</head>
+<body>
+<!-- 상단 고정: 집도의 지시 최우선 -->
+<div class="topbar" role="note">
+  <div class="topbar-in">
+    <b>집도의 지시 최우선</b>
+    <span>수술 방식에 따라 체중부하·굽힘 제한이 다릅니다.</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand">
+      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
+    </div>
+  </header>
+
+  <!-- IA:CRUMB-START -->
+  <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#knee">무릎</a></li><li aria-current="page">반월상연골 수술 후 재활</li></ol></nav>
+  <!-- IA:CRUMB-END -->
+
+  <!-- 안전 신호 안내 (하나라도 해당하면 노출) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
+    <p>하나라도 해당하면 오늘은 운동을 멈추고 담당 집도의나 정형외과에 연락하세요.
+       다리가 붓고 뜨끈하면서 숨이 차거나 가슴이 답답하면 그날 안에 응급 진료를 받으세요.</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">반월상연골 수술 후 재활</div>
+    <h1>반월상연골 수술 후,<br /><em>언제부터 걸어도 될까</em></h1>
+    <p class="lead">수술 방식에 따라 회복 속도가 다릅니다. 5문항으로 확인하세요.</p>
+    <p class="hero-note"><b>집도의 지시 최우선.</b> 지시받은 제한을 먼저 확인하세요.</p>
+    <div class="chips">
+      <span class="chip">5문항 점검</span>
+      <span class="chip">동작 1가지</span>
+    </div>
+  </section>
+
+  <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
+  <section class="geo-bluf" aria-label="3줄 요약">
+    <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-24 · 현직 물리치료사 검수</p>
+    <p><strong>반월상연골 수술 후 언제부터 걷고 굽혀도 되는지 헷갈린다면</strong> 먼저 수술 기록에 적힌 방식을 확인하세요. 부분 절제술은 통증·붓기가 허락하는 만큼 수술 직후부터 걸어 다니고 무릎을 굽혀도 된다는 것이 2025 국제 전문가 합의입니다. 봉합술은 유형에 따라 4~6주 체중부하·각도(0~90°) 제한이 붙을 수 있고, 재활은 세로형 최소 4개월·기타 6~9개월이 걸립니다. 어떤 경우든 담당 집도의의 지시가 우선입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+  </section>
+  <!-- GEO:BLUF-END -->
+
+
+  <!-- GEO 3줄 요약(BLUF): 배포 저장소에서 scripts/build_geo.py 가 data/geo-meta.json 의 bluf 로 이 자리에 주입합니다. -->
+
+  <!-- 1. 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2><span class="num">1</span>먼저, 병원에 가야 할 신호 확인</h2>
+    <p class="sub">하나라도 해당하면 운동을 멈추고 진료를 먼저 받으세요.</p>
+    <div class="flags" id="flags">
+      <label class="flag"><input type="checkbox" data-flag="1" />
+        <span class="txt"><b>다리가 붓고 뜨끈하며, 숨이 차거나 가슴이 답답하다</b>
+          <small>혈전(피떡) 의심</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="2" />
+        <span class="txt"><b>수술 부위가 빨갛고 뜨거우며, 열이 나거나 진물이 난다</b>
+          <small>감염 의심</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="3" />
+        <span class="txt"><b>무릎이 갑자기 잠겨 펴지지 않는다</b>
+          <small>잠김</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="4" />
+        <span class="txt"><b>붓기·통증이 다시 심해지거나 무릎이 굳는다</b>
+          <small>재발성 삼출·통증</small></span></label>
+      <label class="flag"><input type="checkbox" data-flag="5" />
+        <span class="txt"><b>다리가 저리거나 감각이 둔해지고 힘이 빠진다</b>
+          <small>신경 증상</small></span></label>
+    </div>
+  </section>
+
+  <!-- 2. 5문항 -->
+  <section class="card" id="checkCard">
+    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <p class="sub">가까운 답을 골라 주세요.</p>
+    <form id="quiz" novalidate>
+      <div class="q">
+        <div class="qt"><span class="n">1</span><span>수술 종류는?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="a" /><span>절제술</span></label>
+          <label class="opt"><input type="radio" name="q1" value="b" /><span>봉합술</span></label>
+          <label class="opt"><input type="radio" name="q1" value="c" /><span>뿌리·재건·모름</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">2</span><span>수술 후 기간은?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="a" /><span>2주 이내</span></label>
+          <label class="opt"><input type="radio" name="q2" value="b" /><span>2~6주</span></label>
+          <label class="opt"><input type="radio" name="q2" value="c" /><span>6주 이상</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">3</span><span>걷기 지시는?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="a" /><span>제한 없음</span></label>
+          <label class="opt"><input type="radio" name="q3" value="b" /><span>부분·목발</span></label>
+          <label class="opt"><input type="radio" name="q3" value="c" /><span>못 실음·모름</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">4</span><span>굽힘 범위 제한은?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="a" /><span>없음</span></label>
+          <label class="opt"><input type="radio" name="q4" value="b" /><span>0~90°</span></label>
+          <label class="opt"><input type="radio" name="q4" value="c" /><span>더 제한·모름</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="qt"><span class="n">5</span><span>붓기·통증은?</span></div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="a" /><span>없음</span></label>
+          <label class="opt"><input type="radio" name="q5" value="b" /><span>활동 후 붓음</span></label>
+          <label class="opt"><input type="radio" name="q5" value="c" /><span>계속 붓음</span></label>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <button type="submit" class="btn" id="checkBtn">내 단계 확인하기</button>
+        <p class="hint" id="hint">다섯 문항을 모두 골라 주세요.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2><span class="num">3</span>지금 나에게 맞는 순서</h2>
+    <p class="sub" id="resultSub"></p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">B</div>
+      <div class="name"><span id="rTypeName"></span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="callout" id="rNote"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div style="margin-top:18px">
+      <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
+    </div>
+  </section>
+
+  <!-- Why: 원인·해부·수술 방식별 차이 -->
+  <section class="card why" id="whyCard">
+    <h2>반월상연골은 무슨 역할을 하나요?</h2>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>반월상연골은 허벅지뼈와 정강이뼈 사이에 끼어 있는 C자 모양의 물렁뼈로, 무릎에 실리는 충격을 나눠 받치고 관절을 안정시키는 쿠션 역할을 합니다. 무릎이 아프다고 다 반월상연골 문제는 아니며, 무릎 관절염이나 십자인대 손상처럼 비슷하게 아픈 다른 원인도 있습니다. 수술 기록에 적힌 방식(부분 절제술·봉합술·뿌리파열 봉합·재건)에 따라 회복 속도와 지켜야 할 제한이 크게 달라지므로, 먼저 수술 방식을 확인하는 것이 출발점입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
+    <p class="capsule"><b>무릎뼈 사이에서 충격을 나눠 받치고 관절을 안정시키는 쿠션입니다.</b></p>
+
+    <h2>절제술과 봉합술은 왜 다른가요?</h2>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>부분 절제술은 파열된 부분을 잘라내고 남은 연골을 바로 쓰는 수술이어서, 통증과 붓기가 허락하는 만큼 수술 직후부터 전체 체중부하와 무릎을 굽히는 범위가 허용된다는 것이 2025 국제 전문가 합의입니다. 반면 봉합술은 꿰맨 부위가 붙을 때까지 제한이 붙습니다. 합의는 파열 유형별로 4~6주 체중부하·각도 제한(0~90°)을 제시하며, 재활 기간은 세로 파열 최소 4개월, 복합·방사형·뿌리·수평 파열 6~9개월을 참고합니다. 같은 무릎 수술이라도 두 수술의 회복 지침은 완전히 다릅니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
+    <p class="capsule"><b>절제술은 남은 연골을 바로 쓰고, 봉합술은 꿰맨 부위가 붙을 때까지 제한합니다.</b></p>
+
+    <h2>언제부터 굽히고 걸어도 되나요?</h2>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>절제술 후에는 수술 직후부터 통증과 붓기가 허락하는 범위에서 걸어 다니고 무릎을 굽혀도 된다는 것이 국제 전문가 합의의 권고입니다. 목발은 걸음이 정상화될 때까지 잠시 쓰고, 보조기는 필요하지 않습니다. 봉합술 후에는 집도의가 정한 체중부하와 굽힘 각도(예: 4~6주 0~90°)를 지키며, 주수만이 아니라 거의 완전한 무릎 가동범위, 붓기 없음, 허벅지 앞 근육의 조절을 확인해 다음 단계로 올라갑니다. 어떤 경우든 담당 집도의의 지시가 우선입니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
+    <p class="capsule"><b>절제술은 수술 직후부터 통증·붓기가 허락하는 만큼, 봉합술은 집도의가 정한 각도·시점을 지킵니다.</b></p>
+    <p>합의는 주수가 아니라 굽힘 범위·붓기·근육 조절로 단계를 정합니다.</p>
+
+    <h2>봉합 후 피할 동작은?</h2>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>봉합술 후에는 깊은 쪼그려 앉기, 점프, 무릎을 비트는 회전 동작을 최소 4개월 피하라는 것이 합의의 권고입니다. 세로 파열 봉합 기준으로 미니 스쿼트는 4~8주 30°까지, 8~12주 45°까지, 13~16주 60~90°까지 허용하는 식으로 단계를 올립니다. 봉합술 후에는 좌우(내측·외측)보다 파열 유형이 재활을 결정하며, 붓기·통증이 생기면 양을 줄이고 집도의에게 확인합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
+    <p class="capsule"><b>깊은 쪼그려 앉기, 점프, 무릎 회전은 봉합술 후 최소 4개월 피합니다.</b></p>
+
+    <h2>퇴행성 파열도 수술해야 하나요?</h2>
+  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
+  <div class="geo-answer" role="note">
+    <p>나이가 들며 닳아 생긴 퇴행성 반월상연골 파열은 운동을 포함한 비수술 치료가 먼저라는 것이 2025 국제 전문가 합의(근거 높음)입니다. 퇴행성 내측 파열 환자 140명을 12주 감독 하 운동치료와 부분 절제술로 나눈 시험에서 2년째 무릎 기능 점수 차이는 0.9점으로 임상적으로 의미가 없었고, 10년 추적에서도 장기적으로 수술이 운동치료보다 낫다는 근거는 없었습니다. 다만 버킷핸들·완전 방사형 파열, 젊은 환자의 뿌리 파열은 조기 수술이 필요할 수 있으므로 진료로 판단합니다.</p>
+  </div>
+  <!-- GEO:ANS-END -->
+    <p class="capsule"><b>나이가 들며 닳아 생긴 퇴행성 파열은 운동 등 비수술 치료가 먼저입니다.</b></p>
+    <p>12주 운동치료는 부분 절제술과 2년째 기능 점수 차이가 0.9점(임상적 의미 없음)이었고, 10년 추적도 비슷했습니다.</p>
+  </section>
+
+  <!-- 4. 무료 맛보기: 한 동작만 -->
+  <section class="card" id="exCard">
+    <h2><span class="num">4</span>오늘 해 볼 동작 — 대퇴사두근 등척성 수축</h2>
+    <p class="sub">무릎을 펴고 허벅지 앞에 힘을 주는 동작입니다.</p>
+    <div class="ex">
+      <figure class="figure">
+        <img src="./assets/quad-isometric.png" alt="누워서 무릎 아래 수건을 받치고 무릎 뒤쪽을 아래로 누르며 허벅지 앞에 힘을 주는 모습" width="768" height="768" loading="lazy" />
+        <figcaption>무릎 아래 수건을 받치고 무릎 뒤로 누릅니다.</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">
+          <li>바닥에 누워 다리를 펴고 무릎 아래에 수건을 받칩니다.</li>
+          <li>발뒤꿈치로 바닥을 살짝 밀며 <b>무릎 뒤를 수건 쪽으로 눌러</b> 힘을 줍니다.</li>
+          <li>무릎이 펴진 채로 <b>5초간 유지</b>한 뒤 천천히 풉니다.</li>
+          <li>통증이 생기면 멈추고, 세트·횟수는 안내서에 있습니다.</li>
+        </ol>
+        <p class="caution">무릎을 굽히거나 체중을 싣는 동작이 아닙니다.</p>
+        <div class="ex-rule">집도의 지시 최우선 — 수술 방식에 따라 시작 시점과 강도가 다릅니다.</div>
+      </div>
+    </div>
+    <div class="locked">
+      <b>정확한 세트·횟수</b>, <b>1~12주 루틴표</b>, <b>통증 기준</b>, 기록표는 홈케어 안내서(PDF)에 있습니다.
+    </div>
+  </section>
+
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  <div class="sales" id="salesArea">
+    <div class="banner" id="grobleBanner">
+      <div class="txt">
+        <div class="kicker">홈케어 안내서 · PDF</div>
+        <h3>반월상연골 수술 후, 다시 걸어가는 12주</h3>
+        <p>감별표, 1~12주 루틴표, 세트·횟수, 통증 기준, 기록표 — A4 14쪽
+           <span class="price" id="groblePrice">3,000원</span></p>
+      </div>
+      <div>
+        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+        <div class="soon" id="grobleSoon"></div>
+      </div>
+    </div>
+
+    <h2 style="margin:26px 0 4px; font-size:17px">홈케어 준비물</h2>
+    <p class="sub" style="margin-bottom:4px">집도의 허용 범위인지 먼저 확인하세요.</p>
+    <div class="items" id="itemList"></div>
+    <p class="ad-note" id="adNote">구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있습니다.</p>
+  </div>
+
+  <!-- 근거 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
+      근거 논문 보기
+    </button>
+  </div>
+
+  <!-- IA:SAME-START -->
+  <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">
+    <h2 id="ia-same-title">같은 부위 다른 자가체크</h2>
+    <p class="ia-lead">무릎 자가체크 5종 중 함께 보면 좋은 도구입니다.</p>
+    <div class="ia-same-grid">
+      <a href="/koa/"><b>무릎 골관절염(KOA)</b><span>계단 내려갈 때 시큰한 무릎 · 3분 확인</span></a>
+      <a href="/tkr/"><b>무릎 인공관절 수술(TKR)</b><span>무릎 인공관절 수술(TKR) 12주 홈케어</span></a>
+      <a href="/aclr/"><b>전방십자인대 재건술(ACLR)</b><span>수술은 잘 됐는데 무릎이 덜 펴질 때 · ACL 재건술 3분 확인</span></a>
+      <a href="/patellar-tendinopathy/"><b>슬개건병증(점퍼스 니)</b><span>무릎뼈 아래가 아플 때 — 슬개건 12주 홈케어 3분 확인</span></a>
+    </div>
+    <a class="ia-same-more" href="/directory/#knee">무릎 자가체크 5종 전체 보기 →</a>
+  </section>
+  <!-- IA:SAME-END -->
+
+  <div class="disclaimer">
+    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
+    체중부하·보조기는 집도의 지시를 따르세요.
+    다리가 붓고 뜨끈하거나 숨이 차고 가슴이 답답하면 그날 안에, 통증이 심하면 진료를 받으세요.
+  </div>
+
+  <footer class="site">
+    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">자가체크 도구</a><a href="/directory/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">전체 도구 디렉토리</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">문의</a></nav>
+    <strong>다정한 하루</strong> · 물리치료사 미캔러 · bodychecknote.com<br />
+    반월상연골 수술 후 재활 홈케어 안내 · 참고용 정보<br />
+    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </footer>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">어려운 말은 일상어로 풀었습니다. 숫자와 논문 번호는 여기에만 모아 두었으니, 필요할 때 원문을 확인하세요.</p>
+
+    <div class="paper">
+      <div class="kind">국제 전문가 합의 · 수술 후 재활</div>
+      <h3>2024 EU-US 반월상연골 재활 합의 Part I — 절제술·봉합술·재건술 후 관리</h3>
+      <div class="meta">Knee Surg Sports Traumatol Arthrosc 2025;33(8):3002-3013 · 논문 번호 40353298</div>
+      <p>ESSKA·AOSSM·AASPT가 14개국 전문가 67명과 함께 19개 질문에 29개 권고를 냈습니다.
+         절제술 후에는 <b>수술 직후부터 전체 체중부하(근거 높음)와 증상이 허락하는 전체 가동범위(근거 낮음)</b>를 권하며,
+         봉합술 후에는 파열 유형별로 4~6주 체중부하·각도 제한을 제시합니다. 상당수 권고는 전문가 의견 등급입니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40353298/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">국제 전문가 합의 · 예방·비수술·복귀</div>
+      <h3>2024 EU-US 반월상연골 재활 합의 Part II — 예방, 비수술 치료, 스포츠 복귀</h3>
+      <div class="meta">Knee Surg Sports Traumatol Arthrosc 2025;33(8):3014-3024 · 논문 번호 40501314</div>
+      <p>퇴행성 병변에는 <b>비수술 치료(물리치료 포함)를 우선(근거 높음)</b>하도록 권고했습니다.
+         스포츠 복귀는 부분 절제술 4~12주, 봉합술 6~9개월을 참고하며(근거 낮음),
+         시간만으로 결정하지 않고 기준을 함께 봅니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40501314/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">퇴행성 파열 · 환자를 두 군으로 나눈 임상시험 (2년)</div>
+      <h3>운동치료와 부분 절제술을 비교한 OMEX 시험, 2년 결과</h3>
+      <div class="meta">BMJ 2016;354:i3740 · 논문 번호 27440192</div>
+      <p>퇴행성 내측 파열 환자 140명을 12주 감독 하 운동치료와 관절경 부분 절제술로 나눴습니다.
+         2년째 무릎 기능 점수 변화 차이는 <b>0.9점(95% 신뢰구간 −4.3~6.1)</b>으로 임상적으로 의미 있는 차이가 없었고,
+         3개월 근력은 운동군에서 더 좋아졌습니다. 운동군의 19%가 2년 안에 수술로 옮겨 갔습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/27440192/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">퇴행성 파열 · 같은 시험의 10년 추적</div>
+      <h3>OMEX 시험 10년 추적 — 수술과 운동치료의 장기 결과</h3>
+      <div class="meta">Br J Sports Med 2025;59(2):91-98 · 논문 번호 39326908</div>
+      <p>140명을 10년 추적했습니다. 환자 보고 결과와 근력에는 임상적 차이가 없었고 양군 모두 좋아졌으며,
+         방사선상 무릎 관절염 발생은 23%와 20%로 차이가 없었습니다. <b>장기적으로도 수술이 운동치료보다 낫다는 근거는 없습니다.</b></p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/39326908/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">여러 연구를 모은 분석 · 물리치료의 역할</div>
+      <h3>비수술적 퇴행성 반월상연골 병변에서 물리치료 중재의 효과</h3>
+      <div class="meta">Phys Ther 2024;104(5):pzae007 · 논문 번호 38243408</div>
+      <p>무작위 연구 10편, 1,411명을 간접 비교했습니다. 3개월 시점에서 물리치료를 포함하면
+         <b>안정 시 통증 감소와 무릎 펴는 근력 개선이 더 컸습니다</b>. 3개월 이후에는 차이가 없었습니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/38243408/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">봉합술 후 재활 · 체계적 고찰</div>
+      <h3>단독 반월상연골 봉합술 후 재활 프로토콜의 비교</h3>
+      <div class="meta">Orthop J Sports Med 2025;13(7):23259671251357513 · 논문 번호 40717830</div>
+      <p>10편, 313명을 정리했습니다. 봉합 부위가 다시 찢어지는 비율은 급속 체중부하 24.1%, 제한 체중부하 28.3%,
+         수정 점진적 프로그램 4.3%였고, 급속군에서 환자 보고 점수가 더 높았습니다.
+         <b>한 가지 프로토콜만이 정답은 아니며, 유형과 지시에 맞춘 진행이 중요합니다.</b></p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/40717830/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <div class="paper">
+      <div class="kind">뿌리파열 봉합 후 재활 · 체계적 고찰과 메타분석</div>
+      <h3>내측 반월상연골 후방 뿌리파열 봉합 후 재활</h3>
+      <div class="meta">Knee Surg Sports Traumatol Arthrosc 2026;34(7):2647-2660 · 논문 번호 42299826</div>
+      <p>31편을 정리했습니다. 수술 후 무릎 기능 점수와 통증은 뚜렷하게 좋아졌지만, <b>재활 방법과 결과 사이의 연관성은 확인되지 않았습니다</b>.
+         미국 코호트에서는 보조기를 6주 이상 쓰는 경우가 더 흔했습니다. 그래서 재활은 집도의 지시에 맞춰 개별적으로 정합니다.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/42299826/" target="_blank" rel="noopener nofollow">원문 보기</a>
+    </div>
+
+    <p class="note">효과 크기와 함께 <b>근거의 수준(높음 · 보통 · 낮음 · 전문가 의견)</b>을 같이 보아야 합니다.
+      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 담당 집도의의 몫입니다.</p>
+  </div>
+</div>
+
+<script>
+/* ──────────────────────────────────────────────────────────────
+   배포 경로 슬러그: /meniscus-rehab
+   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
+   · groble.url      : 그로블 상품 주소 (비워 두면 버튼이 '준비 중'으로 표시)
+   · coupang[].url   : 쿠팡 파트너스 링크 (채우면 '쿠팡에서 가격 보기 →'가 활성화)
+   · visible         : false 로 바꾸면 해당 영역이 화면에서 사라집니다
+   ────────────────────────────────────────────────────────────── */
+var SITE_CONFIG = {
+  slug: "/meniscus-rehab",
+  groble: {
+    url: "https://www.groble.im/products/Au476y", // 그로블 발행 완료 (2026-12-24, Au476y, 3,000원)
+    label: "안내서 보기",
+    price: "3,000원",
+    visible: true
+  },
+  coupang: [
+    {
+      id: "hinged-brace",
+      name: "각도조절 무릎 보조기 (힌지형)",
+      tag: "굽힘 각도 제한 보조",
+      desc: "무릎 굽힘 각도를 잠가 둘 수 있는 보조기입니다. 봉합술 후 집도의가 각도와 착용 시간을 정해 준 경우에만 사용합니다.",
+      why: "보조기 필요 여부와 각도는 집도의 판단입니다. 사기 전에 착용 시간과 각도를 먼저 확인하고, 제품 상세 문구를 그대로 따르지 마세요.",
+      url: "https://link.coupang.com/a/jJxKDquatM", // 각도조절 무릎 보조기(힌지형) — 2026-12-24 수령
+      visible: true
+    },
+    {
+      id: "loop-band",
+      name: "루프형 저항 밴드 (가벼운 강도)",
+      tag: "근력 운동 보조",
+      desc: "허벅지·엉덩이 근육을 깨우고 한 발 조절을 연습할 때 쓰는 가벼운 탄성 밴드입니다.",
+      why: "회복기에는 허벅지 앞쪽과 엉덩이 근육을 함께 강화합니다. 무리한 강도보다 가벼운 밴드로 정확한 동작을 먼저 익히세요.",
+      url: "https://link.coupang.com/a/jqAFEKApjM", // 기존 검증 링크 재활용 (루프형 저항 밴드)
+      visible: true
+    }
+  ],
+  adNote: "구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요."
+};
+
+/* ══════════ 판정 로직 (화면과 분리 · 전수 시험 대상) ══════════ */
+// >>>LOGIC-START
+var ANSWER_SCORES = {
+  q1: { a: 0, b: 1, c: 2 },   // 수술 방식 (절제 / 봉합 / 뿌리·재건·모름)
+  q2: { a: 0, b: 1, c: 2 },   // 수술 후 기간
+  q3: { a: 0, b: 1, c: 2 },   // 체중부하 지시
+  q4: { a: 0, b: 1, c: 2 },   // 굽힘 범위 제한
+  q5: { a: 0, b: 1, c: 2 }    // 붓기 · 통증
+};
+
+var PHASE_TEXT = {
+  A: "지금은 집도의 지시 확인이 먼저인 구간입니다",
+  B: "지금은 보호기 — 붓기 조절과 대퇴사두근 깨우기가 먼저인 구간입니다",
+  C: "지금은 회복기 — 근력과 한 발 조절을 올려 갈 구간입니다"
+};
+
+function computeResult(answers) {
+  var s = { surgery: 0, time: 0, wb: 0, rom: 0, swell: 0 };
+  var keys = ["q1", "q2", "q3", "q4", "q5"];
+  var fields = ["surgery", "time", "wb", "rom", "swell"];
+  for (var i = 0; i < keys.length; i++) {
+    var pick = answers[keys[i]];
+    var add = ANSWER_SCORES[keys[i]];
+    s[fields[i]] = (pick && typeof add[pick] === "number") ? add[pick] : 0;
+  }
+  s.total = s.time + s.wb + s.rom + s.swell;
+
+  var type;
+  if (s.swell === 2 || s.wb === 2 || s.rom === 2 || (s.surgery === 2 && answers.q2 === "a")) {
+    type = "A";                                  // 계속 붓거나·체중부하 불가·각도 불확실·초기 뿌리/재건
+  } else if (s.time === 2 && s.wb === 0) {
+    type = "C";                                  // 6주 이상 + 제한 없이 체중부하
+  } else if (s.surgery === 0 && s.time === 1 && s.wb === 0 && s.rom === 0) {
+    type = "C";                                  // 절제술 2~6주 + 제한 없음
+  } else {
+    type = "B";                                  // 보호기 · 기초 다지기
+  }
+
+  return {
+    type: type,
+    scores: s,
+    phase: PHASE_TEXT[type] || PHASE_TEXT.B,
+    early: answers.q2 === "a",
+    repair: answers.q1 === "b",
+    meniscectomy: answers.q1 === "a",
+    swelling: s.swell,
+    needRecord: (type !== "A")
+  };
+}
+
+/* 안전 신호가 켜져 있거나 A형이면 판매 · 제휴 영역을 숨긴다 */
+function shouldHideSales(isRedFlag, resultType) {
+  return isRedFlag === true || resultType === "A";
+}
+// <<<LOGIC-END
+
+var TYPE_INFO = {
+  A: {
+    badge: "A",
+    color: "#A23F2E",
+    name: "집도의 확인 먼저형",
+    desc: "수술 방식·제한이 확정되지 않았거나 붓기·통증이 계속되는 상태 — 오늘은 확인이 먼저입니다",
+    lines: [
+      "<b>지금은 운동을 늘리기보다 담당 집도의·재활팀에 확인하는 것이 먼저</b>입니다.",
+      "확인할 것: 수술 방식(절제·봉합·뿌리파열·재건), 체중을 실어도 되는 시점, 무릎을 굽혀도 되는 각도, 보조기 착용.",
+      "허락받은 범위 안에서 아래 4번 <b>대퇴사두근 등척성 수축</b>만 힘을 낮게 해 보세요. 범위를 넘기거나 통증이 생기면 멈춥니다.",
+      "붓기·통증이 계속되거나 무릎이 잠기면 진료를 받으세요."
+    ],
+    warn: "다리가 붓고 뜨끈하거나 숨이 차고 가슴이 답답하면 그날 안에 응급 진료를 받으세요."
+  },
+  B: {
+    badge: "B",
+    color: "#152B47",
+    name: "보호기 · 기초 다지기형",
+    desc: "수술 직후~제한이 남아 있는 구간 — 붓기 조절과 대퇴사두근 깨우기에 집중합니다",
+    lines: [
+      "오늘의 중심은 <b>붓기 조절과 대퇴사두근 깨우기</b>입니다. 아래 4번 등척성 수축을 가장 먼저 하세요.",
+      "체중부하·굽힘 각도는 <b>집도의 지시를 그대로</b> 따릅니다. 지시된 제한을 넘기지 않습니다.",
+      "운동 중 <b>통증 3점 이하</b>, 다음 날 아침 붓기·통증이 늘지 않으면 같은 양을 유지합니다.",
+      "정확한 세트·횟수, 주차별 루틴, 기록표는 홈케어 안내서(PDF)에 있습니다."
+    ],
+    warn: "붓기가 늘거나 무릎이 잠기고, 다리가 저리면 운동을 멈추고 진료를 받으세요."
+  },
+  C: {
+    badge: "C",
+    color: "#4C6B52",
+    name: "회복기 · 근력 늘리기형",
+    desc: "제한이 풀리고 붓기가 가라앉은 구간 — 근력과 한 발 조절을 올려 갑니다",
+    lines: [
+      "이제 <b>근력과 한 발 균형</b>을 조금씩 올릴 때입니다. 운동 중 통증 3점 이하를 지키세요.",
+      "깊은 쪼그려 앉기, 점프, 무릎을 비트는 회전 동작은 봉합술 후 <b>최소 4개월</b> 피합니다.",
+      "다음 날 붓기·통증이 늘면 한 단계 낮추고, 스포츠 복귀는 시간이 아니라 기준과 집도의 확인으로 결정합니다.",
+      "주차별 루틴·세트·횟수·12주 기록표는 홈케어 안내서(PDF)에 있습니다."
+    ],
+    warn: "운동 후 통증이 24시간 넘게 남거나 붓기가 늘면 한 단계 낮추고, 이어지면 진료를 받으세요."
+  }
+};
+
+/* ══════════ 화면 ══════════ */
+(function () {
+  var flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
+  var alertBox = document.getElementById("redAlert");
+  var salesArea = document.getElementById("salesArea");
+  var resultCard = document.getElementById("resultCard");
+  var hint = document.getElementById("hint");
+  var quiz = document.getElementById("quiz");
+  var resultType = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { reduceMotion = false; }
+
+  function scrollTo(el) {
+    if (!el || !el.scrollIntoView) return;
+    try { el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+
+  function anyFlag() {
+    var on = false;
+    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) { on = true; } }
+    return on;
+  }
+
+  function refreshSales() {
+    var hide = shouldHideSales(anyFlag(), resultType);
+    salesArea.classList.toggle("hide", hide);
+  }
+
+  function refreshFlags() {
+    for (var i = 0; i < flagBoxes.length; i++) {
+      var box = flagBoxes[i];
+      var label = box.closest ? box.closest(".flag") : null;
+      if (label) label.classList.toggle("on", box.checked);
+    }
+    var on = anyFlag();
+    var wasOn = alertBox.classList.contains("show");
+    alertBox.classList.toggle("show", on);
+    if (on) {
+      resultCard.classList.remove("show");
+      resultType = null;
+      if (!wasOn) scrollTo(alertBox);
+    }
+    refreshSales();
+  }
+
+  for (var f = 0; f < flagBoxes.length; f++) {
+    flagBoxes[f].addEventListener("change", refreshFlags);
+  }
+
+  var allRadios = document.querySelectorAll(".opt input");
+  for (var r = 0; r < allRadios.length; r++) {
+    allRadios[r].addEventListener("change", function () {
+      var group = quiz.querySelectorAll('input[name="' + this.name + '"]');
+      for (var g = 0; g < group.length; g++) {
+        var box = group[g].closest ? group[g].closest(".opt") : null;
+        if (box) box.classList.toggle("on", group[g].checked);
+      }
+    });
+  }
+
+  function readAnswers() {
+    var answers = {};
+    var keys = ["q1", "q2", "q3", "q4", "q5"];
+    for (var k = 0; k < keys.length; k++) {
+      var el = quiz.querySelector('input[name="' + keys[k] + '"]:checked');
+      if (el) answers[keys[k]] = el.value;
+    }
+    return answers;
+  }
+
+  quiz.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (anyFlag()) { scrollTo(alertBox); return; }
+    var answers = readAnswers();
+    if (!answers.q1 || !answers.q2 || !answers.q3 || !answers.q4 || !answers.q5) {
+      hint.classList.add("show");
+      return;
+    }
+    hint.classList.remove("show");
+    renderResult(computeResult(answers), answers);
+  });
+
+  function renderResult(res, answers) {
+    resultType = res.type;
+    var info = TYPE_INFO[res.type];
+    var badge = document.getElementById("rTypeBadge");
+    badge.textContent = info.badge;
+    badge.style.background = info.color;
+    document.getElementById("rTypeName").textContent = info.name;
+    document.getElementById("rTypeDesc").textContent = info.desc;
+    document.getElementById("resultSub").textContent = res.phase;
+    document.getElementById("rScores").innerHTML =
+      '<span class="score">수술 방식 ' + res.scores.surgery + "점</span>" +
+      '<span class="score">지난 기간 ' + res.scores.time + "점</span>" +
+      '<span class="score">체중부하 ' + res.scores.wb + "점</span>" +
+      '<span class="score">굽힘 범위 ' + res.scores.rom + "점</span>" +
+      '<span class="score">' + (res.swelling === 2 ? "붓기 지속" : "붓기 양호") + "</span>";
+    var items = [];
+    for (var i = 0; i < info.lines.length; i++) {
+      items.push("<li>" + info.lines[i] + "</li>");
+    }
+    document.getElementById("rDo").innerHTML = items.join("");
+    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 알리세요</b> · " + info.warn;
+
+    var noteEl = document.getElementById("rNote");
+    var notes = [];
+    if (res.type !== "A" && res.repair) {
+      notes.push("<b>봉합술을 받으셨습니다.</b> 파열 유형(세로·복합·방사형·수평·뿌리)에 따라 체중부하·각도 제한이 달라집니다. 지시받은 제한을 먼저 확인하세요.");
+    }
+    if (res.type !== "A" && res.swelling === 1) {
+      notes.push("<b>활동 후 붓는다면</b> 그날 운동량이 조금 많았을 수 있습니다. 다음 날 붓기가 늘면 한 단계 낮추세요.");
+    }
+    if (res.type !== "A" && res.early) {
+      notes.push("<b>수술 후 2주 이내</b>에는 붓기 조절과 상처 회복이 우선입니다. 무리한 가동 범위 운동은 피하세요.");
+    }
+    noteEl.innerHTML = notes.join(" ");
+    noteEl.style.display = notes.length ? "block" : "none";
+
+    var fn = document.getElementById("rFunc");
+    if (res.type !== "A") {
+      fn.innerHTML = "<b>기록이 판단을 쉽게 만듭니다.</b> 매주 같은 요일에 운동 전후 통증(0~10점)과 붓기를 적어 두세요. " +
+        "늘려도 되는지, 줄여야 하는지가 숫자로 보입니다. 출력용 12주 기록표는 안내서 13쪽에 있습니다.";
+      fn.classList.add("show");
+    } else {
+      fn.classList.remove("show");
+      fn.innerHTML = "";
+    }
+    resultCard.classList.add("show");
+    refreshSales();
+    scrollTo(resultCard);
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    quiz.reset();
+    var opts = document.querySelectorAll(".opt");
+    for (var i = 0; i < opts.length; i++) { opts[i].classList.remove("on"); }
+    resultCard.classList.remove("show");
+    resultType = null;
+    refreshSales();
+    scrollTo(document.getElementById("checkCard"));
+  });
+
+  /* 판매 영역 그리기 */
+  (function renderSales() {
+    var g = SITE_CONFIG.groble;
+    var banner = document.getElementById("grobleBanner");
+    if (!g || g.visible === false) {
+      banner.style.display = "none";
+    } else {
+      document.getElementById("groblePrice").textContent = g.price || "";
+      var btn = document.getElementById("grobleBtn");
+      var soon = document.getElementById("grobleSoon");
+      if (g.url) {
+        btn.textContent = g.label || "안내서 보기";
+        btn.href = g.url;
+      } else {
+        btn.removeAttribute("href");
+        btn.style.opacity = ".55";
+        btn.style.cursor = "default";
+        btn.textContent = g.label || "안내서 보기";
+        soon.textContent = "판매 링크를 준비 중입니다.";
+      }
+    }
+
+    var list = document.getElementById("itemList");
+    var items = [];
+    for (var i = 0; i < (SITE_CONFIG.coupang || []).length; i++) {
+      if (SITE_CONFIG.coupang[i].visible !== false) items.push(SITE_CONFIG.coupang[i]);
+    }
+    if (!items.length) {
+      document.getElementById("adNote").style.display = "none";
+    }
+    var html = "";
+    for (var j = 0; j < items.length; j++) {
+      var it = items[j];
+      var link = it.url
+        ? '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>'
+        : '<a class="go wait">판매 링크 준비 중</a>';
+      html += '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
+        "<p>" + it.desc + "</p>" +
+        '<div class="why"><b style="color:#152B47">왜 추천하나요</b> · ' + it.why + "</div>" +
+        link + "</div>";
+    }
+    list.innerHTML = html;
+    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
+  })();
+
+  /* 근거 모달 */
+  var modal = document.getElementById("evidenceModal");
+  var lastFocus = null;
+  document.getElementById("openEvidence").addEventListener("click", function () {
+    lastFocus = this;
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeModal() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById("closeEvidence").addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
