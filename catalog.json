@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T00:54:29+09:00",
+  "updated_at": "2026-12-25T01:02:53+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1020,8 +1020,8 @@
         "Coracohumeral ligament"
       ],
       "part": "관절·근육",
-      "status": "rnd_pending",
-      "web_url": null,
+      "status": "live",
+      "web_url": "https://bodychecknote.com/shoulder-er-horabd/",
       "groble_url": "https://www.groble.im/products/4EZKBV",
       "youtube_url": null,
       "tiktok_url": null,
@@ -1030,11 +1030,15 @@
       "tistory_url": null,
       "coupang_links": [
         {
-          "name": "탄력 저항 밴드 (루프·튜빙 밴드)",
+          "name": "탄력 저항 밴드",
           "url": "https://link.coupang.com/a/juvnzsT6B2"
+        },
+        {
+          "name": "스트레칭 밴드",
+          "url": "https://link.coupang.com/a/jKptK4rdjo"
         }
       ],
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     }
   ]
 }
