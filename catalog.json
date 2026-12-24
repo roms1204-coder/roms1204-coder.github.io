@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T10:33:36+09:00",
+  "updated_at": "2026-12-24T12:26:23+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 28,
+  "count": 29,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -238,8 +238,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/neck/",
       "groble_url": "https://www.groble.im/products/f4Nvge",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/EEaakJt345I",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722434751667260692",
       "coupang_links": [
         {
           "name": "탄력 밴드(저항 밴드) 세트",
@@ -250,7 +250,7 @@
           "url": "https://link.coupang.com/a/jwa67PKvHE"
         }
       ],
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "2026-12-16-tkr",
@@ -273,8 +273,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/tkr/",
       "groble_url": "https://www.groble.im/products/hr2wft",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/tOseZNn1xGk",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7722341801729805588",
       "coupang_links": [
         {
           "name": "무릎 전용 냉찜질 랩 (젤 아이스팩)",
@@ -285,7 +285,7 @@
           "url": "https://link.coupang.com/a/jwLGsnBf0C"
         }
       ],
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "2026-12-17-tennis-elbow",
@@ -618,7 +618,7 @@
       "updated_at": "2026-12-19"
     },
     {
-      "id": "rnd-meniscus-rehab",
+      "id": "2026-12-24-meniscus-rehab",
       "slug": "meniscus-rehab",
       "title_ko": "반월상연골 봉합·절제술 후 재활",
       "aliases": [
@@ -637,13 +637,22 @@
         "Meniscus Tear"
       ],
       "part": "수술 후 재활",
-      "status": "rnd_pending",
-      "web_url": null,
-      "groble_url": null,
+      "status": "live",
+      "web_url": "https://bodychecknote.com/meniscus-rehab/",
+      "groble_url": "https://www.groble.im/products/Au476y",
       "youtube_url": null,
       "tiktok_url": null,
-      "coupang_links": [],
-      "updated_at": "2026-12-19"
+      "coupang_links": [
+        {
+          "name": "각도조절 무릎 보조기 (힌지형)",
+          "url": "https://link.coupang.com/a/jJxKDquatM"
+        },
+        {
+          "name": "루프형 저항 밴드 (가벼운 강도)",
+          "url": "https://link.coupang.com/a/jqAFEKApjM"
+        }
+      ],
+      "updated_at": "2026-12-24"
     },
     {
       "id": "rnd-gtps",
@@ -876,6 +885,35 @@
         }
       ],
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-cervical-radiculopathy",
+      "slug": "cervical-radiculopathy",
+      "title_ko": "경추 신경근병증 (Cervical Radiculopathy · 팔·손 저림)",
+      "aliases": [
+        "경추 신경근병증",
+        "목디스크",
+        "경추간판 탈출증",
+        "신경근병증",
+        "팔 저림",
+        "Cervical Radiculopathy",
+        "cervical radicular pain",
+        "radiculopathy",
+        "Spurling"
+      ],
+      "part": "신경",
+      "status": "rnd_pending",
+      "web_url": "https://bodychecknote.com/cervical-radiculopathy/",
+      "groble_url": "https://www.groble.im/products/RtkrzG",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "coupang_links": [
+        {
+          "name": "경추 베개(목 지지 베개)",
+          "url": "https://link.coupang.com/a/jwa67PKvHE"
+        }
+      ],
+      "updated_at": "2026-12-24"
     }
   ]
 }
