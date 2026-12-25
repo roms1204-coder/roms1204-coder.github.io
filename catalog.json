@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T11:46:47+09:00",
+  "updated_at": "2026-12-26T06:00:38+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -111,8 +111,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/pttd/",
       "groble_url": "https://www.groble.im/products/da4XsY",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/lILgHpMQ1vY",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7723214167276195093",
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
@@ -126,7 +126,7 @@
           "url": "https://link.coupang.com/a/jqAFEKApjM"
         }
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "2026-12-13-cnslbp",
@@ -149,8 +149,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/cnslbp/",
       "groble_url": "https://www.groble.im/products/aUETpJ",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/yr2n5vjxxA4",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7723180741764386068",
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
@@ -164,7 +164,7 @@
           "url": "https://link.coupang.com/a/jrSbqLFGh2"
         }
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "2026-12-14-rcrsp",
@@ -922,8 +922,8 @@
       "groble_url": "https://www.groble.im/products/axTGpJ",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
+      "insta_url": "https://www.instagram.com/p/DhYqFF9o8_s/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhYqh53Ejp0",
       "tistory_url": null,
       "coupang_links": [
         {
@@ -935,7 +935,7 @@
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "2026-12-23-hip-oa",
