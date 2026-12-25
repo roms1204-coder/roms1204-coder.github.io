@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T01:02:53+09:00",
+  "updated_at": "2026-12-25T09:39:42+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -886,9 +886,9 @@
       "groble_url": "https://www.groble.im/products/CF5NEY",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhWdEfQgZdz/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhWfz0xjFaU",
+      "tistory_url": "https://book-start.tistory.com/20",
       "coupang_links": [
         {
           "name": "슬개 스트랩",
@@ -899,7 +899,7 @@
           "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
-      "updated_at": "2026-12-21"
+      "updated_at": "2026-12-25"
     },
     {
       "id": "2026-12-22-lss",
