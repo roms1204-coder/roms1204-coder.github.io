@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T09:39:42+09:00",
+  "updated_at": "2026-12-25T10:31:09+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 30,
+  "count": 31,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1036,6 +1036,39 @@
         {
           "name": "스트레칭 밴드",
           "url": "https://link.coupang.com/a/jKptK4rdjo"
+        }
+      ],
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-mtss",
+      "slug": "mtss",
+      "title_ko": "내측 경골 스트레스 증후군(MTSS · 정강이 통증)",
+      "aliases": [
+        "정강이 통증",
+        "정강이 스트레스 증후군",
+        "shin splints",
+        "Medial Tibial Stress Syndrome",
+        "LIMP",
+        "tibial loading pain"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/mtss/",
+      "groble_url": "https://www.groble.im/products/BVTYKG",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 지지 깔창(과회내 교정용)",
+          "url": "https://link.coupang.com/a/jyGlVy8W0O"
+        },
+        {
+          "name": "저항 밴드(루프밴드) 세트",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
         }
       ],
       "updated_at": "2026-12-25"
