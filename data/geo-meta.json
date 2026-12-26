@@ -85,7 +85,7 @@
         "손가락을 펼 때 손바닥 뿌리에서 딸깍 걸림",
         "아침에 손가락이 굽은 채 굳음"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": "trigger-finger",
       "webapp_name": "방아쇠수지 3분 자가체크",
@@ -126,7 +126,7 @@
         "발 안쪽 통증",
         "서 있으면 아치가 내려앉는 느낌"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": "pttd",
       "webapp_name": "후경골근 건기능장애 3분 자가체크",
@@ -167,7 +167,7 @@
         "3개월 넘게 이어지는 허리 통증",
         "검사에서 특별한 원인이 보이지 않는 허리 통증"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": "cnslbp",
       "webapp_name": "비특이적 만성 요통 3분 상태 확인",
@@ -208,7 +208,7 @@
         "팔을 어깨 위로 들 때 찌릿한 어깨 통증",
         "밤에 쑤시는 어깨 통증"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "회전근개 어깨 통증 3분 상태 확인",
@@ -231,7 +231,7 @@
         "계단 내려갈 때 시큰한 무릎 통증",
         "오래 앉았다 일어설 때 아픈 무릎"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "무릎 골관절염 3분 상태 확인",
@@ -254,7 +254,7 @@
         "목이 뻐근함",
         "고개 돌리기 힘듦"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "비특이적 경부통 3분 상태 확인",
@@ -277,7 +277,7 @@
         "팔꿈치 바깥쪽 통증",
         "물건을 쥐거나 악수할 때 찌릿한 팔꿈치 통증"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "테니스 엘보 3분 상태 확인",
@@ -300,7 +300,7 @@
         "수술 후 무릎 붓기와 통증",
         "무릎이 덜 펴지고 허벅지 힘이 약함"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "무릎 인공관절 수술 후 5문항 자가 점검",
@@ -323,7 +323,7 @@
         "수술 후 허리 통증과 뻣뻣함",
         "수술 후 다리 저림의 회복"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "허리 디스크 수술 후 5문항 자가 점검",
@@ -346,7 +346,7 @@
         "아침 첫발에 찌릿한 발바닥 뒤꿈치 통증",
         "몇 걸음 걸으면 줄어드는 아침 통증"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "족저근막염 5문항 자가 점검",
@@ -369,7 +369,7 @@
         "뒤꿈치뼈 위 2~6cm 통증",
         "아침 첫발 뻣뻣함"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": "achilles",
       "webapp_name": "아킬레스 힘줄 5문항 자가 점검",
@@ -410,7 +410,7 @@
         "허벅지 뒤 통증",
         "무릎을 펴거나 앉았다 일어날 때 당기는 느낌"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "햄스트링 좌상 5문항 자가 점검",
@@ -433,7 +433,7 @@
         "수술 후 무릎 붓기",
         "무릎이 끝까지 펴지지 않음"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "전방십자인대 재건술 5문항 자가 점검",
@@ -456,7 +456,7 @@
         "밤에 엄지·검지·중지가 저려 깸",
         "손을 털면 나아지는 손 저림"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "손목터널증후군 5문항 자가 점검",
@@ -479,7 +479,7 @@
         "발목을 삐끗한 뒤 오래가는 붓기",
         "발목이 자꾸 꺾여 불안한 느낌"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "외측 발목 염좌 5문항 자가 점검",
@@ -502,7 +502,7 @@
         "팔이 안 올라감",
         "밤에 아픈 어깨"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "유착성 관절낭염 5문항 자가 점검",
@@ -525,7 +525,7 @@
         "무릎뼈 아래 통증",
         "점프·착지·계단에서 시큰한 무릎"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
       "en_slug": null,
       "webapp_name": "슬개건병증 5문항 자가 점검",
@@ -551,7 +551,7 @@
         "걷거나 서 있을 때 엉덩이·다리가 무겁고 저리고 아프다가 앉거나 앞으로 숙이면 좋아지는 증상",
         "걸으면 아파서 쉬어 가며 걷는 간헐성 파행"
       ],
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-23",
       "date_modified": "2026-12-23",
       "en_slug": null,
       "webapp_name": "요추 척추관 협착증 5문항 자가 점검",
