@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "regions": [
+    {"key": "neck", "label": "목·어깨"},
+    {"key": "arm", "label": "팔꿈치·손목·손"},
+    {"key": "back-hip", "label": "허리·엉덩이"},
+    {"key": "knee", "label": "무릎"},
+    {"key": "foot", "label": "발목·발"},
+    {"key": "postop", "label": "수술 후 재활"}
+  ],
+  "natures": [
+    {"key": "pain", "label": "통증·근육"},
+    {"key": "nerve", "label": "저림·신경"},
+    {"key": "postop", "label": "수술 후 재활"}
+  ]
+}

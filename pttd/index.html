@@ -640,7 +640,7 @@
               자가체크 시작하기
               <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v13M5 11l5 5 5-5"/></svg>
             </a>
-            <button class="btn btn-ghost" type="button" id="btn-evidence" aria-haspopup="dialog" aria-controls="evidence-modal">근거 논문 보기</button>
+            <button class="btn btn-ghost" type="button" id="btn-evidence" aria-haspopup="dialog" aria-controls="evidence-modal">근거 요약 보기</button>
           </div>
           <p class="hero-note">
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="10" height="7" rx="2"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>
@@ -813,8 +813,8 @@
               <h3><span class="num">2</span>2주 동안 해볼 것</h3>
               <div class="docgrid">
                 <div class="doc"><span class="ic">①</span><span>걷기는 짧게 자주(10~15분), 평지 위주로 나눕니다.</span></div>
-                <div class="doc"><span class="ic">②</span><span>아침 첫발이 아프면 일어나기 전 발목 돌리기 10회.</span></div>
-                <div class="doc"><span class="ic">③</span><span>발가락으로 수건 잡기 20초 × 3회로 발 근육을 깨웁니다.</span></div>
+                <div class="doc"><span class="ic">②</span><span>아침 첫발이 아프면 일어나기 전 발목 돌리기.</span></div>
+                <div class="doc"><span class="ic">③</span><span>발가락으로 수건 잡기로 발 근육을 깨웁니다.</span></div>
               </div>
             </div>
             <div class="block">
@@ -931,7 +931,6 @@
             <h3>Ross 등, 2018 · 체계적 문헌고찰 (RCT 3편 · 93명)</h3>
           </div>
           <p>편심성 강화 + 스트레칭 + 보조기를 함께한 쪽이 구심성 운동이나 스트레칭·보조기만 한 쪽보다 통증·기능에서 중간 정도(SMD 0.6~1.2) 더 좋았습니다. 다만 운동 용량 보고가 거의 없어 표준 프로토콜은 아직 없습니다.</p>
-          <p class="paper-cite">BMJ Open Sport Exerc Med. 2018;4(1):e000430 · PMID 30271611</p>
         </article>
         <article class="paper">
           <div class="paper-head">
@@ -939,7 +938,6 @@
             <h3>Gómez-Jurado 등, 2021 · 체계적 문헌고찰 (RCT 4편 · 186명)</h3>
           </div>
           <p>1·2단계에서 아치 지지 인솔이 통증을 줄였고, 개인에 맞춘 내측 아치 지지가 평평한 인솔보다 효과적이었습니다. 운동과 함께 쓸 때 효과가 더 컸습니다.</p>
-          <p class="paper-cite">Clin Rehabil. 2021;35(2):159–168 · PMID 33040609</p>
         </article>
         <article class="paper">
           <div class="paper-head">
@@ -947,7 +945,6 @@
             <h3>Rehman 등, 2024 · 진단 정확도 체계적 문헌고찰 (12편)</h3>
           </div>
           <p>MRI가 힘줄 파열을 민감도 최대 95%, 특이도 최대 100%, 정확도 96%로 봤습니다. 초음파 민감도는 80%였습니다.</p>
-          <p class="paper-cite">Eur Radiol. 2024;34(5):3513–3523 · PMID 37889271</p>
         </article>
       </div>
     </div>
@@ -1066,30 +1063,32 @@
   <div class="modal-panel">
     <div class="modal-head">
       <div>
-        <span class="modal-kicker">근거 논문</span>
-        <h2 id="modal-title">숫자로 확인한 세 편</h2>
+        <span class="modal-kicker">근거 요약</span>
+        <h2 id="modal-title">근거 핵심 결론</h2>
       </div>
       <button class="modal-x" type="button" aria-label="닫기" data-close>✕</button>
     </div>
-    <div class="modal-body">
+        <div class="modal-body">
       <div class="modal-block">
-        <h3>① 운동 — RCT 3편 · 93명</h3>
-        <p>Ross MH 등. Exercise for posterior tibial tendon dysfunction: a systematic review of randomised clinical trials and clinical guidelines. BMJ Open Sport Exerc Med 2018;4:e000430. (PMID 30271611)</p>
-        <p>편심성 강화 조합이 통증·장애에서 SMD 0.6~1.2의 중간 효과. 운동 처방 파라미터 보고는 부족.</p>
+        <h3>근거 개요 — 운동·인솔·영상 진단을 다룬 체계적 문헌고찰을 바탕으로</h3>
+        <p>후경골근 건기능장애의 운동·인솔·영상 진단을 다룬 체계적 문헌고찰을 바탕으로 현직 물리치료사가 일상어로 정리했습니다.
+         상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 담았습니다.</p>
       </div>
       <div class="modal-block">
-        <h3>② 인솔 — RCT 4편 · 186명</h3>
-        <p>Gómez-Jurado I 등. Orthotic treatment for stage I and II posterior tibial tendon dysfunction. Clin Rehabil 2021;35(2):159–168. (PMID 33040609)</p>
-        <p>개인 맞춤 내측 아치 지지가 평평한 인솔보다 통증 감소에 우수, 운동 병용 시 효과 증가.</p>
+        <h3>핵심 결론 ① — 운동: 편심성 강화 조합이 중간 정도 효과</h3>
+        <p><b>운동 처방 용량 보고가 거의 없어 표준 프로토콜은 아직 없습니다.</b> 무작위 연구 3편·93명 정리에서 편심성 강화 + 스트레칭 + 보조기를 함께한 쪽이 구심성 운동이나 스트레칭·보조기만 한 쪽보다 통증·기능에서 중간 정도 더 좋았습니다. 다만 운동 용량 보고가 거의 없어 표준 프로토콜은 아직 없습니다.</p>
       </div>
       <div class="modal-block">
-        <h3>③ 영상 — 12편</h3>
-        <p>Rehman M 등. Diagnostic efficacy of posterior tibialis tendon dysfunction. Eur Radiol 2024;34(5):3513–3523. (PMID 37889271)</p>
-        <p>MRI 민감도 최대 95%, 특이도 최대 100%, 정확도 96%. 초음파 민감도 80%.</p>
+        <h3>핵심 결론 ② — 인솔: 개인 맞춤 내측 아치 지지</h3>
+        <p><b>평평한 인솔보다 통증 감소에 우수하고, 운동과 함께 쓸 때 효과가 더 컸습니다.</b> 무작위 연구 4편·186명 정리에서 1·2단계에서 아치 지지 인솔이 통증을 줄였고, 개인에 맞춘 내측 아치 지지가 평평한 인솔보다 효과적이었습니다. 운동과 함께 쓸 때 효과가 더 컸습니다.</p>
       </div>
-      <p class="modal-note">논문은 결론만 인용했습니다. 진단과 치료 결정은 진찰과 영상을 함께 보고 판단해야 합니다.</p>
+      <div class="modal-block">
+        <h3>핵심 결론 ③ — 영상 진단</h3>
+        <p><b>MRI가 힘줄 파열을 높은 민감도·특이도로 봤고, 초음파 민감도는 80%였습니다.</b> 진단 정확도 고찰(12편)에서 MRI가 힘줄 파열을 민감도 최대 95%, 특이도 최대 100%, 정확도 96%로 봤고 초음파 민감도는 80%였습니다. 논문은 결론만 인용했습니다 — 진단과 치료 결정은 진찰과 영상을 함께 보고 판단해야 합니다.</p>
+      </div>
+      <p class="modal-note">어려운 말은 일상어로 풀었습니다. 이 페이지에는 결론 요약만 두었고, 상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 있습니다.</p>
     </div>
-    <div class="modal-foot">
+<div class="modal-foot">
       <button class="btn btn-primary" type="button" data-close>확인했습니다</button>
     </div>
   </div>

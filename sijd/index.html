@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -18,328 +19,32 @@
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://bodychecknote.com/sijd/" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<style>
-  :root{
-    --ivory:#FBF8F3; --cream:#F3EBDD; --sand:#E3D5C2; --navy:#152B47; --navy-soft:#3D5473;
-    --terra:#B65C43; --terra-soft:#E8C6B4; --green:#4C6B52; --green-soft:#DDE5DB;
-    --red:#A23F2E; --red-soft:#F2D9D1; --ink:#33332F; --ink-soft:#5A5A54; --white:#fff;
-    --radius:16px;
-    --ease:cubic-bezier(.22,.61,.36,1);
-    --ease-out:cubic-bezier(.16,1,.3,1);
-    --ease-soft:cubic-bezier(.4,0,.2,1);
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
-  body{
-    margin:0; background:var(--ivory); color:var(--ink);
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
-    font-size:16px; line-height:1.72;
-  }
-  .wrap{max-width:680px; margin:0 auto; padding:0 20px 64px}
-  a{color:var(--terra)}
-  ::selection{background:var(--terra-soft); color:var(--navy)}
-
-  /* ── 머리글 ── */
-  header.site{padding:22px 0 6px}
-  .brand{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
-  .brand strong{font-size:15px; color:var(--navy); letter-spacing:-.01em}
-  .brand span{font-size:13px; color:var(--navy-soft)}
-  .brand .dot{color:var(--sand)}
-
-  /* ── 히어로 ── */
-  .hero{padding:26px 0 6px}
-  .eyebrow{font-size:13px; font-weight:700; color:var(--terra); letter-spacing:.02em}
-  h1{font-size:30px; line-height:1.34; color:var(--navy); margin:10px 0 12px; letter-spacing:-.025em}
-  h1 em{font-style:normal; color:var(--terra)}
-  .lead{font-size:16px; color:var(--navy-soft); margin:0 0 18px}
-  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:6px}
-  .chip{font-size:13px; color:var(--ink-soft); border:1px solid var(--sand); background:var(--white);
-        border-radius:999px; padding:6px 13px; transition:border-color .3s var(--ease), color .3s var(--ease)}
-  .chip:hover{border-color:var(--terra-soft); color:var(--navy)}
-
-  /* ── 카드 ── */
-  section.card{background:var(--white); border:1px solid var(--sand); border-radius:var(--radius);
-               padding:22px 20px; margin:18px 0; box-shadow:0 1px 0 rgba(21,43,71,.03)}
-  h2{font-size:19px; color:var(--navy); margin:0 0 6px; letter-spacing:-.01em}
-  h2 .num{display:inline-flex; width:26px; height:26px; border-radius:8px; background:var(--terra);
-          color:#fff; font-size:14px; align-items:center; justify-content:center; margin-right:9px;
-          vertical-align:2px; font-weight:700}
-  .sub{font-size:14px; color:var(--ink-soft); margin:0 0 16px}
-
-  /* ── 안전 신호 ── */
-  .flags{display:grid; gap:10px}
-  .flag{display:flex; gap:11px; align-items:flex-start; border:1px solid var(--sand); border-radius:12px;
-        padding:13px 14px; background:var(--ivory); cursor:pointer;
-        transition:border-color .28s var(--ease), background .28s var(--ease), transform .28s var(--ease-out)}
-  .flag:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
-  .flag input{appearance:none; -webkit-appearance:none; width:21px; height:21px; border:1.6px solid var(--sand);
-              border-radius:6px; margin:2px 0 0; flex:0 0 auto; background:#fff; position:relative; cursor:pointer;
-              transition:background .2s var(--ease), border-color .2s var(--ease)}
-  .flag input:checked{background:var(--red); border-color:var(--red)}
-  .flag input:checked::after{content:""; position:absolute; left:6px; top:2px; width:6px; height:11px;
-              border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg)}
-  .flag.on{background:var(--red-soft); border-color:#DFB5A7}
-  .flag .txt{font-size:14.5px; line-height:1.58}
-  .flag .txt b{color:var(--navy); font-weight:600}
-  .flag .txt small{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
-
-  /* ── 경고 패널 ── */
-  .alert{display:none; border:1px solid #DFB5A7; background:var(--red-soft); border-radius:var(--radius);
-         padding:20px; margin:16px 0}
-  .alert.show{display:block; animation:rise .5s var(--ease-out) both}
-  .alert h2{color:var(--red); margin-bottom:8px}
-  .alert h2 .num{background:var(--red)}
-  .alert p{font-size:15px; margin:0 0 10px}
-  .alert ul{margin:0 0 12px; padding-left:18px; font-size:14.5px}
-  .alert li{margin:4px 0}
-  .alert .urgent{font-weight:700; color:var(--red)}
-
-  /* ── 문항 ── */
-  .q{padding:16px 0; border-bottom:1px solid #F0E7DA}
-  .q:last-of-type{border-bottom:0}
-  .q .qt{font-size:15.5px; font-weight:600; color:var(--navy); margin-bottom:10px; display:flex; gap:8px}
-  .q .qt .n{color:var(--terra); font-weight:700; flex:0 0 auto}
-  .opts{display:grid; gap:8px}
-  .opt{display:flex; gap:10px; align-items:center; border:1px solid var(--sand); background:var(--ivory);
-       border-radius:12px; padding:12px 14px; font-size:14.5px; cursor:pointer;
-       transition:border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease-out)}
-  .opt:hover{border-color:var(--terra-soft); transform:translateY(-1px)}
-  .opt input{appearance:none; -webkit-appearance:none; width:19px; height:19px; border:1.6px solid var(--sand);
-             border-radius:50%; margin:0; flex:0 0 auto; background:#fff; position:relative;
-             transition:border-width .18s var(--ease), border-color .18s var(--ease)}
-  .opt input:checked{border-color:var(--terra); border-width:5.5px}
-  .opt.on{border-color:var(--terra); background:#fff}
-
-  /* ── 버튼 ── */
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; width:100%;
-       border:0; border-radius:14px; padding:16px 18px; font-size:16.5px; font-weight:700;
-       background:var(--navy); color:#fff; cursor:pointer; font-family:inherit; letter-spacing:-.01em;
-       text-decoration:none; transition:transform .22s var(--ease-out), filter .25s var(--ease), box-shadow .25s var(--ease)}
-  .btn:hover{filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 6px 16px rgba(21,43,71,.14)}
-  .btn:active{transform:translateY(0) scale(.995); box-shadow:none}
-  .btn:focus-visible{outline:2.5px solid var(--terra); outline-offset:3px}
-  .btn.secondary{background:var(--white); color:var(--navy); border:1.4px solid var(--sand); box-shadow:none}
-  .btn.secondary:hover{filter:none; border-color:var(--terra-soft); box-shadow:0 4px 12px rgba(21,43,71,.07)}
-  .btn.terra{background:var(--terra)}
-  .hint{font-size:13px; color:var(--red); text-align:center; margin-top:10px; display:none}
-  .hint.show{display:block; animation:rise .3s var(--ease-out) both}
-
-  /* ── 결과 ── */
-  .result{display:none}
-  .result.show{display:block; animation:rise .55s var(--ease-out) both}
-  .rtype{display:flex; align-items:center; gap:12px; margin-bottom:14px}
-  .rtype .badge{width:52px; height:52px; border-radius:14px; display:flex; align-items:center;
-                justify-content:center; color:#fff; font-weight:800; font-size:17px; flex:0 0 auto;
-                transition:background .4s var(--ease)}
-  .rtype .name{font-size:19px; font-weight:700; color:var(--navy); line-height:1.35}
-  .rtype .name small{display:block; font-size:13px; font-weight:500; color:var(--ink-soft); margin-top:3px}
-  .scores{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px}
-  .score{font-size:12.5px; color:var(--ink-soft); background:var(--cream); border-radius:8px; padding:5px 10px}
-  .result ul.do{margin:0 0 14px; padding:0; list-style:none}
-  .result ul.do li{position:relative; padding-left:22px; font-size:15px; margin:8px 0}
-  .result ul.do li::before{content:""; position:absolute; left:4px; top:10px; width:7px; height:7px;
-        border-radius:50%; background:var(--terra)}
-  .callout{border-left:3px solid var(--terra); background:var(--cream); border-radius:0 10px 10px 0;
-           padding:12px 14px; font-size:14px; margin:6px 0 0}
-  .callout.warn{border-left-color:var(--red); background:var(--red-soft)}
-  .callout:empty{display:none}
-  .func-note{display:none; font-size:14px; background:var(--green-soft); border-radius:10px;
-             padding:12px 14px; margin-top:12px}
-  .func-note.show{display:block; animation:rise .45s var(--ease-out) both}
-
-  /* ── 맛보기 동작 ── */
-  .ex{display:grid; gap:14px}
-  .ex .figure{margin:0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
-  .ex .figure img{width:100%; height:auto; display:block; border-radius:8px}
-  .ex .figure figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
-  .steps{counter-reset:s; list-style:none; padding:0; margin:0; font-size:15px}
-  .steps li{counter-increment:s; position:relative; padding-left:30px; margin:7px 0}
-  .steps li::before{content:counter(s); position:absolute; left:0; top:1px; width:21px; height:21px;
-       border-radius:50%; background:var(--terra-soft); color:#7C3E28; font-size:12px; font-weight:700;
-       display:flex; align-items:center; justify-content:center}
-  .dose{font-size:14px; color:var(--navy); background:var(--cream); border-radius:10px; padding:10px 13px; margin-top:12px}
-  .caution{font-size:13.5px; color:var(--ink-soft); margin-top:9px}
-  .locked{margin-top:16px; border:1px dashed var(--sand); border-radius:12px; padding:14px; font-size:14px;
-          color:var(--ink-soft); background:var(--ivory)}
-  .locked b{color:var(--navy)}
-
-  /* ── 판매 영역 ── */
-  .sales{display:block}
-  .sales.hide{display:none}
-  .banner{background:var(--navy); color:#fff; border-radius:var(--radius); padding:22px 20px; margin:18px 0}
-  .banner .kicker{font-size:12.5px; color:#A9BDD4; letter-spacing:.04em; margin-bottom:6px}
-  .banner h3{margin:0 0 8px; font-size:20px; line-height:1.38; letter-spacing:-.01em}
-  .banner p{margin:0 0 14px; font-size:14px; color:#DAE2EB}
-  .banner .price{font-weight:800; color:#fff}
-  .banner .btn{background:var(--terra)}
-  .banner .soon{font-size:12.5px; color:#A9BDD4; margin-top:10px}
-  .items{display:grid; gap:12px; margin:14px 0 6px}
-  .item{border:1px solid var(--sand); background:var(--white); border-radius:14px; padding:16px;
-        transition:border-color .3s var(--ease), transform .3s var(--ease-out), box-shadow .3s var(--ease)}
-  .item:hover{border-color:var(--terra-soft); transform:translateY(-2px); box-shadow:0 8px 20px rgba(21,43,71,.06)}
-  .item .top{display:flex; justify-content:space-between; gap:10px; align-items:baseline}
-  .item h4{margin:0 0 6px; font-size:16px; color:var(--navy)}
-  .item .tag{font-size:11.5px; color:var(--terra); border:1px solid var(--terra-soft); border-radius:999px;
-             padding:3px 9px; white-space:nowrap}
-  .item p{margin:0 0 8px; font-size:14px; color:var(--ink-soft)}
-  .item .why{font-size:13px; color:var(--ink-soft); background:var(--ivory); border-radius:8px; padding:9px 11px}
-  .item a.go{display:inline-block; margin-top:11px; font-size:14px; font-weight:700; color:var(--navy);
-             text-decoration:none; border-bottom:2px solid var(--terra-soft); padding-bottom:2px}
-  .item a.go:hover{border-bottom-color:var(--terra)}
-  .item a.go.wait{opacity:.55; cursor:default; border-bottom-color:var(--sand)}
-  .ad-note{font-size:12px; color:#8B8378; margin:10px 0 0}
-
-  /* ── 근거 ── */
-  .evidence-btn{display:flex; justify-content:center; margin:22px 0 6px}
-
-  /* ── 모달 ── */
-  .modal{position:fixed; inset:0; background:rgba(20,28,40,.55); display:none; z-index:50;
-         padding:16px; overflow-y:auto; opacity:0; transition:opacity .32s var(--ease)}
-  .modal.open{display:block; opacity:1}
-  .modal .sheet{background:var(--ivory); border-radius:18px; max-width:640px; margin:24px auto 40px;
-                padding:22px 20px 26px; position:relative;
-                transform:translateY(14px) scale(.99); opacity:0;
-                transition:transform .42s var(--ease-out), opacity .42s var(--ease-out)}
-  .modal.open .sheet{transform:none; opacity:1}
-  .modal h2{font-size:19px; margin-bottom:4px}
-  .modal .sub{margin-bottom:16px}
-  .paper{border-bottom:1px solid #EFE5D7; padding:14px 0}
-  .paper:last-of-type{border-bottom:0}
-  .paper .kind{font-size:11.5px; color:var(--terra); font-weight:700; letter-spacing:.02em}
-  .paper h3{font-size:16px; color:var(--navy); margin:4px 0 2px; line-height:1.45}
-  .paper .meta{font-size:12.5px; color:#8B8378; margin-bottom:7px}
-  .paper p{font-size:14px; margin:0 0 8px}
-  .paper a{font-size:13.5px; font-weight:700; text-decoration:none; border-bottom:2px solid var(--terra-soft)}
-  .paper a:hover{border-bottom-color:var(--terra)}
-  .close{position:absolute; top:12px; right:14px; border:1px solid var(--sand); background:var(--white);
-         width:36px; height:36px; border-radius:50%; font-size:18px; color:var(--navy); cursor:pointer;
-         line-height:1; transition:transform .25s var(--ease-out), border-color .25s var(--ease)}
-  .close:hover{transform:rotate(90deg); border-color:var(--terra-soft)}
-  .note{font-size:13px; color:var(--ink-soft); margin-top:14px}
-
-  footer.site{border-top:1px solid var(--sand); margin-top:26px; padding-top:20px; font-size:13px; color:#8B8378}
-  footer.site strong{color:var(--navy)}
-  .disclaimer{background:var(--cream); border-radius:12px; padding:14px 16px; font-size:13.5px;
-              color:#5A5A54; margin:16px 0 0}
-
-  @keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
-
-  @media (min-width:560px){
-    h1{font-size:36px}
-    .ex{grid-template-columns:1fr 1fr; align-items:start}
-    .items{grid-template-columns:1fr 1fr}
-    .banner{display:flex; gap:22px; align-items:center; justify-content:space-between}
-    .banner .btn{width:auto; padding:15px 22px; white-space:nowrap}
-    .banner .txt{flex:1}
-  }
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{animation-duration:.001ms !important; animation-delay:0ms !important;
-      transition-duration:.001ms !important; transition-delay:0ms !important}
-    .btn:hover,.item:hover,.flag:hover,.opt:hover{transform:none; box-shadow:none}
-    .modal .sheet{transform:none; opacity:1}
-  }
-
-  /* ── 해부 도해 카드 ── */
-  .anat{display:grid; grid-template-columns:1fr; gap:14px; align-items:start}
-  .anat figure{margin:0 auto; max-width:190px; width:100%}
-  .anat figure img{width:100%; height:auto; display:block; border-radius:10px; background:var(--white)}
-  .anat h2{margin-bottom:8px}
-  .anat p{font-size:14.5px; margin:0 0 9px; color:var(--ink)}
-  .anat p:last-child{margin-bottom:0}
-  .anat .small{font-size:12.5px; color:var(--ink-soft)}
-  @media (min-width:560px){
-    .anat{grid-template-columns:132px 1fr; gap:20px; align-items:center}
-    .anat figure{max-width:none; margin:0}
-  }
-
-  /* 단독 figure(활주 1단계)도 카드 폭에 맞춘다 */
-  .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
-  .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
-  .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
-
-  /* 해부 도해(라벨 포함 780px)를 읽을 수 있는 크기로 */
-  .anat figure{max-width:340px}
-  @media (min-width:720px){ .anat{grid-template-columns:1fr; gap:16px} .anat figure{max-width:440px; margin:0 auto} }
-  /* 단독 figure(무료 맛보기)도 카드 폭에 맞춘다 */
-  .figure.standalone{margin:14px 0 0; border:1px solid var(--sand); border-radius:12px; background:var(--white); padding:8px}
-  .figure.standalone img{width:100%; height:auto; display:block; border-radius:8px}
-  .figure.standalone figcaption{font-size:12.5px; color:var(--ink-soft); padding:7px 4px 2px}
-  /* Why 해설 소제목 */
-  .why h3{font-size:14.5px; color:#152B47; margin:16px 0 6px; letter-spacing:-.2px}
-  .why p{margin:0 0 9px}
-  .why .pick{display:inline-block; background:#F3EBDD; color:#8E4530; font-weight:700; border-radius:6px; padding:1px 7px; margin-right:4px}
-</style>
-<!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
-<style id="geo-style">
-/* GEO: BLUF 3줄 요약 (scripts/build_geo.py) */
-.geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-bluf *{box-sizing:border-box}
-.geo-bluf p{margin:0;font-size:15px;line-height:1.74}
-.geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
-.geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
-.geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
-/* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
-.geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
-@media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
-</style>
-<script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/sijd/#webpage", "url": "https://bodychecknote.com/sijd/", "name": "앉았다 일어서면 한쪽 엉덩이가 아플 때 — 천장관절 통증 5문항 자가 점검 | 다정한 하루", "description": "허리 아래 한쪽 엉덩이 위가 아프고 앉았다 일어서기·돌아눕기·계단·양말 신기에서 불편한 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, ‘틀어짐 교정’ 대신 오늘 해 볼 무릎 아래 수건 받치고 골반 기울임·복식 호흡을 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "천장관절 통증·기능장애(SIJD · 엉치엉덩관절 통증)", "alternateName": ["천장관절 통증", "천장관절 기능장애", "엉치엉덩관절 통증", "엉치엉덩관절", "골반 통증", "한쪽 엉덩이 통증", "Sacroiliac Joint Pain", "Sacroiliac Joint Dysfunction", "SIJD", "SIJ"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆이 아프다"}, {"@type": "MedicalSignOrSymptom", "name": "앉았다 일어서기·돌아눕기·계단·양말 신기에서 아프고 걸으면 편해진다"}]}, "mainEntity": {"@type": "WebApplication", "name": "천장관절 통증 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-26", "lastReviewed": "2026-12-26", "citation": [{"@type": "CreativeWork", "name": "천장관절 복합체 통증에 대한 다학제 국제 합의 지침", "isPartOf": {"@type": "Periodical", "name": "Pain Med"}, "datePublished": "2025"}]}</script>
-<!-- geo:end -->
-<style id="ia-style">
-/* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
-.ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
-.ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
-.ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
-.ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
-.ia-crumbs a:hover{text-decoration:underline}
-.ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
-.ia-same{padding:4px 0 8px;word-break:keep-all}
-.ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
-.ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
-@media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
-.ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
-.ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
-.ia-same-more:hover{text-decoration:underline}
-</style>
-<script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "허리·엉덩이", "item": "https://bodychecknote.com/directory/#back-hip"}, {"@type": "ListItem", "position": 4, "name": "천장관절 통증(SIJD)", "item": "https://bodychecknote.com/sijd/"}]}</script>
+<link rel="stylesheet" href="../assets/tool.css" />
+<script type="application/ld+json" id="ld-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/sijd/#webpage", "url": "https://bodychecknote.com/sijd/", "name": "앉았다 일어서면 한쪽 엉덩이가 아플 때 — 천장관절 통증 5문항 자가 점검 | 다정한 하루", "description": "허리 아래 한쪽 엉덩이 위가 아프고 앉았다 일어서기·돌아눕기·계단·양말 신기에서 불편한 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, ‘틀어짐 교정’ 대신 오늘 해 볼 무릎 아래 수건 받치고 골반 기울임·복식 호흡을 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "천장관절 통증·기능장애(SIJD · 엉치엉덩관절 통증)", "alternateName": ["천장관절 통증", "천장관절 기능장애", "엉치엉덩관절 통증", "엉치엉덩관절", "골반 통증", "한쪽 엉덩이 통증", "Sacroiliac Joint Pain", "Sacroiliac Joint Dysfunction", "SIJD", "SIJ"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆이 아프다"}, {"@type": "MedicalSignOrSymptom", "name": "앉았다 일어서기·돌아눕기·계단·양말 신기에서 아프고 걸으면 편해진다"}]}, "mainEntity": {"@type": "WebApplication", "name": "천장관절 통증 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-26", "lastReviewed": "2026-12-26", "citation": [{"@type": "CreativeWork", "name": "천장관절 복합체 통증에 대한 다학제 국제 합의 지침", "isPartOf": {"@type": "Periodical", "name": "Pain Med"}, "datePublished": "2025"}]}</script>
+<script type="application/ld+json" id="ld-breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "허리·엉덩이", "item": "https://bodychecknote.com/directory/#back-hip"}, {"@type": "ListItem", "position": 4, "name": "천장관절 통증(SIJD)", "item": "https://bodychecknote.com/sijd/"}]}</script>
+<script type="application/ld+json" id="ld-faq">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "모바일로 바로 볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 결제 후 그로블에서 PDF 파일을 바로 내려받아 스마트폰·태블릿·PC 어디서든 열어 볼 수 있습니다. 14쪽 분량이라 이동 중에도 부담이 적고, 기록표는 인쇄해서 종이에 적어도 좋습니다."}}, {"@type": "Question", "name": "병원 진료 대신인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 이 안내서는 참고용 홈케어 정보이며 진단·치료를 대신하지 않습니다. 발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애 같은 신호가 있으면 운동을 멈추고 진료를 먼저 받으세요."}}, {"@type": "Question", "name": "기존 무료 글과 뭐가 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "무료 자가체크는 원인 이해(Why)와 안전 신호, 오늘 1동작까지를 다룹니다. 안내서는 1일 차부터 12주까지 무엇을 어떤 순서로 할지, 12주 진행표·기록표·도구 근거·Q&A까지 담은 실행편(How)입니다."}}]}</script>
 </head>
 <body>
-<div class="wrap">
+<div class="page">
 
   <header class="site">
-    <div class="brand">
-      <strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span>
-    </div>
+    <div class="brand"><strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span></div>
   </header>
 
-  <!-- IA:CRUMB-START -->
-  <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#back-hip">허리·엉덩이</a></li><li aria-current="page">천장관절 통증(SIJD)</li></ol></nav>
-  <!-- IA:CRUMB-END -->
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/directory/">전체 도구</a></li>
+      <li><a href="/directory/#back-hip">허리·엉덩이</a></li>
+      <li aria-current="page">천장관절 통증(SIJD)</li>
+    </ol>
+  </nav>
 
-  <!-- 안전 신호 안내 (하나라도 해당하면 노출) -->
+  <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
   <div class="alert" id="redAlert" role="alert" aria-live="assertive">
     <h2><span class="num">!</span>지금은 운동보다 병원이 먼저입니다</h2>
-    <p>아래 항목 중 하나라도 해당한다면 <b>오늘은 운동을 미루고</b> 정형외과·재활의학과·응급실에 먼저 가 보세요.
-       같은 &lsquo;한쪽 엉덩이가 아프다&rsquo;도 원인이 다르면 해야 할 일이 달라집니다.</p>
-    <ul>
-      <li><b>대소변 조절이 안 되거나 안장(회음부) 감각이 저하되고</b>, 양쪽 다리 힘이 빠집니다.</li>
-      <li><b>발열·오한·국소 열감·붓기</b>가 있거나, <b>낙상·교통사고 뒤 체중을 실을 수 없습니다</b>.</li>
-      <li><b>40세 이전 발병, 아침 강직 30분 이상, 운동하면 좋아지고</b> 밤에 아프며 번갈아 아픈 엉덩이입니다(눈 염증·장 질환·건선).</li>
-      <li><b>야간통·체중 감소·암 병력</b>, 점점 심해지는 비전형 통증이 있습니다.</li>
-      <li><b>다리 저림·감각이상·힘이 빠짐</b>이 무릎 아래로 내려갑니다.</li>
-      <li>4~6주 보존적 관리에도 <b>전혀 좋아지지 않거나 자꾸 재발합니다</b>.</li>
-    </ul>
+    <p>아래 항목 중 하나라도 해당한다면 <b>오늘은 운동을 미루고</b> 정형외과·재활의학과·응급실에 먼저 가 보세요. 같은 &lsquo;한쪽 엉덩이가 아프다&rsquo;도 원인이 다르면 해야 할 일이 달라집니다.</p>
+    <ul><li><b>대소변 조절이 안 되거나 안장(회음부) 감각이 저하되고</b>, 양쪽 다리 힘이 빠집니다.</li><li><b>발열·오한·국소 열감·붓기</b>가 있거나, <b>낙상·교통사고 뒤 체중을 실을 수 없습니다</b>.</li><li><b>40세 이전 발병, 아침 강직 30분 이상, 운동하면 좋아지고</b> 밤에 아프며 번갈아 아픈 엉덩이입니다(눈 염증·장 질환·건선).</li><li><b>야간통·체중 감소·암 병력</b>, 점점 심해지는 비전형 통증이 있습니다.</li><li><b>다리 저림·감각이상·힘이 빠짐</b>이 무릎 아래로 내려갑니다.</li><li>4~6주 보존적 관리에도 <b>전혀 좋아지지 않거나 자꾸 재발합니다</b>.</li></ul>
     <p class="urgent">대소변 조절 장애·안장 감각 저하, 발열·외상 뒤 체중부하 불가가 있으면 지체 없이 응급 진료를 받으세요.</p>
     <p style="margin-bottom:0">진료로 다른 원인을 확인하고 허락을 받은 뒤, 아래 점검과 운동을 다시 시작하시면 됩니다.</p>
   </div>
@@ -347,164 +52,162 @@
   <section class="hero">
     <div class="eyebrow">천장관절 통증 · 엉치엉덩관절 통증</div>
     <h1>앉았다 일어서면,<br /><em>한쪽 엉덩이가 아플 때</em></h1>
-    <p class="lead">허리 아래 한쪽 엉덩이 위가 아프고, 앉았다 일어서기·침대에서 돌아눕기·계단·양말 신기에서 불편하다가 걸으면 편해집니다.
-       천장관절 통증이 의심될 때 5문항으로 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘 바로 해 볼 것(무릎 아래 수건 받치고 골반 기울임·복식 호흡)을 시작하세요.</p>
-    <div class="chips">
-      <span class="chip">5문항 점검 · 3분</span>
-      <span class="chip">유형별 우선순위</span>
-      <span class="chip">안전 신호 6가지</span>
-      <span class="chip">무료 · 로그인 불필요</span>
-    </div>
+    <p class="lead">허리 아래 한쪽 엉덩이 위가 아프고, 앉았다 일어서기·침대에서 돌아눕기·계단·양말 신기에서 불편하다가 걸으면 편해집니다. 천장관절 통증이 의심될 때 5문항으로 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘 바로 해 볼 것(무릎 아래 수건 받치고 골반 기울임·복식 호흡)을 시작하세요.</p>
+    <div class="chips"><span class="chip">5문항 점검 · 3분</span><span class="chip">유형별 우선순위</span><span class="chip">안전 신호 6가지</span><span class="chip">무료 · 로그인 불필요</span></div>
   </section>
 
-  <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
+  <!-- BLUF 3줄 요약 -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-26 · 현직 물리치료사 검수</p>
     <p><strong>허리뼈 맨 아래 한쪽 엉덩이 위가 아프고, 앉았다 일어서기·침대에서 돌아눕기·계단·양말 신기에서 불편하다가 걸으면 편해지면</strong> 천장관절 통증을 먼저 의심합니다. ‘골반이 틀어졌다’기보다 인대의 안정과 엉덩이·복부·골반바닥 근육의 힘이 함께 약해져 부하가 몰리는 문제이므로, 운동이 본체이고 도수치료는 단기 촉매, 테이핑은 효과가 없습니다. 오늘은 무릎 아래 수건 받치고 골반 기울임·복식 호흡부터 시작하세요. 대소변 장애·회음부 감각 저하·양쪽 다리 힘 빠짐·발열·외상·야간통·체중 감소·40세 이전 아침 강직 30분 이상이 있으면 운동보다 진료가 먼저입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
   </section>
-  <!-- GEO:BLUF-END -->
 
-
-  <!-- 0. 왜 아픈가 (Why 해설) -->
+  <!-- 0. Why 해설 -->
   <section class="card why" id="whyCard">
-    <div class="anat">
-      <figure>
-        <img src="./assets/sijd-anatomy.png" alt="뒤에서 본 골반 해부 도해: 1 천장관절(붉은 부위), 2 후방 천장인대, 3 귀 모양 관절면 확대, 4 다열근·척추세움근" width="440" height="306" loading="lazy" />
-      </figure>
-      <div>
-        <h2>‘골반이 틀어졌다’기보다, 골반 고리가 부하를 나누지 못할 때</h2>
-        <p>천장관절은 엉치뼈 옆면과 골반의 엉덩뼈가 맞닿는 관절입니다. 움직임은 굽힘-폄 약 3°, 축회전 약 1.5°로 아주 미세하지만, 서고 걷고 계단을 오를 때 체중을 척추에서 다리로 넘기는 중심입니다. 흔히 ‘골반이 틀어졌다’고 하지만, 실제로는 인대가 만드는 안정(형태 폐쇄)과 엉덩이·복부·골반바닥 근육이 관절을 눌러 주는 힘(힘 폐쇄)이 함께 약해졌을 때 한쪽 엉덩이 위가 아파집니다.</p>
-        <h3><span class="pick">①</span>‘틀어짐’보다 부하 전달·힘 폐쇄의 문제</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>천장관절은 엉치뼈 옆면과 엉덩뼈가 맞닿는 관절로, 움직임은 굽힘-폄 약 3°, 축회전 약 1.5°로 아주 미세하지만 서고 걷고 계단을 오를 때 체중을 척추에서 다리로 넘기는 중심입니다. 귀 모양 관절면과 후방 천장인대가 만드는 기본 안정(형태 폐쇄) 위에, 엉덩큰근·엉덩중간근·복부 심부근·다열근·골반바닥근이 관절을 눌러 주는 힘(힘 폐쇄)이 더해집니다. 이 힘이 약하거나 타이밍이 늦으면 한쪽 골반이 처지고 부하가 몰립니다. 2025년 국제 합의 지침은 관절 안과 관절 밖이 함께 관여하는 ‘복합체 통증’으로 정리했습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>엉치뼈와 엉덩뼈의 귀 모양 관절면이 맞물리고 후방 천장인대가 관절을 덮어 기본 안정을 만듭니다. 여기에 엉덩큰근·엉덩중간근, 복부 심부근과 다열근, 골반바닥근이 함께 힘을 주어 관절을 서로 누르면, 한쪽 다리에 체중이 실릴 때 생기는 전단력을 견딜 수 있습니다. 이 힘이 약하거나 타이밍이 늦으면 한쪽 골반이 처지고 몸통이 흔들려 천장관절에 부하가 몰립니다. 2025년 국제 합의 지침은 이 통증을 관절 안(관절낭·연골)과 관절 밖(인대·근육·신경)이 함께 관여하는 ‘복합체 통증’으로 정리했습니다.</p>
-        <h3><span class="pick">②</span>어떤 장면에서 아픈가 — 허리 아래 한쪽 엉덩이</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>통증은 허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆에 흔하고 샅고랑이나 허벅지 뒤로 번지기도 합니다. 앉았다 일어서기, 침대에서 돌아눕기, 계단, 양말 신기, 한 발로 서기에서 아프고 걸으면 편해지는 경우가 많습니다. 기계적 요통 환자의 15~30%에서 천장관절이 통증원으로 추정되고, 임신 중 골반 통증은 약 20%, 요추 유합술 뒤 천골까지 유합한 경우 새 천장관절 통증이 32.9%까지 보고됩니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>통증은 허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆에 흔하고, 샅고랑이나 허벅지 뒤로 번지기도 합니다. 앉았다 일어서기, 침대에서 돌아눕기, 계단, 양말 신기, 한 발로 서기에서 아프고 걸으면 편해지는 경우가 많습니다. 기계적 요통 환자의 15~30%에서 천장관절이 통증원으로 추정되고, 임신 중 골반 통증은 약 20%, 요추 유합술 뒤 천골까지 유합한 경우 새 천장관절 통증이 32.9%까지 보고됩니다.</p>
-        <h3><span class="pick">③</span>검사는 ‘배제’에 더 유용합니다</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>유발검사 중 3개 이상에서 통증이 재현되는지로 봅니다. 다만 민감도는 어느 정도 있지만 특이도가 낮아, 유병률 20%를 가정하면 양성일 때 사후 확률이 35%인데 음성일 때는 8%로 떨어집니다. 즉 음성일 때 다른 원인을 배제하는 데 더 유용하고, 양성이라고 해서 천장관절이 원인이라고 확정되지는 않습니다. 영상 검사도 진단을 결정하지 못하므로 요추·고관절 선별과 함께 임상적으로 판단합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>여러 유발검사 중 3개 이상에서 통증이 재현되는지로 봅니다. 다만 유발검사는 민감도는 어느 정도 있지만 특이도가 낮아, 유병률 20%를 가정하면 양성일 때 사후 확률이 35%인데 음성일 때는 8%로 떨어집니다. 즉 음성일 때 다른 원인을 배제하는 데 더 유용하고, 양성이라고 해서 천장관절이 원인이라고 확정되지는 않습니다. 영상 검사도 진단을 결정하지 못하므로, 요추·고관절 선별과 함께 임상적으로 판단합니다.</p>
-        <h3><span class="pick">④</span>무엇이 효과가 있나 — 운동이 본체, 도수는 단기 촉매</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>무작위 연구를 모아 정리하면 운동은 통증과 장애를 모두 유의하게 줄였고 장애 개선이 가장 일관되었습니다. 도수치료는 장애에 중등도 효과가 있었지만 통증 효과는 불확실했고 근거 확실성은 매우 낮음~낮음이었습니다. 근에너지기법은 다른 치료와 비슷했고, 테이핑은 통증·장애에 효과가 없었습니다. 운동조절운동은 다른 치료와 함께할 때 통증·장애가 크게 좋아졌습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>여러 무작위 연구를 모아 정리하면, 운동은 통증과 장애를 모두 유의하게 줄였고 장애 개선 효과가 가장 일관되었습니다. 도수치료는 장애에 중등도 효과가 있었지만 통증 효과는 불확실했고, 근거 확실성은 매우 낮음~낮음이었습니다. 근에너지기법은 다른 치료와 비슷한 효과를 보였고, 테이핑은 통증·장애에 효과가 없었습니다. 운동조절운동은 다른 치료와 함께할 때 통증·장애가 크게 좋아졌습니다.</p>
-        <h3><span class="pick">⑤</span>도수치료는 ‘통증 문을 여는 촉매’로 짧게</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>치료사가 하는 가동술·근에너지기법은 통증 때문에 운동을 시작하기 어려울 때 짧게 병용하는 보조입니다. 손으로 좋아진 상태를 환자가 스스로 유지할 수 있게 치료 직후 바로 능동 운동을 연결합니다. 개별 연구에서도 6주까지는 도수치료가 빠르고 12주에는 운동이 두드러지며 24주에는 차이가 사라졌습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>치료사가 하는 가동술·근에너지기법은 통증 때문에 운동을 시작하기 어려울 때 짧게 병용하는 보조입니다. 손으로 좋아진 상태를 환자가 스스로 유지할 수 있게, 치료 직후 바로 능동 운동을 연결합니다. 개별 연구에서도 6주까지는 도수치료가 빠르고 12주에는 운동이 두드러지며 24주에는 차이가 사라졌습니다.</p>
-        <h3><span class="pick">⑥</span>임신·산후·수술 후에는 부하가 달라집니다</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>임신·산후에는 인대가 느슨해져 골반 주위 통증이 흔하고, 옆으로 누운 자세·저강도 안정화 운동·활동 시 골반 벨트가 우선입니다. 골반 벨트는 평균 20점 안팎의 완만한 단기 통증 감소를 보였지만 근거는 낮습니다. 요추 유합술 뒤 새로 생긴 엉덩이 통증은 천장관절 평가가 필요하고, 고령·골다공증·스테로이드·골반 방사선치료력이 있으면 천골 부전골절을 먼저 확인해야 합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>임신·산후에는 인대가 느슨해져 골반 주위 통증이 흔하고, 옆으로 누운 자세·저강도 안정화 운동·활동 시 골반 벨트가 우선입니다. 골반 벨트는 평균 20점 안팎의 완만한 단기 통증 감소를 보였지만 근거는 낮습니다. 요추 유합술 뒤 새로 생긴 엉덩이 통증은 천장관절 평가가 필요하고, 고령·골다공증·스테로이드·골반 방사선치료력이 있으면 천골 부전골절을 먼저 확인해야 합니다.</p>
-        <h3><span class="pick">⑦</span>오늘의 1동작 — 무릎 아래 수건 받치고 골반 기울임</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>허벅지 아랫부분(무릎 뒤 오금 아래)에 돌돌 만 수건을 받치고 누워, 숨을 내쉴 때 꼬리뼈를 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다. 운동 중 통증이 가볍게 느껴지는 범위에서 다음 날 아침 악화가 없을 때만 이어가세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-        <p>허벅지 아랫부분(무릎 뒤 오금 아래)에 돌돌 만 수건을 받치고 누워, 숨을 내쉴 때 꼬리뼈를 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다. 아래 4번에서 그림과 자세를 볼 수 있습니다.</p>
-        <p class="small">※ 해부 도해 번호 — ① 천장관절(붉은 부위) ② 후방 천장인대 ③ 귀 모양 관절면(확대) ④ 다열근·척추세움근. 번호와 범례는 안내서 5쪽과 같습니다.</p>
-      </div>
+    
+    <figure class="why-figure">
+      <img src="./assets/sijd-anatomy.png" alt="뒤에서 본 골반 해부 도해 — 엉치뼈와 골반이 만나는 천장관절 부위를 붉게 표시한 그림" width="440" height="306" loading="lazy" />
+    </figure>
+    
+    <h2>‘골반이 틀어졌다’기보다, 골반 고리가 부하를 나누지 못할 때</h2>
+    <div class="why-intro"><p>천장관절은 엉치뼈 옆면과 골반의 엉덩뼈가 맞닿는 관절입니다. 움직임은 굽힘-폄 약 3°, 축회전 약 1.5°로 아주 미세하지만, 서고 걷고 계단을 오를 때 체중을 척추에서 다리로 넘기는 중심입니다. 흔히 ‘골반이 틀어졌다’고 하지만, 실제로는 인대가 만드는 안정(형태 폐쇄)과 엉덩이·복부·골반바닥 근육이 관절을 눌러 주는 힘(힘 폐쇄)이 함께 약해졌을 때 한쪽 엉덩이 위가 아파집니다.</p></div>
+    
+    <div class="why-block">
+      <h3><span class="pick">①</span><span>‘틀어짐’보다 부하 전달·힘 폐쇄의 문제</span></h3>
+      <div class="ans"><p>천장관절은 엉치뼈 옆면과 엉덩뼈가 맞닿는 관절로, 움직임은 굽힘-폄 약 3°, 축회전 약 1.5°로 아주 미세하지만 서고 걷고 계단을 오를 때 체중을 척추에서 다리로 넘기는 중심입니다. 귀 모양 관절면과 후방 천장인대가 만드는 기본 안정(형태 폐쇄) 위에, 엉덩큰근·엉덩중간근·복부 심부근·다열근·골반바닥근이 관절을 눌러 주는 힘(힘 폐쇄)이 더해집니다. 이 힘이 약하거나 타이밍이 늦으면 한쪽 골반이 처지고 부하가 몰립니다. 2025년 국제 합의 지침은 관절 안과 관절 밖이 함께 관여하는 ‘복합체 통증’으로 정리했습니다.</p></div>
     </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">②</span><span>어떤 장면에서 아픈가 — 허리 아래 한쪽 엉덩이</span></h3>
+      <div class="ans"><p>통증은 허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆에 흔하고 샅고랑이나 허벅지 뒤로 번지기도 합니다. 앉았다 일어서기, 침대에서 돌아눕기, 계단, 양말 신기, 한 발로 서기에서 아프고 걸으면 편해지는 경우가 많습니다. 기계적 요통 환자의 15~30%에서 천장관절이 통증원으로 추정되고, 임신 중 골반 통증은 약 20%, 요추 유합술 뒤 천골까지 유합한 경우 새 천장관절 통증이 32.9%까지 보고됩니다.</p></div>
+    </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">③</span><span>검사는 ‘배제’에 더 유용합니다</span></h3>
+      <div class="ans"><p>유발검사 중 3개 이상에서 통증이 재현되는지로 봅니다. 다만 민감도는 어느 정도 있지만 특이도가 낮아, 유병률 20%를 가정하면 양성일 때 사후 확률이 35%인데 음성일 때는 8%로 떨어집니다. 즉 음성일 때 다른 원인을 배제하는 데 더 유용하고, 양성이라고 해서 천장관절이 원인이라고 확정되지는 않습니다. 영상 검사도 진단을 결정하지 못하므로 요추·고관절 선별과 함께 임상적으로 판단합니다.</p></div>
+    </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">④</span><span>무엇이 효과가 있나 — 운동이 본체, 도수는 단기 촉매</span></h3>
+      <div class="ans"><p>무작위 연구를 모아 정리하면 운동은 통증과 장애를 모두 유의하게 줄였고 장애 개선이 가장 일관되었습니다. 도수치료는 장애에 중등도 효과가 있었지만 통증 효과는 불확실했고 근거 확실성은 매우 낮음~낮음이었습니다. 근에너지기법은 다른 치료와 비슷했고, 테이핑은 통증·장애에 효과가 없었습니다. 운동조절운동은 다른 치료와 함께할 때 통증·장애가 크게 좋아졌습니다.</p></div>
+    </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">⑤</span><span>도수치료는 ‘통증 문을 여는 촉매’로 짧게</span></h3>
+      <div class="ans"><p>치료사가 하는 가동술·근에너지기법은 통증 때문에 운동을 시작하기 어려울 때 짧게 병용하는 보조입니다. 손으로 좋아진 상태를 환자가 스스로 유지할 수 있게 치료 직후 바로 능동 운동을 연결합니다. 개별 연구에서도 6주까지는 도수치료가 빠르고 12주에는 운동이 두드러지며 24주에는 차이가 사라졌습니다.</p></div>
+    </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">⑥</span><span>임신·산후·수술 후에는 부하가 달라집니다</span></h3>
+      <div class="ans"><p>임신·산후에는 인대가 느슨해져 골반 주위 통증이 흔하고, 옆으로 누운 자세·저강도 안정화 운동·활동 시 골반 벨트가 우선입니다. 골반 벨트는 평균 20점 안팎의 완만한 단기 통증 감소를 보였지만 근거는 낮습니다. 요추 유합술 뒤 새로 생긴 엉덩이 통증은 천장관절 평가가 필요하고, 고령·골다공증·스테로이드·골반 방사선치료력이 있으면 천골 부전골절을 먼저 확인해야 합니다.</p></div>
+    </div>
+    
+    <div class="why-block">
+      <h3><span class="pick">⑦</span><span>오늘의 1동작 — 무릎 아래 수건 받치고 골반 기울임</span></h3>
+      <div class="ans"><p>허벅지 아랫부분(무릎 뒤 오금 아래)에 돌돌 만 수건을 받치고 누워, 숨을 내쉴 때 꼬리뼈를 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다. 운동 중 통증이 가볍게 느껴지는 범위에서 다음 날 아침 악화가 없을 때만 이어가세요.</p></div>
+    </div>
+    
   </section>
 
   <!-- 1. 안전 신호 체크 -->
   <section class="card" id="flagsCard">
-    <h2><span class="num">1</span>먼저 안전 신호를 확인해 주세요</h2>
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">1</span>먼저 안전 신호를 확인해 주세요</h2>
     <p class="sub">아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 운동을 멈추고 병원에 먼저 가는 편이 안전합니다.</p>
     <div class="flags" id="flags">
+      
       <label class="flag"><input type="checkbox" data-flag="1" />
-        <span class="txt"><b>대소변 조절이 안 되거나 안장(회음부) 감각이 저하되고, 양쪽 다리 힘이 빠진다</b>
-          <small>신경 응급 — 즉시 응급 진료</small></span></label>
+        <span class="txt"><b>대소변 조절이 안 되거나 안장(회음부) 감각이 저하되고, 양쪽 다리 힘이 빠진다</b><small>신경 응급 — 즉시 응급 진료</small></span></label>
+      
       <label class="flag"><input type="checkbox" data-flag="2" />
-        <span class="txt"><b>발열·오한·국소 열감·붓기가 있거나, 낙상·교통사고 뒤 체중을 실을 수 없다</b>
-          <small>감염·골절 의심 — 즉시 진료·영상 검사</small></span></label>
+        <span class="txt"><b>발열·오한·국소 열감·붓기가 있거나, 낙상·교통사고 뒤 체중을 실을 수 없다</b><small>감염·골절 의심 — 즉시 진료·영상 검사</small></span></label>
+      
       <label class="flag"><input type="checkbox" data-flag="3" />
-        <span class="txt"><b>40세 이전 발병, 아침 강직 30분 이상, 운동하면 좋아지고, 번갈아 아픈 엉덩이(눈 염증·장 질환·건선)</b>
-          <small>염증성 척추관절염 의심 — 류마티스 진료</small></span></label>
+        <span class="txt"><b>40세 이전 발병, 아침 강직 30분 이상, 운동하면 좋아지고, 번갈아 아픈 엉덩이(눈 염증·장 질환·건선)</b><small>염증성 척추관절염 의심 — 류마티스 진료</small></span></label>
+      
       <label class="flag"><input type="checkbox" data-flag="4" />
-        <span class="txt"><b>야간통·체중 감소·암 병력, 점점 심해지는 비전형 통증이 있다</b>
-          <small>종양 등 드문 원인 — 진료·영상 검사</small></span></label>
+        <span class="txt"><b>야간통·체중 감소·암 병력, 점점 심해지는 비전형 통증이 있다</b><small>종양 등 드문 원인 — 진료·영상 검사</small></span></label>
+      
       <label class="flag"><input type="checkbox" data-flag="5" />
-        <span class="txt"><b>다리 저림·감각이상·힘이 빠짐이 무릎 아래로 내려간다</b>
-          <small>요추 디스크·신경근병증 의심 — 진료·신경학적 검진</small></span></label>
+        <span class="txt"><b>다리 저림·감각이상·힘이 빠짐이 무릎 아래로 내려간다</b><small>요추 디스크·신경근병증 의심 — 진료·신경학적 검진</small></span></label>
+      
       <label class="flag"><input type="checkbox" data-flag="6" />
-        <span class="txt"><b>4~6주 보존적 관리에도 전혀 좋아지지 않거나 자꾸 재발한다</b>
-          <small>재평가 필요 — 정형외과·재활의학과 진료</small></span></label>
+        <span class="txt"><b>4~6주 보존적 관리에도 전혀 좋아지지 않거나 자꾸 재발한다</b><small>재평가 필요 — 정형외과·재활의학과 진료</small></span></label>
+      
     </div>
   </section>
 
-  <!-- 2. 5문항 -->
+  <!-- 2. 자가 점검 문항 -->
   <section class="card" id="checkCard">
-    <h2><span class="num">2</span>5문항 자가 점검</h2>
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">2</span>5문항 자가 점검</h2>
     <p class="sub">오늘 내 엉덩이에 가장 가까운 답을 하나씩 골라 주세요. 1번(아픈 위치)과 4·5번(다른 원인·확인할 신호)이 특히 중요합니다.</p>
     <form id="quiz" novalidate>
+      
       <div class="q">
         <div class="qt"><span class="n">1</span><span>아픈 곳은 어디이고, 손으로 짚으면 어디를 가리키나요?</span></div>
         <div class="opts">
+          
           <label class="opt"><input type="radio" name="q1" value="a" /><span>허리뼈 맨 아래 한쪽 엉덩이 위·골반 옆이 아프고, 엉덩뼈 뒤 위쪽 튀어나온 곳 바로 아래를 가리킨다</span></label>
+          
           <label class="opt"><input type="radio" name="q1" value="b" /><span>허리 가운데나 양쪽 허리 전체, 또는 엉덩이·허벅지 여러 곳으로 넓게 퍼진다</span></label>
+          
           <label class="opt"><input type="radio" name="q1" value="c" /><span>다리로 저림·감각이상·힘이 빠짐이 내려가거나, 발열·낙상 뒤 체중부하가 안 된다</span></label>
+          
         </div>
       </div>
-
+      
       <div class="q">
         <div class="qt"><span class="n">2</span><span>어떤 동작에서 아프고, 걸으면 어떻게 되나요?</span></div>
         <div class="opts">
+          
           <label class="opt"><input type="radio" name="q2" value="a" /><span>앉았다 일어서기·침대에서 돌아눕기·계단·양말 신기에서 아프고, 걸으면 편해진다</span></label>
+          
           <label class="opt"><input type="radio" name="q2" value="b" /><span>오래 앉아 있거나 한 자세로 있을 때 뻐근하고, 쉬면 가라앉는다</span></label>
+          
           <label class="opt"><input type="radio" name="q2" value="c" /><span>가만히 쉬어도 아프고 밤에 잠을 깬다</span></label>
+          
         </div>
       </div>
-
+      
       <div class="q">
         <div class="qt"><span class="n">3</span><span>얼마나 오래, 일상에서 얼마나 심한가요?</span></div>
         <div class="opts">
+          
           <label class="opt"><input type="radio" name="q3" value="a" /><span>6주 이상이고, 일상·걷기에서는 0~3점 (특정 동작에서만 아프다)</span></label>
+          
           <label class="opt"><input type="radio" name="q3" value="b" /><span>1~6주이고, 일상에서 4~5점이다</span></label>
+          
           <label class="opt"><input type="radio" name="q3" value="c" /><span>일상에서도 6점 이상이거나 최근 며칠 사이 갑자기 심해졌다</span></label>
+          
         </div>
       </div>
-
+      
       <div class="q">
         <div class="qt"><span class="n">4</span><span>다른 원인을 의심할 만한 것이 있나요?</span></div>
         <div class="opts">
+          
           <label class="opt"><input type="radio" name="q4" value="a" /><span>해당 없음</span></label>
+          
           <label class="opt"><input type="radio" name="q4" value="b" /><span>40세 이전 발병 · 아침 강직 30분 이상 · 운동하면 좋아짐 · 번갈아 아픈 엉덩이 · 눈 염증·장 질환·건선</span></label>
+          
           <label class="opt"><input type="radio" name="q4" value="c" /><span>급성 외상 뒤 체중부하 불가 / 발열·오한·국소 열감 / 체중 감소·암 병력 / 다리 저림·힘 빠짐</span></label>
+          
         </div>
       </div>
-
+      
       <div class="q">
         <div class="qt"><span class="n">5</span><span>확인할 신호가 있나요?</span></div>
         <div class="opts">
+          
           <label class="opt"><input type="radio" name="q5" value="a" /><span>해당 없음</span></label>
+          
           <label class="opt"><input type="radio" name="q5" value="b" /><span>4~6주 보존적 관리에도 좋아지지 않거나, 좋아졌다가 자꾸 재발한다</span></label>
+          
           <label class="opt"><input type="radio" name="q5" value="c" /><span>대소변 조절이 안 되거나 안장(회음부) 감각이 저하되고, 양쪽 다리 힘이 빠진다</span></label>
+          
         </div>
       </div>
-
-      <div style="margin-top:20px">
+      
+      <div style="margin-top:18px">
         <button type="submit" class="btn" id="checkBtn">내 유형 확인하기</button>
         <p class="hint" id="hint">아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.</p>
       </div>
@@ -513,25 +216,28 @@
 
   <!-- 3. 결과 -->
   <section class="card result" id="resultCard" aria-live="polite">
-    <h2><span class="num">3</span>지금 나에게 맞는 순서</h2>
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">3</span>지금 나에게 맞는 순서</h2>
     <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
     <div class="rtype">
-      <div class="badge" id="rTypeBadge">B</div>
-      <div class="name"><span id="rTypeName">통증·부하 관리 우선형</span><small id="rTypeDesc"></small></div>
+      <div class="badge" id="rTypeBadge">A</div>
+      <div class="name"><span id="rTypeName"></span><small id="rTypeDesc"></small></div>
     </div>
     <div class="scores" id="rScores"></div>
     <ul class="do" id="rDo"></ul>
     <div class="callout warn" id="rWarn"></div>
     <div class="callout" id="rNerve"></div>
     <div class="func-note" id="rFunc"></div>
-    <div style="margin-top:18px">
+    <div class="result-foot">
+      <span class="keep-note">안전 신호를 체크했거나 A형(병원 먼저 확인형)이면 아래 판매 카드와 하단 고정 CTA가 자동으로 숨겨집니다.</span>
+    </div>
+    <div class="result-actions">
       <button type="button" class="btn secondary" id="againBtn">다시 점검하기</button>
     </div>
   </section>
 
-  <!-- 4. 무료 맛보기: 무릎 아래 수건 받치고 골반 기울임 + 복식 호흡 1동작 -->
+  <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
   <section class="card" id="exCard">
-    <h2><span class="num">4</span>오늘 바로 해 볼 것 — 무릎 아래 수건 받치고 골반 기울임</h2>
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>오늘 바로 해 볼 것 — 무릎 아래 수건 받치고 골반 기울임</h2>
     <p class="sub">천장관절 통증에서 ‘틀어진 골반을 세게 비트는 운동’보다 먼저 필요한 것은 <b>허리·골반의 긴장을 풀고 골반을 조절하는 호흡</b>입니다. <b>허벅지 아랫부분(무릎 뒤 오금 아래)</b>에 돌돌 만 수건을 받치고 누워, 숨을 내쉴 때 꼬리뼈를 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요. <b>운동 중 통증이 가볍게 느껴지는 범위</b>에서 다음 날 아침 악화가 없을 때만 이어가세요. (발열·외상·밤 통증·다리 힘 빠짐·대소변 장애가 있으면 먼저 진료가 우선입니다.)</p>
     <div class="ex">
       <figure class="figure">
@@ -539,467 +245,234 @@
         <figcaption><b>무릎 아래 수건 받치고 골반 기울임 + 복식 호흡</b> — <b>허벅지 아랫부분(무릎 뒤 오금 아래)</b>에 돌돌 만 수건을 받치고, 숨을 내쉬며 꼬리뼈를 발 쪽으로 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요.</figcaption>
       </figure>
       <div>
-        <ol class="steps">
-          <li>바닥에 누워 <b>무릎을 굽히고</b>, <b>허벅지 아랫부분(무릎 뒤 오금 아래)</b>에 돌돌 만 수건을 받칩니다(그림).</li>
-          <li>양손은 아랫배 위에 가볍게 얹고, <b>코로 숨을 들이쉬고 입으로 길게 내쉬며</b> 꼬리뼈를 발 쪽으로 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요(그림 아래 화살표 = 꼬리뼈가 발 쪽으로 움직이는 방향). 천천히 놓습니다.</li>
-          <li>숨을 내쉴 때 골반을 살짝 말고, 들이쉴 때 편하게 이완합니다. <b>엉덩이를 과하게 들지 말고 숨을 참지 않습니다.</b></li>
-          <li><b>운동 중 통증이 가볍게 느껴지는 범위</b>에서 다음 날 아침 악화가 없을 때만 이어가세요. 운동 중 통증이 뚜렷하게 오르거나 다리 저림이 생기면 멈추고, 4~6주 해도 나아지지 않으면 진료를 받아 보세요.</li>
-        </ol>
-        <p class="caution"><b>운동 중 통증의 기준</b> — 가볍고 묵직한 불편함(칼로 베거나 찌릿하기보다 뻐근한 느낌) 수준이면 이어가도 되지만, 날카롭게 찌릿하거나 운동 직후·다음 날 아침에 증상이 더 심해지면 양을 줄이거나 멈추세요.
-          횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.
-          <b>발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애</b>가 있으면 운동을 멈추고 진료를 받으세요.</p>
+        <ol class="steps"><li>바닥에 누워 <b>무릎을 굽히고</b>, <b>허벅지 아랫부분(무릎 뒤 오금 아래)</b>에 돌돌 만 수건을 받칩니다(그림).</li><li>양손은 아랫배 위에 가볍게 얹고, <b>코로 숨을 들이쉬고 입으로 길게 내쉬며</b> 꼬리뼈를 발 쪽으로 살짝 말아 허리를 바닥 쪽으로 가볍게 눌러 보세요(그림 아래 화살표 = 꼬리뼈가 발 쪽으로 움직이는 방향). 천천히 놓습니다.</li><li>숨을 내쉴 때 골반을 살짝 말고, 들이쉴 때 편하게 이완합니다. <b>엉덩이를 과하게 들지 말고 숨을 참지 않습니다.</b></li><li><b>운동 중 통증이 가볍게 느껴지는 범위</b>에서 다음 날 아침 악화가 없을 때만 이어가세요. 운동 중 통증이 뚜렷하게 오르거나 다리 저림이 생기면 멈추고, 4~6주 해도 나아지지 않으면 진료를 받아 보세요.</li></ol>
+        <p class="caution"><b>운동 중 통증의 기준</b> — 가볍고 묵직한 불편함(칼로 베거나 찌릿하기보다 뻐근한 느낌) 수준이면 이어가도 되지만, 날카롭게 찌릿하거나 운동 직후·다음 날 아침에 증상이 더 심해지면 양을 줄이거나 멈추세요. 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다. <b>발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애</b>가 있으면 운동을 멈추고 진료를 받으세요.</p>
       </div>
     </div>
-    <div class="locked">
-      골반 기울임·호흡은 시작 동작입니다. <b>엉덩이 근육이 골반을 견고하게 잡아 주는 3단계 강화 루틴</b>, <b>보행 시 골반 조절 훈련</b>, <b>12주 통증 변화 기록지</b>,
-      <b>감별진단표·도구 근거표·Q&amp;A</b>는 홈케어 안내서(PDF)에 그림과 함께 담았습니다.
-      언제 멈추고 언제 진료를 받을지까지 들어 있습니다.
-    </div>
+    <div class="locked">골반 기울임·호흡은 시작 동작입니다. <b>엉덩이 근육이 골반을 견고하게 잡아 주는 3단계 강화 루틴</b>, <b>보행 시 골반 조절 훈련</b>, <b>12주 통증 변화 기록지</b>, <b>감별진단표·도구 근거표·Q&amp;A</b>는 홈케어 안내서(PDF)에 그림과 함께 담았습니다. 언제 멈추고 언제 진료를 받을지까지 들어 있습니다.</div>
   </section>
 
-  <!-- 판매 영역 (안전 신호 · A형일 때 숨김) -->
+  
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김: tool.js 가 .hide 토글) -->
   <div class="sales" id="salesArea">
+    <h2 class="sales-head">홈케어 안내서</h2>
+
+    <!-- 단품 카드 -->
     <div class="banner" id="grobleBanner">
-      <div class="txt">
-        <div class="kicker">홈케어 안내서 · PDF 14쪽</div>
-        <h3>앉았다 일어서면 한쪽 엉덩이가 아플 때 — 천장관절 통증 12주 홈케어</h3>
-        <p>검색하느라 헤매지 않고 바로 따라 하는 12주 천장관절 홈케어. 5문항 유형별 실행표, 일상 보호법, 단계별 강화 루틴, 기록표, 감별진단표, 안전 신호 체크리스트까지
-           <span class="price" id="groblePrice">3,000원</span></p>
-      </div>
-      <div>
-        <a class="btn terra" id="grobleBtn" href="#" rel="noopener">안내서 보기</a>
+      <div class="kicker">홈케어 안내서 · PDF 14쪽</div>
+      <h3>앉았다 일어서면 한쪽 엉덩이가 아플 때 — 천장관절 통증 12주 홈케어</h3>
+      <p>검색하느라 헤매지 않고 바로 따라 하는 12주 천장관절 홈케어.</p>
+      
+      <ul class="includes" aria-label="이런 내용이 들어 있어요"><li>5문항 유형별 실행표</li><li>일상 보호법</li><li>단계별 강화 루틴</li><li>기록표</li><li>감별진단표</li><li>안전 신호 체크리스트</li></ul>
+      
+      <div class="banner-foot">
+        <div class="banner-price"><span class="now" id="groblePrice">3,000원</span><span class="per">PDF 1권 · 결제 후 즉시 다운로드</span></div>
+        <a class="btn terra" id="grobleBtn" href="https://www.groble.im/products/FMAwYD" target="_blank" rel="noopener">안내서 보기</a>
       </div>
     </div>
 
-    <h2 style="margin:26px 0 4px; font-size:17px">홈케어에 도움이 되는 준비물</h2>
+    
+    <!-- 안내서 미리보기: 목차 + 흐린 3쪽 -->
+    <section class="card preview-card" id="previewCard" aria-label="안내서 미리보기">
+      <div class="card-head">
+        <span class="num-badge" aria-hidden="true">1</span>
+        <div class="head-txt">
+          <div class="kicker-row">
+            <div class="kicker">안내서 미리보기</div>
+            <span class="pages-pill">총 14쪽 · 바로 소장 PDF</span>
+          </div>
+          <h2 class="card-title">안에 무엇이 들어 있나요?</h2>
+        </div>
+      </div>
+      <ul class="toc" aria-label="안내서 목차 4줄 요약">
+        <li><span class="pg">p.02–04</span><span>이 책 쓰는 법 · 3분 자가체크 · 진료 신호</span></li><li><span class="pg">p.05–06</span><span>왜 아픈가 — 해부·역학 · 통증 신호등</span></li><li><span class="pg">p.07–08</span><span>1일 차·3일 차 — 일상 보호와 습관</span></li><li><span class="pg">p.09–14</span><span>운동 1~4 · 12주 진행표 · 기록표 · Q&A</span></li>
+      </ul>
+      <div class="thumbs" aria-label="실제 PDF 3쪽 흐림 미리보기">
+        
+        <figure>
+          <div class="thumb">
+            <img src="../assets/preview/sijd/sijd-p05-blur.png" alt="안내서 5쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="pv">p.05 · 미리보기</span>
+          </div>
+          <figcaption>해부·역학</figcaption>
+        </figure>
+        
+        <figure>
+          <div class="thumb">
+            <img src="../assets/preview/sijd/sijd-p09-blur.png" alt="안내서 9쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="pv">p.09 · 미리보기</span>
+          </div>
+          <figcaption>운동 1~2</figcaption>
+        </figure>
+        
+        <figure>
+          <div class="thumb">
+            <img src="../assets/preview/sijd/sijd-p11-blur.png" alt="안내서 11쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="pv">p.11 · 미리보기</span>
+          </div>
+          <figcaption>12주 진행표</figcaption>
+        </figure>
+        
+      </div>
+      <div class="pdf-badge">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        12주 루틴표·기록표는 PDF 안에 있어요
+      </div>
+      <p class="micro">해부·운동·진행표 일부를 흐리게 보여드립니다. 흐린 쪽은 글자를 읽을 수 없는 이미지로 넣어 운동명·수치·주차 정보를 노출하지 않습니다.</p>
+    </section>
+    
+
+    
+
+    
+    <!-- 쿠팡 보조용품 (제휴) -->
+    <h2 class="coupang-head">홈케어에 도움이 되는 준비물</h2>
     <p class="sub" style="margin-bottom:4px">집에서 바로 쓸 수 있는 것만 골랐습니다. 비싼 것보다 꾸준히 쓰는 것이 낫습니다.</p>
-    <div class="items" id="itemList"></div>
-    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
-  </div>
-
-  <!-- 근거 -->
-  <div class="evidence-btn">
-    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:14px 22px">
-      근거 요약 보기
-    </button>
-  </div>
-
-  <!-- IA:SAME-START -->
-  <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">
-    <h2 id="ia-same-title">같은 부위 다른 자가체크</h2>
-    <p class="ia-lead">허리·엉덩이 자가체크 6종 중 함께 보면 좋은 도구입니다.</p>
-    <div class="ia-same-grid">
-      <a href="/cnslbp/"><b>비특이적 만성 요통</b><span>3개월 넘게 허리가 아플 때 — 12주 홈케어</span></a>
-      <a href="/lumbar-discectomy/"><b>허리 디스크 수술(제거술)</b><span>허리 디스크 수술 후 12주 홈케어 · 3분 확인</span></a>
-      <a href="/hamstring/"><b>햄스트링 좌상(HSI)</b><span>허벅지 뒤가 당기거나 찢어졌을 때 · 햄스트링 3분 확인</span></a>
-      <a href="/lss/"><b>요추 척추관 협착증(LSS)</b><span>걸으면 다리가 아프고 앉으면 괜찮아질 때 · 척추관 협착증 3분 확인</span></a>
+    <div class="items" id="itemList">
+      
+      <div class="item">
+        <div class="top"><h4>저항 밴드(루프밴드) 세트</h4><span class="tag">근력 운동</span></div>
+        <p>엉덩이 근력·골반 안정화 단계에서 쓰는 기본 도구입니다. 약한 강도부터 시작하세요.</p>
+        <div class="why"><b>왜 추천하나요</b> · 엉덩이 근력·골반 안정화 단계에서 <b>엉덩큰근·엉덩중간근(힘 폐쇄)</b>을 키워 관절을 눌러 주는 힘을 기릅니다. 밴드를 무릎 위 허벅지에 걸고 무릎이 안으로 모이지 않게 살짝 밀어내는 방식으로 씁니다. 밴드 하나로 통증이 낫지는 않으며, 단계별 운동을 돕는 도구입니다.</div>
+        <a class="go" href="https://link.coupang.com/a/juvnzsT6B2" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>
+      </div>
+      
+      <div class="item">
+        <div class="top"><h4>천장관절 골반 압박 벨트(골반 벨트)</h4><span class="tag">활동 보조</span></div>
+        <p>임신·산후이거나 골반이 불안정하게 느껴질 때 활동 중에 착용하는 골반 벨트입니다.</p>
+        <div class="why"><b>왜 추천하나요</b> · 임신·산후·골반 불안정감에서 활동할 때 착용하면 <b>완만한 단기 통증 감소</b>를 보였습니다(평균 20점 안팎, 근거 낮음~매우 낮음). 벨트만으로 낫지 않으므로 근력 운동과 함께 2~4주 써 보고 불편하면 벗습니다.</div>
+        <a class="go" href="https://link.coupang.com/a/jMSjn0udhc" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>
+      </div>
+      
     </div>
-    <a class="ia-same-more" href="/directory/#back-hip">허리·엉덩이 자가체크 6종 전체 보기 →</a>
-  </section>
-  <!-- IA:SAME-END -->
+    <p class="ad-note" id="adNote">이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
+    
 
-  <div class="disclaimer">
-    <b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다.
-    같은 한쪽 엉덩이 통증이라도 원인이 다르면 해야 할 일이 달라지므로, 원인 확인과 판단은 의료진의 몫입니다.
-    대소변 조절 장애·안장 감각 저하·양쪽 다리 힘 빠짐, 발열·오한·국소 열감·붓기, 낙상·교통사고 뒤 체중부하 불가,
-    야간통·체중 감소·암 병력, 다리 저림·힘 빠짐이 무릎 아래로 내려가는 증상, 40세 이전 발병·아침 강직 30분 이상·운동하면 좋아지는 통증이 있으면 즉시 진료를 받으세요.
-    4~6주 관리에도 좋아지지 않거나 자주 재발해도 먼저 진료를 받으세요.
-    현재 복용 중인 약이 있다면 병원 상담 없이 임의로 중단하지 마세요.
+    
+    <!-- 구매 전 FAQ -->
+    <section class="card faq-card" id="faqCard" aria-label="구매 전 FAQ">
+      <div class="card-head">
+        <span class="num-badge" aria-hidden="true">3</span>
+        <div class="head-txt">
+          <div class="kicker">구매 전 FAQ</div>
+          <h2 class="card-title">사기 전에 궁금한 3가지</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        
+        <details open>
+          <summary>
+            <span class="q"><span class="qmark">Q</span>모바일로 바로 볼 수 있나요?</span>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="ans">네. 결제 후 그로블에서 <b>PDF 파일을 바로 내려받아</b> 스마트폰·태블릿·PC 어디서든 열어 볼 수 있습니다. 14쪽 분량이라 이동 중에도 부담이 적고, 기록표는 인쇄해서 종이에 적어도 좋습니다.</div>
+        </details>
+        
+        <details>
+          <summary>
+            <span class="q"><span class="qmark">Q</span>병원 진료 대신인가요?</span>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="ans">아니요. 이 안내서는 <b>참고용 홈케어 정보</b>이며 진단·치료를 대신하지 않습니다. 발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애 같은 신호가 있으면 운동을 멈추고 진료를 먼저 받으세요.</div>
+        </details>
+        
+        <details>
+          <summary>
+            <span class="q"><span class="qmark">Q</span>기존 무료 글과 뭐가 다른가요?</span>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="ans">무료 자가체크는 원인 이해(Why)와 안전 신호, 오늘 1동작까지를 다룹니다. 안내서는 <b>1일 차부터 12주까지 무엇을 어떤 순서로 할지</b>, 12주 진행표·기록표·도구 근거·Q&amp;A까지 담은 실행편(How)입니다.</div>
+        </details>
+        
+      </div>
+      <p class="micro">환불·이용 안내는 디지털 상품 특성상 그로블 정책을 따릅니다.</p>
+    </section>
+    
   </div>
+  
+
+  <!-- 근거 요약 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:13px 22px">근거 요약 보기</button>
+  </div>
+
+  <!-- 같은 부위 다른 자가체크 -->
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">같은 부위 다른 자가체크</h2>
+    <p class="lead">허리·엉덩이 자가체크 6종 중 함께 보면 좋은 도구입니다.</p>
+    <div class="related-grid">
+      <a href="/cnslbp/"><b>비특이적 만성 요통</b><span>3개월 넘게 허리가 아플 때 — 12주 홈케어</span></a><a href="/lumbar-discectomy/"><b>허리 디스크 수술(제거술)</b><span>허리 디스크 수술 후 12주 홈케어 · 3분 확인</span></a><a href="/hamstring/"><b>햄스트링 좌상(HSI)</b><span>허벅지 뒤가 당기거나 찢어졌을 때 · 햄스트링 3분 확인</span></a><a href="/lss/"><b>요추 척추관 협착증(LSS)</b><span>걸으면 다리가 아프고 앉으면 괜찮아질 때 · 척추관 협착증 3분 확인</span></a>
+    </div>
+    <a class="related-more" href="/directory/#back-hip">허리·엉덩이 자가체크 6종 전체 보기 →</a>
+  </section>
+
+  <div class="disclaimer"><b>꼭 읽어 주세요.</b> 이 페이지는 참고용 정보이며 의학적 판단을 대신하지 않습니다. 같은 한쪽 엉덩이 통증이라도 원인이 다르면 해야 할 일이 달라지므로, 원인 확인과 판단은 의료진의 몫입니다. 대소변 조절 장애·안장 감각 저하·양쪽 다리 힘 빠짐, 발열·오한·국소 열감·붓기, 낙상·교통사고 뒤 체중부하 불가, 야간통·체중 감소·암 병력, 다리 저림·힘 빠짐이 무릎 아래로 내려가는 증상, 40세 이전 발병·아침 강직 30분 이상·운동하면 좋아지는 통증이 있으면 즉시 진료를 받으세요. 4~6주 관리에도 좋아지지 않거나 자주 재발해도 먼저 진료를 받으세요. 현재 복용 중인 약이 있다면 병원 상담 없이 임의로 중단하지 마세요.</div>
 
   <footer class="site">
-    <nav aria-label="사이트 안내" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid #E8E0D2"><a href="/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">자가체크 도구</a><a href="/directory/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">전체 도구 디렉토리</a><a href="/guides/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">건강 가이드</a><a href="/about/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">사이트 소개</a><a href="/privacy/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">개인정보처리방침</a><a href="/disclaimer/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">의학적 면책</a><a href="/contact/" style="font-size:12.8px;font-weight:700;color:#152B47;text-decoration:none">문의</a></nav>
+    <nav class="foot-nav" aria-label="사이트 안내">
+      <a href="/">자가체크 도구</a><a href="/directory/">전체 도구 디렉토리</a><a href="/guides/">건강 가이드</a><a href="/about/">사이트 소개</a><a href="/privacy/">개인정보처리방침</a><a href="/disclaimer/">의학적 면책</a><a href="/contact/">문의</a>
+    </nav>
     <strong>다정한 하루</strong> · 물리치료사 미캔러<br />
     천장관절 통증·기능장애(엉치엉덩관절 통증) 홈케어 안내 · 참고용 정보<br />
-    <span style="font-size:12.5px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    <span class="aff-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </footer>
 </div>
 
-<!-- 근거 모달 (고수준 요약만 — 상세 문헌 목록·서지·효과크기 수치는 홈케어 안내서 부록) -->
+<!-- 하단 고정 안내서 보기 (결과 B·C · 적신호 없음 · 결과 카드 아래로 스크롤 시 표시) -->
+<div class="sticky-cta" id="stickyCta" role="region" aria-label="안내서 보기" aria-hidden="true">
+  <button class="sticky-close" id="stickyClose" type="button" aria-label="하단 안내서 안내 닫기">×</button>
+  <div class="sticky-txt">
+    <span class="sticky-kicker" id="stickyKicker"></span>
+    <span class="sticky-title" id="stickyTitle">천장관절 12주 PDF · 3,000원</span>
+  </div>
+  <a class="sticky-btn" id="stickyBtn" href="https://www.groble.im/products/FMAwYD" target="_blank" rel="noopener">안내서 보기 <span class="ar">→</span></a>
+</div>
+
+<!-- 근거 모달 -->
 <div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
   <div class="sheet">
     <button class="close" id="closeEvidence" aria-label="닫기">×</button>
     <h2 id="evidenceTitle">이 안내의 근거</h2>
     <p class="sub">어려운 말은 일상어로 풀었습니다. 이 페이지에는 결론 요약만 두었고, 상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에서 확인할 수 있습니다.</p>
-
+    
     <div class="paper">
       <div class="kind">근거 개요</div>
       <h3>2025년 국제 합의 지침과 체계적 고찰·메타분석을 바탕으로</h3>
-      <p>2025년 Pain Med 게재 다학제 국제 합의 지침과 천장관절 관련 체계적 고찰·메타분석, 진단 정확도·골반 벨트 연구를 바탕으로 현직 물리치료사가 일상어로 정리했습니다.
-         상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 담았습니다.</p>
+      <p>2025년 Pain Med 게재 다학제 국제 합의 지침과 천장관절 관련 체계적 고찰·메타분석, 진단 정확도·골반 벨트 연구를 바탕으로 현직 물리치료사가 일상어로 정리했습니다. 상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 담았습니다.</p>
     </div>
-
+    
     <div class="paper">
       <div class="kind">핵심 결론 ① — 운동이 본체</div>
       <h3>운동은 장기 기능 개선에 가장 일관된 효과를 보였습니다</h3>
       <p>여러 무작위 연구를 모아 보면 운동은 통증과 장애를 모두 유의하게 줄였고, 특히 <b>장애 개선 효과가 가장 일관</b>되었습니다. 도수치료·근에너지기법·운동조절운동은 단독보다 <b>운동과 병행할 때</b> 더 도움이 되었고, 테이핑은 통증·장애에 효과가 없었습니다.</p>
     </div>
-
+    
     <div class="paper">
       <div class="kind">핵심 결론 ② — 도수는 단기 보조</div>
       <h3>가동술·근에너지기법은 운동을 시작하기 어려울 때 짧게 병용</h3>
       <p>통증 때문에 운동을 시작하기 어려울 때는 치료사가 하는 가동술·근에너지기법을 <b>짧게 병용하는 보조</b>로 씁니다. 손으로 좋아진 상태를 환자가 스스로 유지할 수 있게 치료 직후 바로 능동 운동을 연결합니다. 개별 연구에서도 초기에는 도수치료가 빠르고, 시간이 지나면 운동이 두드러지며, 더 지나면 차이가 사라졌습니다.</p>
     </div>
-
+    
     <div class="paper">
       <div class="kind">핵심 결론 ③ — 유발검사는 ‘배제’에 유용</div>
       <h3>음성일 때 다른 원인을 먼저 봅니다</h3>
       <p>여러 유발검사 중 3개 이상에서 통증이 재현되는지로 봅니다. 민감도는 어느 정도 있지만 <b>특이도가 낮아</b>, 음성일 때 다른 원인을 배제하는 데 더 유용하고 양성이라고 해서 천장관절이 원인이라고 확정되지는 않습니다. 영상 검사도 진단을 결정하지 못하므로 요추·고관절 선별과 함께 임상적으로 판단합니다.</p>
     </div>
-
+    
     <div class="paper">
       <div class="kind">핵심 결론 ④ — 주사·고주파는 지침마다 이견</div>
       <h3>보존치료 우선은 공통, 시술 여부는 전문의 판단</h3>
       <p>관절 내 주사·고주파열치료·유합은 <b>지침마다 권고가 엇갈립니다</b>. 보존치료(운동·생활 조절)를 먼저 한다는 점은 공통이며, 시술 여부는 통증의학과 전문의 판단입니다. 골반 벨트는 임신·산후·골반 불안정감에서 짧게 써 볼 수 있는 완만한 단기 보조이고 근거 수준은 낮습니다.</p>
     </div>
-
-    <p class="note">같은 중재라도 연구에 따라 <b>근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)</b>이 다르므로, 결론을 함께 보아야 합니다.
-      이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 의료진의 몫입니다.</p>
+    
+    <p class="note">같은 중재라도 연구에 따라 <b>근거의 확실성(높음 · 보통 · 낮음 · 매우 낮음)</b>이 다르므로, 결론을 함께 보아야 합니다. 이 페이지는 그 결론을 일상어로 옮긴 것이며, 개별 상황에 대한 판단은 의료진의 몫입니다.</p>
   </div>
 </div>
 
-<script>
-/* ──────────────────────────────────────────────────────────────
-   배포 경로 슬러그: /sijd
-   SITE_CONFIG — 배포 전에 여기만 채우면 됩니다.
-   · groble.url      : 그로블 상품 주소
-   · coupang[].url   : 쿠팡 파트너스 링크
-   · visible         : false 로 바꾸면 해당 항목이 화면에서 사라집니다(자리표시 문구 없음)
-   ────────────────────────────────────────────────────────────── */
-var SITE_CONFIG = {
-  slug: "/sijd",
-  groble: {
-    url: "https://www.groble.im/products/FMAwYD",
-    label: "안내서 보기",
-    price: "3,000원",
-    visible: true
-  },
-  coupang: [
-    {
-      id: "band",
-      name: "저항 밴드(루프밴드) 세트",
-      tag: "근력 운동",
-      desc: "엉덩이 근력·골반 안정화 단계에서 쓰는 기본 도구입니다. 약한 강도부터 시작하세요.",
-      why: "엉덩이 근력·골반 안정화 단계에서 <b>엉덩큰근·엉덩중간근(힘 폐쇄)</b>을 키워 관절을 눌러 주는 힘을 기릅니다. 밴드를 무릎 위 허벅지에 걸고 무릎이 안으로 모이지 않게 살짝 밀어내는 방식으로 씁니다. 밴드 하나로 통증이 낫지는 않으며, 단계별 운동을 돕는 도구입니다.",
-      url: "https://link.coupang.com/a/juvnzsT6B2",
-      visible: true
-    },
-    {
-      id: "belt",
-      name: "천장관절 골반 압박 벨트(골반 벨트)",
-      tag: "활동 보조",
-      desc: "임신·산후이거나 골반이 불안정하게 느껴질 때 활동 중에 착용하는 골반 벨트입니다.",
-      why: "임신·산후·골반 불안정감에서 활동할 때 착용하면 <b>완만한 단기 통증 감소</b>를 보였습니다(평균 20점 안팎, 근거 낮음~매우 낮음). 벨트만으로 낫지 않으므로 근력 운동과 함께 2~4주 써 보고 불편하면 벗습니다.",
-      url: "https://link.coupang.com/a/jMSjn0udhc",
-      visible: true
-    }
-  ],
-  adNote: "이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요."
-};
-
-/* ══════════ 판정 로직 (화면과 분리 · 전수 시험 대상) ══════════ */
-// >>>LOGIC-START
-var ANSWER_SCORES = {
-  q1: { a: 2, b: 1, c: 0 },   // 아픈 위치: 한쪽 엉덩이 위·엉덩뼈 뒤 위 / 넓게 퍼짐 / 다리 저림·발열·외상
-  q2: { a: 2, b: 1, c: 0 },   // 유발 동작: 앉았다 일어서기 등에서 아프고 걸으면 편해짐 / 오래 앉으면 뻐근 / 쉬어도 아프고 밤에 아픔
-  q3: { a: 2, b: 1, c: 0 },   // 기간·심도: 6주↑·일상 0~3점 / 1~6주·4~5점 / 일상 6점↑·갑자기 심해짐
-  q4: { a: 0, b: 2, c: 2 },   // 다른 원인: 없음 / 염증성 의심 / 외상·감염·종양·신경 의심
-  q5: { a: 0, b: 1, c: 2 }    // 확인 신호: 없음 / 4~6주 무반응·재발 / 대소변·안장 감각 장애
-};
-
-function computeResult(answers) {
-  var s = { loc: 0, when: 0, dur: 0, other: 0, sign: 0 };
-  var keys = ["q1", "q2", "q3", "q4", "q5"];
-  var fields = ["loc", "when", "dur", "other", "sign"];
-  for (var i = 0; i < keys.length; i++) {
-    var pick = answers[keys[i]];
-    var add = ANSWER_SCORES[keys[i]];
-    s[fields[i]] = (pick && typeof add[pick] === "number") ? add[pick] : 0;
-  }
-  s.total = s.loc + s.when + s.dur + s.other + s.sign;
-
-  var type;
-  if (s.other === 2 || s.sign === 2 || answers.q1 === "c") {
-    type = "A";                                  // 다른 원인·적신호, 다리 저림·발열·외상 → 진료 먼저
-  } else if (s.sign === 1 || s.when === 0 || s.dur === 0 || (s.loc + s.when + s.dur) < 4) {
-    type = "B";                                  // 일상 4~5점·쉬어도 아픔·일상 6점↑·4~6주 무반응·넓게 퍼짐 → 부하 관리·관찰 우선
-  } else {
-    type = "C";                                  // 전형적 한쪽 엉덩이 + 앉았다 일어서기·계단 악화 + 일상 0~3점 → 12주 단계 재활
-  }
-
-  return {
-    type: type,
-    scores: s,
-    ans: { q1: answers.q1 || "", q4: answers.q4 || "", q5: answers.q5 || "" },
-    loc: s.loc,
-    when: s.when,
-    dur: s.dur,
-    other: s.other,
-    sign: s.sign,
-    signNote: answers.q5 === "b",
-    otherNote: answers.q4 === "b" || answers.q4 === "c",
-    spreadNote: answers.q1 === "b"
-  };
-}
-
-/* 결과 A형이거나 안전 신호가 켜져 있으면 판매 · 제휴 영역을 숨긴다 */
-function shouldHideSales(isRedFlag, resultType) {
-  return isRedFlag === true || resultType === "A";
-}
-// <<<LOGIC-END
-
-var TYPE_INFO = {
-  A: {
-    badge: "A",
-    color: "#A23F2E",
-    name: "병원 먼저 확인형",
-    desc: "다른 원인(염증성 척추관절염·감염·골절·종양·요추 신경근병증 등)이나 적신호를 먼저 확인해야 하는 상태",
-    lines: [
-      "<b>오늘은 운동을 미루고</b> 정형외과·재활의학과·류마티스과에 먼저 가 보세요. 같은 ‘한쪽 엉덩이가 아프다’도 원인이 다르면 해야 할 일이 달라집니다.",
-      "가서 말할 것: <b>언제부터 아팠는지 · 한쪽 엉덩이인지 넓게 퍼지는지 · 아침 강직이 30분 이상인지 · 운동하면 좋아지는지 · 밤에 아픈지 · 다리 저림·힘 빠짐 · 대소변 조절·안장 감각 · 발열·외상·체중 감소</b>를 그대로 말하면 됩니다.",
-      "40세 이전 발병·아침 강직 30분 이상·운동하면 좋아짐·번갈아 아픈 엉덩이가 있으면 <b>염증성 척추관절염</b>을 먼저 확인해야 하고, 류마티스 진료·혈액·영상 검사가 필요합니다.",
-      "발열·오한·국소 열감·붓기, 낙상·교통사고 뒤 체중을 실을 수 없음, 대소변 조절 장애·안장 감각 저하가 있으면 지체 없이 응급 진료를 받으세요.",
-      "진료 전에는 <b>강한 비틀림·스트레칭·운동을 멈추고</b>, 통증 없는 범위의 걷기만 하며 편하게 지내세요."
-    ],
-    warn: "대소변 조절 장애·안장 감각 저하, 발열·외상 뒤 체중부하 불가, 야간통·체중 감소는 즉시 진료입니다."
-  },
-  B: {
-    badge: "B",
-    color: "#152B47",
-    name: "통증·부하 관리 우선형",
-    desc: "넓게 퍼지거나, 오래 앉으면 뻐근하거나, 일상에서 4~5점이거나, 4~6주 반응이 없는 단계 — 부하를 줄이며 관찰부터",
-    lines: [
-      "<b>오늘부터 다리 꼬기·한쪽으로 기대 서기·한쪽 다리로 버티기를 멈추고</b>, 30분마다 일어나 1~2분 걷습니다. 통증 없는 걷기 10~20분으로 움직임을 유지하세요.",
-      "<b>무릎 아래 수건 받치고 골반 기울임 + 복식 호흡</b>을 아래 4번처럼 가볍게 시작해 보세요. 운동 중 통증이 가볍고 다음 날 아침 악화가 없는 범위에서만 이어가고, 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.",
-      "아픈 곳이 <b>허리 아래 한쪽 엉덩이 위인지 한 번 더 확인</b>하세요. 다리로 저림·힘이 빠지거나 밤에 아프면 진료를 먼저 받습니다.",
-      "운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추고, 4~6주 관리해도 좋아지지 않거나 자주 재발하면 진료를 받아 다른 원인과 다음 치료를 상담하세요."
-    ],
-    warn: "운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추세요."
-  },
-  C: {
-    badge: "C",
-    color: "#4C6B52",
-    name: "12주 단계 재활형",
-    desc: "허리 아래 한쪽 엉덩이 위가 아프고, 앉았다 일어서기·돌아눕기·계단에서 아프며 걸으면 편해지는 전형적 양상 — 골반 기울임·호흡부터 차근차근",
-    lines: [
-      "<b>오늘부터 아래 4번 무릎 아래 수건 받치고 골반 기울임 + 복식 호흡</b>과 <b>다리 꼬기·한쪽 기대 서기 멈추기</b>로 시작하세요.",
-      "현재 상태는 단순 통증 관리를 넘어 <b>단계별 근력 재교육</b>이 필요한 시기입니다. 오늘 해 본 호흡·골반 기울임을 시작으로, 구체적인 단계별 루틴과 통증 허용 기준은 홈케어 안내서에서 바로 따라 하실 수 있습니다.",
-      "운동 중 통증이 뚜렷하게 오르거나 다리 저림이 생기면 멈추고, 4~6주 관리해도 좋아지지 않거나 자주 재발하면 진료를 받아 재평가를 받으세요.",
-      "임신·산후이거나 골반이 불안정하게 느껴지면 활동 시 골반 벨트를 시험 착용해 보고, 발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애가 있으면 운동을 멈추고 진료를 먼저 받으세요."
-    ],
-    warn: "운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추세요."
-  }
-};
-
-/* ══════════ 화면 ══════════ */
-(function () {
-  var flagBoxes = Array.prototype.slice.call(document.querySelectorAll("#flags input"));
-  var alertBox = document.getElementById("redAlert");
-  var salesArea = document.getElementById("salesArea");
-  var resultCard = document.getElementById("resultCard");
-  var hint = document.getElementById("hint");
-  var quiz = document.getElementById("quiz");
-  var resultType = null;
-  var reduceMotion = false;
-  try {
-    reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  } catch (e) { reduceMotion = false; }
-
-  function scrollTo(el) {
-    if (!el || !el.scrollIntoView) return;
-    try { el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); }
-    catch (e) { el.scrollIntoView(); }
-  }
-
-  function anyFlag() {
-    var on = false;
-    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) { on = true; } }
-    return on;
-  }
-
-  function refreshSales() {
-    var hide = shouldHideSales(anyFlag(), resultType);
-    salesArea.classList.toggle("hide", hide);
-  }
-
-  function refreshFlags() {
-    for (var i = 0; i < flagBoxes.length; i++) {
-      var box = flagBoxes[i];
-      var label = box.closest ? box.closest(".flag") : null;
-      if (label) label.classList.toggle("on", box.checked);
-    }
-    var on = anyFlag();
-    var wasOn = alertBox.classList.contains("show");
-    alertBox.classList.toggle("show", on);
-    if (on) {
-      resultCard.classList.remove("show");
-      resultType = null;
-      if (!wasOn) scrollTo(alertBox);
-    }
-    refreshSales();
-  }
-
-  for (var f = 0; f < flagBoxes.length; f++) {
-    flagBoxes[f].addEventListener("change", refreshFlags);
-  }
-
-  var allRadios = document.querySelectorAll(".opt input");
-  for (var r = 0; r < allRadios.length; r++) {
-    allRadios[r].addEventListener("change", function () {
-      var group = quiz.querySelectorAll('input[name="' + this.name + '"]');
-      for (var g = 0; g < group.length; g++) {
-        var box = group[g].closest ? group[g].closest(".opt") : null;
-        if (box) box.classList.toggle("on", group[g].checked);
-      }
-    });
-  }
-
-  function readAnswers() {
-    var answers = {};
-    var keys = ["q1", "q2", "q3", "q4", "q5"];
-    for (var k = 0; k < keys.length; k++) {
-      var el = quiz.querySelector('input[name="' + keys[k] + '"]:checked');
-      if (el) answers[keys[k]] = el.value;
-    }
-    return answers;
-  }
-
-  quiz.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (anyFlag()) { scrollTo(alertBox); return; }
-    var answers = readAnswers();
-    if (!answers.q1 || !answers.q2 || !answers.q3 || !answers.q4 || !answers.q5) {
-      hint.classList.add("show");
-      return;
-    }
-    hint.classList.remove("show");
-    renderResult(computeResult(answers));
-  });
-
-  function renderResult(res) {
-    resultType = res.type;
-    var info = TYPE_INFO[res.type];
-    var badge = document.getElementById("rTypeBadge");
-    badge.textContent = info.badge;
-    badge.style.background = info.color;
-    document.getElementById("rTypeName").textContent = info.name;
-    document.getElementById("rTypeDesc").textContent = info.desc;
-    document.getElementById("resultSub").textContent = res.type === "A"
-      ? "먼저 진료로 원인을 확인한 뒤, 이 점검을 다시 해 보세요."
-      : "오늘부터 이 순서로 하시면 됩니다.";
-    var locLab = ["다리 저림·발열·외상", "넓게 퍼짐", "허리 아래 한쪽 엉덩이"][res.scores.loc];
-    var whenLab = ["쉬어도 아프고 밤에 아픔", "오래 앉으면 뻐근", "앉았다 일어서기·계단에서 아프고 걸으면 편해짐"][res.scores.when];
-    var durLab = ["일상 6점↑·갑자기 심해짐", "1~6주·일상 4~5점", "6주↑·일상 0~3점"][res.scores.dur];
-    var otherLab = res.ans.q4 === "b" ? "염증성 의심"
-      : (res.ans.q4 === "c" ? "외상·감염·종양·신경 의심" : "없음");
-    var signLab = res.sign === 0 ? "확인할 신호 없음"
-      : (res.ans.q5 === "c" ? "대소변·안장 감각 장애" : "4~6주 무반응·재발");
-    document.getElementById("rScores").innerHTML =
-      '<span class="score">아픈 곳 ' + locLab + "</span>" +
-      '<span class="score">유발 ' + whenLab + "</span>" +
-      '<span class="score">기간·심도 ' + durLab + "</span>" +
-      '<span class="score">다른 원인 ' + otherLab + "</span>" +
-      '<span class="score">' + signLab + "</span>";
-    var items = [];
-    for (var i = 0; i < info.lines.length; i++) {
-      items.push("<li>" + info.lines[i] + "</li>");
-    }
-    document.getElementById("rDo").innerHTML = items.join("");
-    document.getElementById("rWarn").innerHTML = "<b>이럴 때는 멈추세요</b> · " + info.warn;
-    var nerveEl = document.getElementById("rNerve");
-    if (res.type !== "A" && res.signNote) {
-      nerveEl.innerHTML = "<b>4~6주 보존적 관리에도 좋아지지 않거나 자꾸 재발한다고 답하셨습니다.</b> 지금은 단계에 맞춰 시작하지만, " +
-        "4~6주 동안 꾸준히 해도 좋아지지 않으면 영상·정형외과 진료를 받아 다른 원인과 다음 치료를 함께 상의하세요.";
-    } else if (res.type !== "A" && res.otherNote) {
-      nerveEl.innerHTML = "<b>다른 원인을 의심할 만한 답을 고르셨습니다.</b> 40세 이전 발병·아침 강직 30분 이상·운동하면 좋아지는 통증은 염증성 척추관절염, 급성 외상 뒤 체중부하 불가는 골절일 수 있습니다 — 진료로 확인해 보세요.";
-    } else if (res.type !== "A" && res.spreadNote) {
-      nerveEl.innerHTML = "<b>아픈 곳이 허리 가운데나 여러 곳으로 넓게 퍼진다고 답하셨습니다.</b> 허리 디스크·후관절·고관절 등 다른 원인일 수 있으므로, " +
-        "부하를 줄이며 1~2주 지켜보고 좋아지지 않거나 다리로 저림이 내려가면 진료(영상)를 받으세요.";
-    } else {
-      nerveEl.innerHTML = "";
-    }
-    var fn = document.getElementById("rFunc");
-    if (res.type === "B") {
-      fn.innerHTML = "<b>운동 직후 통증과 다음 날 아침 통증, 가장 불편한 동작을 메모해 두세요.</b> 운동 중 통증이 가볍고 다음 날 아침 그대로면 잘 되고 있는 것입니다. " +
-        "4~6주 뒤에도 그대로이거나 자주 재발하면 진료를 받아 보세요.";
-      fn.classList.add("show");
-    } else if (res.type === "C") {
-      fn.innerHTML = "<b>운동 중 통증이 가볍고 다음 날 아침 악화가 없으면 강도를 조금씩 올려 갑니다.</b> " +
-        "골반 기울임·호흡에서 시작해 단계별 강화 루틴으로 이어가고, 꾸준히 이어가도 반응이 없으면 진료를 고려하세요.";
-      fn.classList.add("show");
-    } else {
-      fn.classList.remove("show");
-      fn.innerHTML = "";
-    }
-    resultCard.classList.add("show");
-    refreshSales();
-    scrollTo(resultCard);
-  }
-
-  document.getElementById("againBtn").addEventListener("click", function () {
-    quiz.reset();
-    var opts = document.querySelectorAll(".opt");
-    for (var i = 0; i < opts.length; i++) { opts[i].classList.remove("on"); }
-    resultCard.classList.remove("show");
-    resultType = null;
-    refreshSales();
-    scrollTo(document.getElementById("checkCard"));
-  });
-
-  /* 판매 영역 그리기 — 링크가 없거나 visible:false 인 항목은 아예 그리지 않는다 */
-  (function renderSales() {
-    var g = SITE_CONFIG.groble;
-    var banner = document.getElementById("grobleBanner");
-    if (!g || g.visible === false || !g.url) {
-      banner.style.display = "none";
-    } else {
-      document.getElementById("groblePrice").textContent = g.price || "";
-      var btn = document.getElementById("grobleBtn");
-      btn.textContent = g.label || "안내서 보기";
-      btn.href = g.url;
-    }
-
-    var list = document.getElementById("itemList");
-    var items = [];
-    for (var i = 0; i < (SITE_CONFIG.coupang || []).length; i++) {
-      var c = SITE_CONFIG.coupang[i];
-      if (c.visible !== false && c.url) items.push(c);
-    }
-    if (!items.length) {
-      document.getElementById("adNote").style.display = "none";
-    }
-    var html = "";
-    for (var j = 0; j < items.length; j++) {
-      var it = items[j];
-      var link = '<a class="go" href="' + it.url + '" target="_blank" rel="noopener sponsored">쿠팡에서 가격 보기 →</a>';
-      html += '<div class="item"><div class="top"><h4>' + it.name + '</h4><span class="tag">' + it.tag + "</span></div>" +
-        "<p>" + it.desc + "</p>" +
-        '<div class="why"><b style="color:#152B47">왜 추천하나요</b> · ' + it.why + "</div>" +
-        link + "</div>";
-    }
-    list.innerHTML = html;
-    if (SITE_CONFIG.adNote) document.getElementById("adNote").textContent = SITE_CONFIG.adNote;
-  })();
-
-  /* 근거 모달 */
-  var modal = document.getElementById("evidenceModal");
-  var lastFocus = null;
-  document.getElementById("openEvidence").addEventListener("click", function () {
-    lastFocus = this;
-    modal.classList.add("open");
-    document.body.style.overflow = "hidden";
-  });
-  function closeModal() {
-    modal.classList.remove("open");
-    document.body.style.overflow = "";
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
-  }
-  document.getElementById("closeEvidence").addEventListener("click", closeModal);
-  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
-  });
-})();
-</script>
+<script type="application/json" id="tool-data">{"slug":"sijd","qids":["q1","q2","q3","q4","q5"],"fields":["loc","when","dur","other","sign"],"answer_scores":{"q1":{"a":2,"b":1,"c":0},"q2":{"a":2,"b":1,"c":0},"q3":{"a":2,"b":1,"c":0},"q4":{"a":0,"b":2,"c":2},"q5":{"a":0,"b":1,"c":2}},"type_rule":[{"type":"A","when":"s.other===2 || s.sign===2 || a.q1==='c'"},{"type":"B","when":"s.sign===1 || s.when===0 || s.dur===0 || (s.loc+s.when+s.dur)<4"},{"type":"C","when":"true"}],"results":{"A":{"badge":"A","color":"#A23F2E","name":"병원 먼저 확인형","desc":"다른 원인(염증성 척추관절염·감염·골절·종양·요추 신경근병증 등)이나 적신호를 먼저 확인해야 하는 상태","lines":["<b>오늘은 운동을 미루고<\/b> 정형외과·재활의학과·류마티스과에 먼저 가 보세요. 같은 ‘한쪽 엉덩이가 아프다’도 원인이 다르면 해야 할 일이 달라집니다.","가서 말할 것: <b>언제부터 아팠는지 · 한쪽 엉덩이인지 넓게 퍼지는지 · 아침 강직이 30분 이상인지 · 운동하면 좋아지는지 · 밤에 아픈지 · 다리 저림·힘 빠짐 · 대소변 조절·안장 감각 · 발열·외상·체중 감소<\/b>를 그대로 말하면 됩니다.","40세 이전 발병·아침 강직 30분 이상·운동하면 좋아짐·번갈아 아픈 엉덩이가 있으면 <b>염증성 척추관절염<\/b>을 먼저 확인해야 하고, 류마티스 진료·혈액·영상 검사가 필요합니다.","발열·오한·국소 열감·붓기, 낙상·교통사고 뒤 체중을 실을 수 없음, 대소변 조절 장애·안장 감각 저하가 있으면 지체 없이 응급 진료를 받으세요.","진료 전에는 <b>강한 비틀림·스트레칭·운동을 멈추고<\/b>, 통증 없는 범위의 걷기만 하며 편하게 지내세요."],"warn":"대소변 조절 장애·안장 감각 저하, 발열·외상 뒤 체중부하 불가, 야간통·체중 감소는 즉시 진료입니다.","cta_line":null},"B":{"badge":"B","color":"#152B47","name":"통증·부하 관리 우선형","desc":"넓게 퍼지거나, 오래 앉으면 뻐근하거나, 일상에서 4~5점이거나, 4~6주 반응이 없는 단계 — 부하를 줄이며 관찰부터","lines":["<b>오늘부터 다리 꼬기·한쪽으로 기대 서기·한쪽 다리로 버티기를 멈추고<\/b>, 30분마다 일어나 1~2분 걷습니다. 통증 없는 걷기 10~20분으로 움직임을 유지하세요.","<b>무릎 아래 수건 받치고 골반 기울임 + 복식 호흡<\/b>을 아래 4번처럼 가볍게 시작해 보세요. 운동 중 통증이 가볍고 다음 날 아침 악화가 없는 범위에서만 이어가고, 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.","아픈 곳이 <b>허리 아래 한쪽 엉덩이 위인지 한 번 더 확인<\/b>하세요. 다리로 저림·힘이 빠지거나 밤에 아프면 진료를 먼저 받습니다.","운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추고, 4~6주 관리해도 좋아지지 않거나 자주 재발하면 진료를 받아 다른 원인과 다음 치료를 상담하세요."],"warn":"운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추세요.","cta_line":"부하 관리 우선형 — 2주 관찰 체크리스트와 진행표가 담긴 14쪽 안내서 · 3,000원"},"C":{"badge":"C","color":"#4C6B52","name":"12주 단계 재활형","desc":"허리 아래 한쪽 엉덩이 위가 아프고, 앉았다 일어서기·돌아눕기·계단에서 아프며 걸으면 편해지는 전형적 양상 — 골반 기울임·호흡부터 차근차근","lines":["<b>오늘부터 아래 4번 무릎 아래 수건 받치고 골반 기울임 + 복식 호흡<\/b>과 <b>다리 꼬기·한쪽 기대 서기 멈추기<\/b>로 시작하세요.","현재 상태는 단순 통증 관리를 넘어 <b>단계별 근력 재교육<\/b>이 필요한 시기입니다. 오늘 해 본 호흡·골반 기울임을 시작으로, 구체적인 단계별 루틴과 통증 허용 기준은 홈케어 안내서에서 바로 따라 하실 수 있습니다.","운동 중 통증이 뚜렷하게 오르거나 다리 저림이 생기면 멈추고, 4~6주 관리해도 좋아지지 않거나 자주 재발하면 진료를 받아 재평가를 받으세요.","임신·산후이거나 골반이 불안정하게 느껴지면 활동 시 골반 벨트를 시험 착용해 보고, 발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애가 있으면 운동을 멈추고 진료를 먼저 받으세요."],"warn":"운동 중 통증이 뚜렷하게 오르거나 다음 날 아침 더 아프면 양을 줄이거나 멈추세요.","cta_line":"12주 단계 재활형 — 오늘 1동작 다음 순서와 12주 진행표가 담긴 14쪽 안내서 · 3,000원"}},"labels":{"loc":["다리 저림·발열·외상","넓게 퍼짐","허리 아래 한쪽 엉덩이"],"when":["쉬어도 아프고 밤에 아픔","오래 앉으면 뻐근","앉았다 일어서기·계단에서 아프고 걸으면 편해짐"],"dur":["일상 6점↑·갑자기 심해짐","1~6주·일상 4~5점","6주↑·일상 0~3점"],"other":{"a":"없음","b":"염증성 의심","c":"외상·감염·종양·신경 의심"},"sign":{"a":"확인할 신호 없음","b":"4~6주 무반응·재발","c":"대소변·안장 감각 장애"},"other_field":"다른 원인"},"notes":{"sign":"<b>4~6주 보존적 관리에도 좋아지지 않거나 자꾸 재발한다고 답하셨습니다.<\/b> 지금은 단계에 맞춰 시작하지만, 4~6주 동안 꾸준히 해도 좋아지지 않으면 영상·정형외과 진료를 받아 다른 원인과 다음 치료를 함께 상의하세요.","other":"<b>다른 원인을 의심할 만한 답을 고르셨습니다.<\/b> 40세 이전 발병·아침 강직 30분 이상·운동하면 좋아지는 통증은 염증성 척추관절염, 급성 외상 뒤 체중부하 불가는 골절일 수 있습니다 — 진료로 확인해 보세요.","spread":"<b>아픈 곳이 허리 가운데나 여러 곳으로 넓게 퍼진다고 답하셨습니다.<\/b> 허리 디스크·후관절·고관절 등 다른 원인일 수 있으므로, 부하를 줄이며 1~2주 지켜보고 좋아지지 않거나 다리로 저림이 내려가면 진료(영상)를 받으세요."},"func_note":{"B":"<b>운동 직후 통증과 다음 날 아침 통증, 가장 불편한 동작을 메모해 두세요.<\/b> 운동 중 통증이 가볍고 다음 날 아침 그대로면 잘 되고 있는 것입니다. 4~6주 뒤에도 그대로이거나 자주 재발하면 진료를 받아 보세요.","C":"<b>운동 중 통증이 가볍고 다음 날 아침 악화가 없으면 강도를 조금씩 올려 갑니다.<\/b> 골반 기울임·호흡에서 시작해 단계별 강화 루틴으로 이어가고, 꾸준히 이어가도 반응이 없으면 진료를 고려하세요."},"sub":{"A":"먼저 진료로 원인을 확인한 뒤, 이 점검을 다시 해 보세요.","default":"오늘부터 이 순서로 하시면 됩니다."},"sticky":{"title":"천장관절 12주 PDF · 3,000원","kicker_tpl":"{badge}형 · {name}","btn":"안내서 보기"},"sales":{"visible":true,"url":"https://www.groble.im/products/FMAwYD","price_label":"3,000원","cta_label":"안내서 보기"}}</script>
+<script src="../assets/tool.js" defer></script>
 </body>
 </html>

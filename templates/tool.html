@@ -1,0 +1,356 @@
+{# ═══════════════════════════════════════════════════════════════════
+   bodychecknote.com — 도구 페이지 마스터 템플릿 (SSOT / C안 1단계)
+   · 데이터: data/site.json · data/categories.json · data/tools/{slug}.json
+   · 공통 자산: ../assets/tool.css · ../assets/tool.js
+   · 이 파일 1개만 고치면 data/tools/*.json 전체 페이지에 자동 반영된다.
+   블록 순서:
+     head(meta·OG·JSON-LD) → header → breadcrumb → redAlert → hero → BLUF
+     → why → [1] flags → [2] quiz → [3] result → [4] one-move
+     → #salesArea: 단품 카드 → P0-1 미리보기 → P0-2 가격비교(번들 발행 시)
+                   → 쿠팡 준비물(제휴) → P1 FAQ
+     → 근거 버튼+모달 → 같은 부위 → 면책 → 푸터 → P0-3 Sticky CTA
+   ═══════════════════════════════════════════════════════════════════ #}
+<!DOCTYPE html>
+<html lang="{{ tool.lang }}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>{{ tool.meta.title }}</title>
+<meta name="description" content="{{ tool.meta.description }}" />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="현직 물리치료사" />
+<meta name="theme-color" content="{{ tool.meta.theme }}" />
+<link rel="canonical" href="{{ tool.meta.canonical }}" />
+<meta name="google-adsense-account" content="{{ site.adsense_account }}" />
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_account }}" crossorigin="anonymous"></script>
+<meta property="og:type" content="article" />
+<meta property="og:title" content="{{ tool.meta.og_title }}" />
+<meta property="og:description" content="{{ tool.meta.og_description }}" />
+<meta property="og:locale" content="{{ site.locale }}" />
+<meta property="og:url" content="{{ tool.meta.canonical }}" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="../assets/tool.css" />
+<script type="application/ld+json" id="ld-medical-webpage">{{ jsonld_medical|safe }}</script>
+<script type="application/ld+json" id="ld-breadcrumb">{{ jsonld_breadcrumb|safe }}</script>
+{% if jsonld_faq %}<script type="application/ld+json" id="ld-faq">{{ jsonld_faq|safe }}</script>{% endif %}
+</head>
+<body>
+<div class="page">
+
+  <header class="site">
+    <div class="brand"><strong>{{ site.name }}</strong><span class="dot">|</span><span>{{ site.author }}</span></div>
+  </header>
+
+  <nav class="crumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="/">홈</a></li>
+      <li><a href="/directory/">전체 도구</a></li>
+      <li><a href="/directory/#{{ tool.region }}">{{ region_label }}</a></li>
+      <li aria-current="page">{{ tool.title.short }}</li>
+    </ol>
+  </nav>
+
+  <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
+  <div class="alert" id="redAlert" role="alert" aria-live="assertive">
+    <h2><span class="num">!</span>{{ tool.alert.title }}</h2>
+    <p>{{ tool.alert.intro_html|safe }}</p>
+    <ul>{% for it in tool.alert["items"] %}<li>{{ it|safe }}</li>{% endfor %}</ul>
+    <p class="urgent">{{ tool.alert.urgent_html }}</p>
+    <p style="margin-bottom:0">{{ tool.alert.outro_html }}</p>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">{{ tool.hero.eyebrow }}</div>
+    <h1>{{ tool.hero.h1_html|safe }}</h1>
+    <p class="lead">{{ tool.hero.lead_html|safe }}</p>
+    <div class="chips">{% for c in tool.hero.chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+  </section>
+
+  <!-- BLUF 3줄 요약 -->
+  <section class="geo-bluf" aria-label="3줄 요약">
+    <p class="geo-bluf-kicker">{{ labels.bluf_kicker }}</p>
+    <p>{{ tool.bluf_html|safe }}</p>
+  </section>
+
+  <!-- 0. Why 해설 -->
+  <section class="card why" id="whyCard">
+    {% if tool.why.figure and tool.why.figure.web %}
+    <figure class="why-figure">
+      <img src="{{ tool.why.figure.web.src }}" alt="{{ tool.why.figure.web.alt }}" width="{{ tool.why.figure.web.w }}" height="{{ tool.why.figure.web.h }}" loading="lazy" />
+    </figure>
+    {% endif %}
+    <h2>{{ tool.why.h2 }}</h2>
+    <div class="why-intro">{{ tool.why.intro_html|safe }}</div>
+    {% for b in tool.why.blocks %}
+    <div class="why-block">
+      <h3><span class="pick">{{ b.no }}</span><span>{{ b.heading }}</span></h3>
+      <div class="ans">{{ b.answer_html|safe }}</div>
+    </div>
+    {% endfor %}
+  </section>
+
+  <!-- 1. 안전 신호 체크 -->
+  <section class="card" id="flagsCard">
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">1</span>{{ labels.flags_title }}</h2>
+    <p class="sub">{{ labels.flags_sub }}</p>
+    <div class="flags" id="flags">
+      {% for f in tool.flags %}
+      <label class="flag"><input type="checkbox" data-flag="{{ f.id }}" />
+        <span class="txt"><b>{{ f.text }}</b><small>{{ f.note }}</small></span></label>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- 2. 자가 점검 문항 -->
+  <section class="card" id="checkCard">
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">2</span>{{ labels.quiz_title }}</h2>
+    <p class="sub">{{ tool.quiz.intro_html }}</p>
+    <form id="quiz" novalidate>
+      {% for q in tool.quiz.questions %}
+      <div class="q">
+        <div class="qt"><span class="n">{{ q.no }}</span><span>{{ q.title }}</span></div>
+        <div class="opts">
+          {% for o in q.options %}
+          <label class="opt"><input type="radio" name="{{ q.id }}" value="{{ o.v }}" /><span>{{ o.label }}</span></label>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+      <div style="margin-top:18px">
+        <button type="submit" class="btn" id="checkBtn">{{ labels.check_btn }}</button>
+        <p class="hint" id="hint">{{ labels.check_hint }}</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" id="resultCard" aria-live="polite">
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">3</span>{{ labels.result_title }}</h2>
+    <p class="sub" id="resultSub">오늘부터 이 순서로 하시면 됩니다.</p>
+    <div class="rtype">
+      <div class="badge" id="rTypeBadge">A</div>
+      <div class="name"><span id="rTypeName"></span><small id="rTypeDesc"></small></div>
+    </div>
+    <div class="scores" id="rScores"></div>
+    <ul class="do" id="rDo"></ul>
+    <div class="callout warn" id="rWarn"></div>
+    <div class="callout" id="rNerve"></div>
+    <div class="func-note" id="rFunc"></div>
+    <div class="result-foot">
+      <span class="keep-note">{{ labels.sales_autohide_note }}</span>
+    </div>
+    <div class="result-actions">
+      <button type="button" class="btn secondary" id="againBtn">{{ labels.again_btn }}</button>
+    </div>
+  </section>
+
+  <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
+  <section class="card" id="exCard">
+    <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>{{ tool.one_move.h2 }}</h2>
+    <p class="sub">{{ tool.one_move.sub_html|safe }}</p>
+    <div class="ex">
+      <figure class="figure">
+        <img src="{{ tool.one_move.figure.src }}" alt="{{ tool.one_move.figure.alt }}" width="{{ tool.one_move.figure.w }}" height="{{ tool.one_move.figure.h }}" loading="lazy" />
+        <figcaption>{{ tool.one_move.figure.caption_html|safe }}</figcaption>
+      </figure>
+      <div>
+        <ol class="steps">{% for s in tool.one_move.steps_html %}<li>{{ s|safe }}</li>{% endfor %}</ol>
+        <p class="caution">{{ tool.one_move.caution_html|safe }}</p>
+      </div>
+    </div>
+    <div class="locked">{{ tool.one_move.locked_html|safe }}</div>
+  </section>
+
+  {% if tool.sales.visible %}
+  <!-- 판매 영역 (안전 신호 · A형일 때 숨김: tool.js 가 .hide 토글) -->
+  <div class="sales" id="salesArea">
+    <h2 class="sales-head">{{ labels.sales_kicker }}</h2>
+
+    <!-- 단품 카드 -->
+    <div class="banner" id="grobleBanner">
+      <div class="kicker">{{ tool.sales.kicker }}</div>
+      <h3>{{ tool.sales.title }}</h3>
+      <p>{{ tool.sales.desc_html|safe }}</p>
+      {% if tool.sales.includes %}
+      <ul class="includes" aria-label="{{ labels.sales_includes_label }}">{% for x in tool.sales.includes %}<li>{{ x }}</li>{% endfor %}</ul>
+      {% endif %}
+      <div class="banner-foot">
+        <div class="banner-price"><span class="now" id="groblePrice">{{ tool.sales.price_label }}</span><span class="per">PDF 1권 · 결제 후 즉시 다운로드</span></div>
+        <a class="btn terra" id="grobleBtn" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener">{{ tool.sales.cta_label }}</a>
+      </div>
+    </div>
+
+    {% if tool.sales.toc and tool.sales.preview %}
+    <!-- 안내서 미리보기: 목차 + 흐린 3쪽 -->
+    <section class="card preview-card" id="previewCard" aria-label="안내서 미리보기">
+      <div class="card-head">
+        <span class="num-badge" aria-hidden="true">1</span>
+        <div class="head-txt">
+          <div class="kicker-row">
+            <div class="kicker">{{ labels.preview_kicker }}</div>
+            <span class="pages-pill">{{ tool.sales.preview_label }}</span>
+          </div>
+          <h2 class="card-title">{{ labels.preview_title }}</h2>
+        </div>
+      </div>
+      <ul class="toc" aria-label="안내서 목차 4줄 요약">
+        {% for row in tool.sales.toc %}<li><span class="pg">{{ row.pg }}</span><span>{{ row.text }}</span></li>{% endfor %}
+      </ul>
+      <div class="thumbs" aria-label="실제 PDF 3쪽 흐림 미리보기">
+        {% for t in tool.sales.preview.thumbs %}
+        <figure>
+          <div class="thumb">
+            <img src="{{ t.src }}" alt="{{ t.alt }}" width="440" height="622" loading="lazy" />
+            <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <span class="pv">{{ t.pv }}</span>
+          </div>
+          <figcaption>{{ t.cap }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      <div class="pdf-badge">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        {{ labels.preview_badge }}
+      </div>
+      <p class="micro">{{ labels.preview_micro }}</p>
+    </section>
+    {% endif %}
+
+    {% if bundle_card %}
+    <!-- 가격 비교: 단품 vs 올인원 팩 (bundle.visible=true 일 때만 렌더) -->
+    <section class="card price-card" id="priceCard" aria-label="가격 비교">
+      <div class="card-head">
+        <span class="num-badge" aria-hidden="true">2</span>
+        <div class="head-txt">
+          <div class="kicker">{{ labels.price_kicker }}</div>
+          <h2 class="card-title">{{ labels.price_title }}</h2>
+        </div>
+      </div>
+      <div class="opt-box opt-single">
+        <div class="opt-top">
+          <span class="opt-label">{{ labels.price_single_label }}</span>
+          <span class="opt-price">{{ single_card.price_num }}<small>원</small></span>
+        </div>
+        <div class="opt-name">{{ tool.sales.title }}</div>
+        <div class="opt-meta">{{ tool.sales.pages }}쪽 · 바로 소장 PDF · 결제 후 즉시 다운로드</div>
+        <a class="opt-link" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener">{{ tool.sales.cta_label }} →</a>
+      </div>
+      <div class="vs">{{ labels.price_vs }}</div>
+      <div class="opt-box opt-bundle">
+        <div class="opt-top">
+          <span class="opt-label">{{ bundle_card.kicker }}</span>
+          {% if bundle_card.recommend %}<span class="rec-badge">{{ labels.price_bundle_recommend }}</span>{% endif %}
+          <span class="opt-price">{{ bundle_card.price_num }}<small>원</small></span>
+        </div>
+        <div class="opt-name">{{ bundle_card.name }} · 합본 {{ bundle_card.pages }}쪽</div>
+        <div class="opt-meta"><s>단품 합계 {{ bundle_card.list_total_label }}</s> → <b>{{ bundle_card.price_label }}</b> · 건당 {{ bundle_card.per_unit_label }}</div>
+        <div class="save-line">{{ bundle_card.save_label }} 절약 · 단품 {{ bundle_card.count }}종을 합본 1권으로</div>
+        <a class="opt-link" href="{{ bundle_card.url }}" target="_blank" rel="noopener">{{ bundle_card.cta_label }} →</a>
+      </div>
+      <p class="micro">{{ labels.price_micro }}</p>
+    </section>
+    {% endif %}
+
+    {% if coupang_items %}
+    <!-- 쿠팡 보조용품 (제휴) -->
+    <h2 class="coupang-head">{{ labels.coupang_title }}</h2>
+    <p class="sub" style="margin-bottom:4px">{{ labels.coupang_sub }}</p>
+    <div class="items" id="itemList">
+      {% for c in coupang_items %}
+      <div class="item">
+        <div class="top"><h4>{{ c.name }}</h4><span class="tag">{{ c.tag }}</span></div>
+        <p>{{ c.desc }}</p>
+        <div class="why"><b>{{ labels.coupang_why_label }}</b> · {{ c.why_html|safe }}</div>
+        <a class="go" href="{{ c.url }}" target="_blank" rel="noopener sponsored">{{ labels.coupang_btn }}</a>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="ad-note" id="adNote">{{ tool.ad_note }}</p>
+    {% endif %}
+
+    {% if faq_items %}
+    <!-- 구매 전 FAQ -->
+    <section class="card faq-card" id="faqCard" aria-label="구매 전 FAQ">
+      <div class="card-head">
+        <span class="num-badge" aria-hidden="true">3</span>
+        <div class="head-txt">
+          <div class="kicker">{{ labels.faq_kicker }}</div>
+          <h2 class="card-title">{{ labels.faq_title }}</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        {% for f in faq_items %}
+        <details{% if loop.first %} open{% endif %}>
+          <summary>
+            <span class="q"><span class="qmark">Q</span>{{ f.q }}</span>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="ans">{{ f.a|safe }}</div>
+        </details>
+        {% endfor %}
+      </div>
+      <p class="micro">{{ labels.faq_note }}</p>
+    </section>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <!-- 근거 요약 -->
+  <div class="evidence-btn">
+    <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:13px 22px">{{ labels.evidence_btn }}</button>
+  </div>
+
+  <!-- 같은 부위 다른 자가체크 -->
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">{{ labels.related_title }}</h2>
+    <p class="lead">{{ tool.related.lead_html }}</p>
+    <div class="related-grid">
+      {% for r in tool.related.same %}<a href="{{ r.href }}"><b>{{ r.title }}</b><span>{{ r.desc }}</span></a>{% endfor %}
+    </div>
+    <a class="related-more" href="{{ tool.related.more_href }}">{{ tool.related.more_label }}</a>
+  </section>
+
+  <div class="disclaimer">{{ tool.disclaimer_html|safe }}</div>
+
+  <footer class="site">
+    <nav class="foot-nav" aria-label="사이트 안내">
+      {% for n in footer_nav %}<a href="{{ n.href }}">{{ n.label }}</a>{% endfor %}
+    </nav>
+    <strong>{{ site.name }}</strong> · {{ site.author }}<br />
+    {{ tool.footer_line2 }}<br />
+    <span class="aff-note">{{ tool.disclosure }}</span>
+  </footer>
+</div>
+
+<!-- 하단 고정 안내서 보기 (결과 B·C · 적신호 없음 · 결과 카드 아래로 스크롤 시 표시) -->
+<div class="sticky-cta" id="stickyCta" role="region" aria-label="{{ labels.sticky_aria }}" aria-hidden="true">
+  <button class="sticky-close" id="stickyClose" type="button" aria-label="{{ labels.sticky_close_aria }}">×</button>
+  <div class="sticky-txt">
+    <span class="sticky-kicker" id="stickyKicker"></span>
+    <span class="sticky-title" id="stickyTitle">{{ tool.sales.sticky.title }}</span>
+  </div>
+  <a class="sticky-btn" id="stickyBtn" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener">{{ tool.sales.sticky.btn }} <span class="ar">→</span></a>
+</div>
+
+<!-- 근거 모달 -->
+<div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+  <div class="sheet">
+    <button class="close" id="closeEvidence" aria-label="닫기">×</button>
+    <h2 id="evidenceTitle">이 안내의 근거</h2>
+    <p class="sub">{{ tool.evidence.sub_html }}</p>
+    {% for it in tool.evidence["items"] %}
+    <div class="paper">
+      <div class="kind">{{ it.kind }}</div>
+      <h3>{{ it.title }}</h3>
+      <p>{{ it.body_html|safe }}</p>
+    </div>
+    {% endfor %}
+    <p class="note">{{ tool.evidence.note_html|safe }}</p>
+  </div>
+</div>
+
+<script type="application/json" id="tool-data">{{ tool_data_json|safe }}</script>
+<script src="../assets/tool.js" defer></script>
+</body>
+</html>

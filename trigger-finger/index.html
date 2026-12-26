@@ -590,7 +590,7 @@
               자가체크 시작하기
               <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v13M5 11l5 5 5-5"/></svg>
             </a>
-            <button class="btn btn-ghost" type="button" id="btn-evidence" aria-haspopup="dialog" aria-controls="evidence-modal">근거 논문 보기</button>
+            <button class="btn btn-ghost" type="button" id="btn-evidence" aria-haspopup="dialog" aria-controls="evidence-modal">근거 요약 보기</button>
           </div>
           <p class="hero-note">
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="10" height="7" rx="2"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>
@@ -1032,7 +1032,6 @@
           <div>
             <h3>Shen 등, 2020 · 메타분석 (16 RCT · 1,185명)</h3>
             <p>주사는 1개월까지 위약보다 성공률이 높았고(RR 3.70), 4개월에는 차이가 사라졌습니다(RR 3.21, 0.88–11.79). 수술은 모든 시점에서 주사보다 우수했습니다(12개월 RR 0.38).</p>
-            <p class="paper-cite">Shen PC, et al. Comparative effectiveness of various treatment strategies for trigger finger by pairwise meta-analysis. <i>Clin Rehabil</i>. 2020;34(9):1217–1229 · PMID 32539454</p>
           </div>
         </article>
         <article class="ev">
@@ -1040,7 +1039,6 @@
           <div>
             <h3>Atthakomol 등, 2023 · 무작위 연구 (120명)</h3>
             <p>부목 단독 vs 주사 단독 vs 병용을 1년간 비교했을 때 통증·기능에 임상적으로 중요한 차이가 없었습니다. 연구진은 부목 단독을 첫 치료로 권했습니다.</p>
-            <p class="paper-cite">Atthakomol P, et al. Are There Differences in Pain Reduction and Functional Improvement Among Splint Alone, Steroid Alone, and Combination for the Treatment of Adults With Trigger Finger? <i>Clin Orthop Relat Res</i>. 2023;481(11):2281–2294 · PMID 37083487</p>
           </div>
         </article>
         <article class="ev">
@@ -1048,7 +1046,6 @@
           <div>
             <h3>Leong 등, 2023 · 체계적 문헌고찰 (부목 11편)</h3>
             <p>성인은 MCP 또는 PIP/DIP 한 관절만 고정했습니다. 주먹을 쥘 때 걸리는 횟수가 1.37회 줄고, 통증(VAS)은 0.92~2.00 개선되었습니다.</p>
-            <p class="paper-cite">Leong L, et al. Orthotic intervention options to non-surgically manage adult and pediatric trigger finger: A systematic review. <i>J Hand Ther</i>. 2023;36(2):302–315 · PMID 37391318</p>
           </div>
         </article>
       </div>
@@ -1169,33 +1166,35 @@
     <div class="modal-grab" aria-hidden="true"></div>
     <div class="modal-head">
       <div>
-        <span class="modal-kicker">근거 논문 3편 · 감별 기준</span>
-        <h2 id="evidence-modal-title">이 페이지가 기대는 논문</h2>
-        <p id="evidence-modal-desc">수치는 각 논문 초록에 보고된 값 그대로입니다. 진단이 아니라 교육용 정리입니다.</p>
+        <span class="modal-kicker">근거 요약 3편 · 감별 기준</span>
+        <h2 id="evidence-modal-title">근거 핵심 결론</h2>
+        <p id="evidence-modal-desc">이 페이지에는 결론 요약만 두었고, 상세 문헌 서지와 연구별 요약은 홈케어 안내서(PDF) 부록에 있습니다.</p>
       </div>
-      <button class="modal-x" type="button" id="btn-modal-close" aria-label="근거 논문 창 닫기">
+      <button class="modal-x" type="button" id="btn-modal-close" aria-label="근거 요약 창 닫기">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>
       </button>
     </div>
-    <div class="modal-body">
+        <div class="modal-body">
       <div class="modal-block">
-        <h3>Shen 2020 — 치료법 비교 메타분석</h3>
-        <p>16개 무작위 연구, 1,185명. 주사 vs 위약 성공률: 1주 RR 19.00 / 1개월 3.70 / 4개월 3.21(0.88–11.79, 유의하지 않음). 수술이 모든 시점에서 주사보다 우수(1개월 RR 0.48, 12개월 0.38). 체외충격파·소염제 주사와 주사는 차이가 없었습니다.</p>
-        <p class="paper-cite">Shen PC, Chou SH, Lu CC, Fu YC, Lu CK, Liu WC, Huang PJ, Tien YC, Shih CL. <i>Clin Rehabil</i>. 2020 Sep;34(9):1217–1229 · doi:10.1177/0269215520932619 · PMID 32539454</p>
+        <h3>근거 개요 — 2020~2023년 메타분석·무작위 연구·부목 고찰을 바탕으로</h3>
+        <p>2020년 메타분석, 2023년 무작위 연구·부목 체계적 문헌고찰을 바탕으로 현직 물리치료사가 일상어로 정리했습니다.
+         상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 담았습니다.</p>
       </div>
       <div class="modal-block">
-        <h3>Atthakomol 2023 — 부목 vs 주사 vs 병용</h3>
-        <p>성인 120명을 세 군으로 나눠 6·12·52주를 봤습니다. 부목은 MCP 중립 고정을 하루 8시간 이상, 6주. 세 군의 통증(VAS)과 손 기능(MHQ)에 임상적으로 중요한 차이가 없었고, 연구진은 부목 단독을 첫 치료로 권고했습니다.</p>
-        <p class="paper-cite">Atthakomol P, Wangtrakunchai V, Chanthana P, Phinyo P, Manosroi W. <i>Clin Orthop Relat Res</i>. 2023 Nov;481(11):2281–2294 · doi:10.1097/CORR.0000000000002662 · PMID 37083487</p>
+        <h3>핵심 결론 ① — 주사는 단기, 수술은 모든 시점에서 우수</h3>
+        <p><b>주사는 1개월까지 위약보다 성공률이 높았고 4개월에는 차이가 사라졌습니다.</b> 16개 무작위 연구·1,185명 메타분석에서 주사는 1개월까지 위약보다 성공률이 높았고 4개월에는 차이가 사라졌습니다. 수술은 모든 시점에서 주사보다 우수했고, 체외충격파·소염제 주사와 주사는 차이가 없었습니다.</p>
       </div>
       <div class="modal-block">
-        <h3>Leong 2023 — 부목 체계적 문헌고찰</h3>
-        <p>11편(성인 9, 소아 2). 성인은 MCP 또는 PIP/DIP 한 관절만 고정했습니다. 주먹 쥘 때 걸림 1.37회, 빈도 2.07~2.54, VAS 0.92~2.00, NRS 0.49~1.31, QuickDASH 0.46~1.88 개선. 상대운동 부목은 근거가 없었습니다.</p>
-        <p class="paper-cite">Leong L, Chai SC, Howell JW, Hirth MJ. <i>J Hand Ther</i>. 2023 Apr-Jun;36(2):302–315 · doi:10.1016/j.jht.2023.05.016 · PMID 37391318</p>
+        <h3>핵심 결론 ② — 부목 단독도 첫 치료로 권할 수 있습니다</h3>
+        <p><b>부목 단독·주사 단독·병용을 1년간 비교했을 때 통증·기능에 임상적으로 중요한 차이가 없었습니다.</b> 성인 120명을 세 군으로 나눠 6·12·52주를 본 무작위 연구에서 부목은 MCP 중립 고정을 하루 8시간 이상 6주 동안 했고, 세 군의 통증과 손 기능에 임상적으로 중요한 차이가 없어 연구진은 부목 단독을 첫 치료로 권했습니다.</p>
       </div>
-      <p class="modal-note">감별 기준(감염성 건초염의 Kanavel 4징후, 듀피트렌 구축, MCP 관절염, 결절종, 수근관증후군)은 치료실 임상 기준을 일반인 언어로 바꾼 것입니다.</p>
+      <div class="modal-block">
+        <h3>핵심 결론 ③ — 부목은 한 관절만 고정</h3>
+        <p><b>부목 11편 고찰에서 주먹 쥘 때 걸리는 횟수와 통증이 개선됐습니다.</b> 성인은 MCP 또는 PIP/DIP 한 관절만 고정했고, 주먹을 쥘 때 걸리는 횟수·빈도·통증·기능 점수가 개선됐습니다. 상대운동 부목은 근거가 없었습니다. 연구마다 부목 형태와 착용 시간이 달라 '정답 각도'는 아직 없습니다.</p>
+      </div>
+      <p class="modal-note">감별 기준(감염성 건초염의 Kanavel 4징후, 듀피트렌 구축, MCP 관절염, 결절종, 수근관증후군)은 치료실 임상 기준을 일반인 언어로 바꾼 것입니다. 상세 문헌 목록과 연구별 요약은 홈케어 안내서(PDF) 부록에 있습니다.</p>
     </div>
-    <div class="modal-foot">
+<div class="modal-foot">
       <button class="btn btn-primary" type="button" id="btn-go-evidence">본문 근거 섹션으로</button>
     </div>
   </div>

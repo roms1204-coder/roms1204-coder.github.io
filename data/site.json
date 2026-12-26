@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "site": {
+    "name": "다정한 하루",
+    "author": "물리치료사 미캔러",
+    "origin": "https://bodychecknote.com",
+    "adsense_account": "ca-pub-7978295697158447",
+    "lang": "ko",
+    "locale": "ko_KR"
+  },
+  "counts": {
+    "tools": 25,
+    "guides": 9,
+    "en": 5
+  },
+  "labels": {
+    "bluf_kicker": "3줄 요약 · 최종 검수 {date} · 현직 물리치료사 검수",
+    "flags_title": "먼저 안전 신호를 확인해 주세요",
+    "flags_sub": "아래 여섯 가지 중 해당하는 것이 있는지 봐 주세요. 하나라도 해당하면 운동을 멈추고 병원에 먼저 가는 편이 안전합니다.",
+    "quiz_title": "{n}문항 자가 점검",
+    "check_btn": "내 유형 확인하기",
+    "check_hint": "아직 고르지 않은 문항이 있습니다. 다섯 문항을 모두 골라 주세요.",
+    "result_title": "지금 나에게 맞는 순서",
+    "again_btn": "다시 점검하기",
+    "one_move_title": "오늘 바로 해 볼 것",
+    "evidence_btn": "근거 요약 보기",
+    "related_title": "같은 부위 다른 자가체크",
+    "sales_kicker": "홈케어 안내서",
+    "sales_includes_label": "이런 내용이 들어 있어요",
+    "preview_kicker": "안내서 미리보기",
+    "preview_title": "안에 무엇이 들어 있나요?",
+    "preview_badge": "12주 루틴표·기록표는 PDF 안에 있어요",
+    "preview_micro": "해부·운동·진행표 일부를 흐리게 보여드립니다. 흐린 쪽은 글자를 읽을 수 없는 이미지로 넣어 운동명·수치·주차 정보를 노출하지 않습니다.",
+    "price_kicker": "가격 비교",
+    "price_title": "이 부위만, 또는 묶음으로",
+    "price_single_label": "이번 부위 1종",
+    "price_vs": "VS",
+    "price_bundle_recommend": "추천",
+    "price_micro": "단품 합계는 실제 판매가 기준입니다. 포함 구성과 쪽수는 올인원 팩 상품 정보와 같습니다.",
+    "faq_kicker": "구매 전 FAQ",
+    "faq_title": "사기 전에 궁금한 {n}가지",
+    "faq_note": "환불·이용 안내는 디지털 상품 특성상 그로블 정책을 따릅니다.",
+    "coupang_title": "홈케어에 도움이 되는 준비물",
+    "coupang_sub": "집에서 바로 쓸 수 있는 것만 골랐습니다. 비싼 것보다 꾸준히 쓰는 것이 낫습니다.",
+    "coupang_why_label": "왜 추천하나요",
+    "coupang_btn": "쿠팡에서 가격 보기 →",
+    "coupang_ad_note": "이 영역은 구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.",
+    "sticky_aria": "안내서 보기",
+    "sticky_btn": "안내서 보기",
+    "sticky_close_aria": "하단 안내서 안내 닫기",
+    "sales_autohide_note": "안전 신호를 체크했거나 A형(병원 먼저 확인형)이면 아래 판매 카드와 하단 고정 CTA가 자동으로 숨겨집니다."
+  },
+  "common_faq": [
+    {
+      "q": "모바일로 바로 볼 수 있나요?",
+      "a": "네. 결제 후 그로블에서 <b>PDF 파일을 바로 내려받아</b> 스마트폰·태블릿·PC 어디서든 열어 볼 수 있습니다. {pages}쪽 분량이라 이동 중에도 부담이 적고, 기록표는 인쇄해서 종이에 적어도 좋습니다."
+    },
+    {
+      "q": "병원 진료 대신인가요?",
+      "a": "아니요. 이 안내서는 <b>참고용 홈케어 정보</b>이며 진단·치료를 대신하지 않습니다. 발열·외상 뒤 체중부하 불가·밤 통증·다리 힘 빠짐·대소변 장애 같은 신호가 있으면 운동을 멈추고 진료를 먼저 받으세요."
+    },
+    {
+      "q": "기존 무료 글과 뭐가 다른가요?",
+      "a": "무료 자가체크는 원인 이해(Why)와 안전 신호, 오늘 1동작까지를 다룹니다. 안내서는 <b>1일 차부터 12주까지 무엇을 어떤 순서로 할지</b>, 12주 진행표·기록표·도구 근거·Q&amp;A까지 담은 실행편(How)입니다."
+    }
+  ],
+  "footer_nav": [
+    {"href": "/", "label": "자가체크 도구"},
+    {"href": "/directory/", "label": "전체 도구 디렉토리"},
+    {"href": "/guides/", "label": "건강 가이드"},
+    {"href": "/about/", "label": "사이트 소개"},
+    {"href": "/privacy/", "label": "개인정보처리방침"},
+    {"href": "/disclaimer/", "label": "의학적 면책"},
+    {"href": "/contact/", "label": "문의"}
+  ],
+  "footer_brand": {
+    "strong": "다정한 하루",
+    "rest": " · 물리치료사 미캔러"
+  }
+}
