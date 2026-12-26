@@ -1,11 +1,12 @@
 /* ═══════════════════════════════════════════════════════════════════
    bodychecknote.com — 공통 도구 엔진 1개 (SSOT / C안 1단계)
    페이지에 심은 <script type="application/json" id="tool-data"> 를 읽어 동작한다.
-     · 안전 신호 체크 → 적신호 알림 표시 · 결과/판매/Sticky 숨김
+     · 안전 신호 체크 → 1~5번(적신호) 적신호 알림 표시 · 결과/판매/Sticky 숨김
+                       6번(재평가 권고) 노란 배너만 표시 · 퀴즈·판매는 계속 (P0-4)
      · 자가 점검 판정 (answer_scores + type_rule → A/B/C)
-     · 결과 카드 렌더 · 다시 점검하기
-     · 판매 카드 숨김 (shouldHideSales: 적신호 또는 A형)
-     · P0-3 Sticky 하단 맞춤 CTA (결과 B·C · 결과 카드 아래로 스크롤 시 · 닫기 가능)
+     · 결과 카드 렌더(+B·C형 인라인 구매 CTA P0-1) · 다시 점검하기
+     · 판매 카드 숨김 (shouldHideSales: 적신호(1~5) 또는 A형)
+     · Sticky 하단 맞춤 CTA (결과 B·C · 결과 카드가 화면에 들어올 때 · 닫기 가능)
      · P1 FAQ 아코디언 · 근거 모달
    ═══════════════════════════════════════════════════════════════════ */
 (function () {
@@ -31,8 +32,14 @@
 
   var flagBoxes = toArray(document.querySelectorAll("#flags input[data-flag]"));
   var alertBox = $("redAlert");
+  var reassessBox = $("reassessBox");
   var salesArea = $("salesArea");
+  var coupangArea = $("coupangArea");
   var resultCard = $("resultCard");
+  var resultCta = $("resultCta");
+  var rcLead = $("rcLead");
+  var rcSub = $("rcSub");
+  var resultCtaBtn = $("resultCtaBtn");
   var hint = $("hint");
   var quiz = $("quiz");
   var sticky = $("stickyCta");
@@ -43,12 +50,23 @@
   var resultType = null;
   var stickyClosed = false;
 
-  function anyFlag() {
-    for (var i = 0; i < flagBoxes.length; i++) { if (flagBoxes[i].checked) return true; }
-    return false;
+  /* 안전 신호 상태: red = 1~5번(응급·질환 등 적신호), reassess = 6번(재평가 권고) */
+  function flagState() {
+    var red = false, reassess = false;
+    for (var i = 0; i < flagBoxes.length; i++) {
+      if (!flagBoxes[i].checked) continue;
+      if ((flagBoxes[i].getAttribute("data-flag-kind") || "red") === "reassess") reassess = true;
+      else red = true;
+    }
+    return { red: red, reassess: reassess };
   }
 
-  /* 적신호 또는 A형이면 판매 카드 + Sticky CTA를 함께 숨긴다 (라이브 sijd shouldHideSales와 동일 규칙) */
+  function anyRedFlag() {
+    return flagState().red;
+  }
+
+  /* 적신호(1~5) 또는 A형이면 판매 카드 + Sticky CTA를 함께 숨긴다 (라이브 sijd shouldHideSales와 동일 규칙).
+     6번(재평가 권고)은 차단하지 않는다(P0-4). */
   function shouldHideSales(isRedFlag, type) {
     return isRedFlag === true || type === "A";
   }
@@ -61,9 +79,10 @@
 
   function updateSticky() {
     if (!sticky) return;
-    if (shouldHideSales(anyFlag(), resultType) || !resultType || stickyClosed) { hideSticky(); return; }
+    if (shouldHideSales(anyRedFlag(), resultType) || !resultType || stickyClosed) { hideSticky(); return; }
     var past = false;
-    if (resultCard) past = resultCard.getBoundingClientRect().bottom < 96;
+    /* P0-1: 결과 카드가 화면에 들어오면(상단이 뷰포트 55% 위로) 바로 노출 */
+    if (resultCard) past = resultCard.getBoundingClientRect().top < window.innerHeight * 0.55;
     if (past) {
       var info = DATA.results && DATA.results[resultType];
       if (info) {
@@ -92,9 +111,25 @@
   window.addEventListener("resize", onScroll);
   if (stickyClose) stickyClose.addEventListener("click", function () { stickyClosed = true; hideSticky(); });
 
+  /* P0-1: 결과 카드 안 인라인 구매 CTA — B·C형만 표시, A형·적신호(1~5) 시 숨김 */
+  function updateResultCta() {
+    if (!resultCta) return;
+    var info = resultType && DATA.results ? DATA.results[resultType] : null;
+    var rc = info ? info.result_cta : null;
+    var show = !!rc && !shouldHideSales(anyRedFlag(), resultType);
+    resultCta.classList.toggle("show", show);
+    if (show) {
+      if (rcLead) rcLead.innerHTML = rc.lead || "";
+      if (rcSub) rcSub.innerHTML = rc.sub || "";
+      if (resultCtaBtn) resultCtaBtn.textContent = rc.btn || "";
+    }
+  }
+
   function refreshSales() {
-    var hide = shouldHideSales(anyFlag(), resultType);
+    var hide = shouldHideSales(anyRedFlag(), resultType);
     if (salesArea) salesArea.classList.toggle("hide", hide);
+    if (coupangArea) coupangArea.classList.toggle("hide", hide);
+    updateResultCta();
     if (hide) hideSticky(); else updateSticky();
   }
 
@@ -104,10 +139,11 @@
       var label = box.closest ? box.closest(".flag") : null;
       if (label) label.classList.toggle("on", box.checked);
     }
-    var on = anyFlag();
+    var st = flagState();
     var wasOn = alertBox ? alertBox.classList.contains("show") : false;
-    if (alertBox) alertBox.classList.toggle("show", on);
-    if (on) {
+    if (alertBox) alertBox.classList.toggle("show", st.red);
+    if (reassessBox) reassessBox.classList.toggle("show", st.reassess);
+    if (st.red) {
       if (resultCard) resultCard.classList.remove("show");
       resultType = null;
       if (!wasOn) scrollTo(alertBox);
@@ -176,7 +212,7 @@
   if (quiz) {
     quiz.addEventListener("submit", function (e) {
       e.preventDefault();
-      if (anyFlag()) { scrollTo(alertBox); return; }
+      if (anyRedFlag()) { scrollTo(alertBox); return; }
       var answers = readAnswers();
       var qids = DATA.qids || [];
       for (var i = 0; i < qids.length; i++) {
@@ -238,7 +274,7 @@
     }
 
     resultCard.classList.add("show");
-    refreshSales();
+    refreshSales();   /* 판매·쿠팡 숨김 + 결과 카드 CTA 갱신 */
     scrollTo(resultCard);
     updateSticky();
   }

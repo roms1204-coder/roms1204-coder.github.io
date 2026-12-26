@@ -3,12 +3,14 @@
    · 데이터: data/site.json · data/categories.json · data/tools/{slug}.json
    · 공통 자산: ../assets/tool.css · ../assets/tool.js
    · 이 파일 1개만 고치면 data/tools/*.json 전체 페이지에 자동 반영된다.
-   블록 순서:
-     head(meta·OG·JSON-LD) → header → breadcrumb → redAlert → hero → BLUF
-     → why → [1] flags → [2] quiz → [3] result → [4] one-move
-     → #salesArea: 단품 카드 → P0-1 미리보기 → P0-2 가격비교(번들 발행 시)
-                   → 쿠팡 준비물(제휴) → P1 FAQ
-     → 근거 버튼+모달 → 같은 부위 → 면책 → 푸터 → P0-3 Sticky CTA
+   블록 순서 (2026-12-26 CRO P0·P1 반영):
+     head(meta·OG·JSON-LD) → header → breadcrumb → redAlert → hero(+앵커 CTA)
+     → BLUF 3줄 → why → [1] flags(+재평가 권고 배너) → [2] quiz
+     → [3] result(+인라인 구매 CTA) → [4] one-move
+     → #salesArea: 단품 카드(+가격 앵커) → 미리보기(가로 스냅+CTA)
+                   → 가격비교(번들 발행 시) → P1 FAQ(쿠팡 앞)
+     → 근거 버튼+모달 → #coupangArea(2차 영역·공식 고지 상단)
+     → 같은 부위 → 면책 → 푸터 → Sticky CTA
    ═══════════════════════════════════════════════════════════════════ #}
 <!DOCTYPE html>
 <html lang="{{ tool.lang }}">
@@ -65,6 +67,7 @@
     <h1>{{ tool.hero.h1_html|safe }}</h1>
     <p class="lead">{{ tool.hero.lead_html|safe }}</p>
     <div class="chips">{% for c in tool.hero.chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+    {% if tool.hero.cta_label %}<a class="btn terra hero-cta" id="heroCta" href="#flagsCard">{{ tool.hero.cta_label }}</a>{% endif %}
   </section>
 
   <!-- BLUF 3줄 요약 -->
@@ -81,7 +84,7 @@
     </figure>
     {% endif %}
     <h2>{{ tool.why.h2 }}</h2>
-    <div class="why-intro">{{ tool.why.intro_html|safe }}</div>
+    {% if tool.why.intro_html %}<div class="why-intro">{{ tool.why.intro_html|safe }}</div>{% endif %}
     {% for b in tool.why.blocks %}
     <div class="why-block">
       <h3><span class="pick">{{ b.no }}</span><span>{{ b.heading }}</span></h3>
@@ -93,13 +96,20 @@
   <!-- 1. 안전 신호 체크 -->
   <section class="card" id="flagsCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">1</span>{{ labels.flags_title }}</h2>
-    <p class="sub">{{ labels.flags_sub }}</p>
+    <p class="sub">{{ (tool.flags_sub_html or labels.flags_sub)|safe }}</p>
     <div class="flags" id="flags">
       {% for f in tool.flags %}
-      <label class="flag"><input type="checkbox" data-flag="{{ f.id }}" />
+      <label class="flag{% if f.kind == 'reassess' %} flag--reassess{% endif %}"><input type="checkbox" data-flag="{{ f.id }}" data-flag-kind="{{ f.kind or 'red' }}" />
         <span class="txt"><b>{{ f.text }}</b><small>{{ f.note }}</small></span></label>
       {% endfor %}
     </div>
+    {% if tool.alert and tool.alert.reassess %}
+    <!-- P0-4: 6번(재평가 권고) 전용 — 차단 아님, 노란 배너만 표시 -->
+    <div class="reassess" id="reassessBox" role="status" aria-live="polite">
+      <h3><span class="mark" aria-hidden="true">!</span>{{ tool.alert.reassess.kicker }}</h3>
+      <p>{{ tool.alert.reassess.html|safe }}</p>
+    </div>
+    {% endif %}
   </section>
 
   <!-- 2. 자가 점검 문항 -->
@@ -137,18 +147,24 @@
     <div class="callout warn" id="rWarn"></div>
     <div class="callout" id="rNerve"></div>
     <div class="func-note" id="rFunc"></div>
-    <div class="result-foot">
-      <span class="keep-note">{{ labels.sales_autohide_note }}</span>
+    {% if tool.sales.visible %}
+    <!-- P0-1: 결과 카드 인라인 구매 CTA — B·C형만 tool.js가 표시, A형·적신호(1~5) 시 숨김 -->
+    <div class="result-cta" id="resultCta">
+      <p class="rc-lead" id="rcLead"></p>
+      <p class="rc-sub" id="rcSub"></p>
+      <a class="btn terra" id="resultCtaBtn" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener"></a>
+      <p class="rc-note">{{ tool.sales.result_cta_note }}</p>
     </div>
+    {% endif %}
     <div class="result-actions">
-      <button type="button" class="btn secondary" id="againBtn">{{ labels.again_btn }}</button>
+      <button type="button" class="link-btn" id="againBtn">{{ labels.again_btn }}</button>
     </div>
   </section>
 
   <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
   <section class="card" id="exCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>{{ tool.one_move.h2 }}</h2>
-    <p class="sub">{{ tool.one_move.sub_html|safe }}</p>
+    {% if tool.one_move.sub_html %}<p class="sub">{{ tool.one_move.sub_html|safe }}</p>{% endif %}
     <div class="ex">
       <figure class="figure">
         <img src="{{ tool.one_move.figure.src }}" alt="{{ tool.one_move.figure.alt }}" width="{{ tool.one_move.figure.w }}" height="{{ tool.one_move.figure.h }}" loading="lazy" />
@@ -172,6 +188,13 @@
       <div class="kicker">{{ tool.sales.kicker }}</div>
       <h3>{{ tool.sales.title }}</h3>
       <p>{{ tool.sales.desc_html|safe }}</p>
+      {% if tool.sales.price_anchor_line %}
+      <!-- P0-3: 사실·출처 기반 가격 앵커 -->
+      <div class="price-anchor" id="priceAnchor">
+        <p class="pa-line">{{ tool.sales.price_anchor_line }}</p>
+        {% if tool.sales.price_anchor_note %}<p class="pa-note">{{ tool.sales.price_anchor_note }}</p>{% endif %}
+      </div>
+      {% endif %}
       {% if tool.sales.includes %}
       <ul class="includes" aria-label="{{ labels.sales_includes_label }}">{% for x in tool.sales.includes %}<li>{{ x }}</li>{% endfor %}</ul>
       {% endif %}
@@ -197,7 +220,7 @@
       <ul class="toc" aria-label="안내서 목차 4줄 요약">
         {% for row in tool.sales.toc %}<li><span class="pg">{{ row.pg }}</span><span>{{ row.text }}</span></li>{% endfor %}
       </ul>
-      <div class="thumbs" aria-label="실제 PDF 3쪽 흐림 미리보기">
+      <div class="thumbs" id="previewThumbs" aria-label="실제 PDF 3쪽 흐림 미리보기">
         {% for t in tool.sales.preview.thumbs %}
         <figure>
           <div class="thumb">
@@ -214,6 +237,9 @@
         {{ labels.preview_badge }}
       </div>
       <p class="micro">{{ labels.preview_micro }}</p>
+      {% if tool.sales.preview_cta_label %}
+      <a class="btn terra preview-cta" id="previewCta" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener">{{ tool.sales.preview_cta_label }}</a>
+      {% endif %}
     </section>
     {% endif %}
 
@@ -252,28 +278,11 @@
     </section>
     {% endif %}
 
-    {% if coupang_items %}
-    <!-- 쿠팡 보조용품 (제휴) -->
-    <h2 class="coupang-head">{{ labels.coupang_title }}</h2>
-    <p class="sub" style="margin-bottom:4px">{{ labels.coupang_sub }}</p>
-    <div class="items" id="itemList">
-      {% for c in coupang_items %}
-      <div class="item">
-        <div class="top"><h4>{{ c.name }}</h4><span class="tag">{{ c.tag }}</span></div>
-        <p>{{ c.desc }}</p>
-        <div class="why"><b>{{ labels.coupang_why_label }}</b> · {{ c.why_html|safe }}</div>
-        <a class="go" href="{{ c.url }}" target="_blank" rel="noopener sponsored">{{ labels.coupang_btn }}</a>
-      </div>
-      {% endfor %}
-    </div>
-    <p class="ad-note" id="adNote">{{ tool.ad_note }}</p>
-    {% endif %}
-
     {% if faq_items %}
-    <!-- 구매 전 FAQ -->
+    <!-- 구매 전 FAQ (P1-3: 쿠팡 앞으로 이동) -->
     <section class="card faq-card" id="faqCard" aria-label="구매 전 FAQ">
       <div class="card-head">
-        <span class="num-badge" aria-hidden="true">3</span>
+        <span class="num-badge" aria-hidden="true">{{ 3 if bundle_card else 2 }}</span>
         <div class="head-txt">
           <div class="kicker">{{ labels.faq_kicker }}</div>
           <h2 class="card-title">{{ labels.faq_title }}</h2>
@@ -301,6 +310,28 @@
     <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:13px 22px">{{ labels.evidence_btn }}</button>
   </div>
 
+  {% if tool.sales.visible and coupang_items %}
+  <!-- P0-5·P1-6: 쿠팡 파트너스 2차 영역 (FAQ·근거 뒤). 적신호(1~5)·A형이면 tool.js가 .hide -->
+  <div class="sales coupang-area" id="coupangArea">
+    <h2 class="coupang-head">{{ tool.coupang_title or labels.coupang_title }}</h2>
+    <p class="sub coupang-sub">{{ (tool.coupang_sub_html or labels.coupang_sub)|safe }}</p>
+    <!-- P0-5: 공식 확정형 고지 — 첫 카드 위 -->
+    <div class="coupang-disclosure" id="coupangDisclosure"><b>{{ tool.coupang_notice or tool.disclosure }}</b>{% if tool.coupang_notice_extra %} <span>{{ tool.coupang_notice_extra }}</span>{% endif %}</div>
+    <div class="items" id="itemList">
+      {% for c in coupang_items %}
+      <div class="item">
+        <div class="top"><h4>{{ c.name }}</h4><span class="tag">{{ c.tag }}</span></div>
+        <p>{{ c.desc|safe }}</p>
+        <div class="why"><b>{{ labels.coupang_why_label }}</b> · {{ c.why_html|safe }}</div>
+        {% if c.criteria_html %}<div class="criteria"><b>고르는 기준</b> · {{ c.criteria_html }}</div>{% endif %}
+        <a class="go" href="{{ c.url }}" target="_blank" rel="noopener sponsored">{{ c.btn or labels.coupang_btn }}</a>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="ad-note" id="adNote">{{ tool.ad_note or labels.coupang_ad_note }}</p>
+  </div>
+  {% endif %}
+
   <!-- 같은 부위 다른 자가체크 -->
   <section class="related" aria-labelledby="related-title">
     <h2 id="related-title">{{ labels.related_title }}</h2>
@@ -323,7 +354,7 @@
   </footer>
 </div>
 
-<!-- 하단 고정 안내서 보기 (결과 B·C · 적신호 없음 · 결과 카드 아래로 스크롤 시 표시) -->
+<!-- 하단 고정 안내서 보기 (결과 B·C · 적신호(1~5) 없음 · 결과 카드가 화면에 들어올 때 표시: P0-1) -->
 <div class="sticky-cta" id="stickyCta" role="region" aria-label="{{ labels.sticky_aria }}" aria-hidden="true">
   <button class="sticky-close" id="stickyClose" type="button" aria-label="{{ labels.sticky_close_aria }}">×</button>
   <div class="sticky-txt">

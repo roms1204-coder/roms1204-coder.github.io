@@ -162,6 +162,12 @@ def derive_bundle_card(t: dict, activate_url: str | None) -> dict | None:
 def build_faq(t: dict, site: dict) -> list[dict]:
     pages = t["sales"].get("pages", "")
     items = []
+    # 도구별 FAQ가 있으면 그것을 그대로 쓴다(예: sijd P1-3 — 환불·결제·나에게 맞나 포함 5문항)
+    custom = t.get("faq")
+    if custom:
+        for f in custom:
+            items.append({"q": f["q"], "a": f["a"].replace("{pages}", str(pages))})
+        return items
     for f in site["common_faq"]:
         items.append({"q": f["q"], "a": f["a"].replace("{pages}", str(pages))})
     for f in t["sales"].get("faq_extra", []):
@@ -238,7 +244,7 @@ def build_client_data(t: dict) -> str:
     q = t["quiz"]
     results = {}
     for ty, r in q["results"].items():
-        results[ty] = {k: r.get(k) for k in ("badge", "color", "name", "desc", "lines", "warn", "cta_line")}
+        results[ty] = {k: r.get(k) for k in ("badge", "color", "name", "desc", "lines", "warn", "cta_line", "result_cta")}
     client = {
         "slug": t["slug"],
         "qids": [x["id"] for x in q["questions"]],

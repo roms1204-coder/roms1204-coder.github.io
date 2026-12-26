@@ -94,6 +94,9 @@ h1 em{font-style:normal;color:var(--terra)}
       border-radius:999px;padding:5px 11px;font-weight:500;
       transition:border-color .25s var(--ease), color .25s var(--ease)}
 .chip:hover{border-color:#D9B8A6;color:var(--navy)}
+/* P1-2: 첫 화면 앵커 CTA */
+.hero-cta{margin-top:14px;font-size:15.6px}
+#flagsCard{scroll-margin-top:10px}
 
 /* ── BLUF 3줄 요약 ── */
 .geo-bluf{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--green);
@@ -147,6 +150,18 @@ h1 em{font-style:normal;color:var(--terra)}
 .flag .txt{font-size:14px;line-height:1.56}
 .flag .txt b{color:var(--navy);font-weight:700}
 .flag .txt small{display:block;font-size:12.2px;color:var(--muted);margin-top:3px}
+/* P0-4: 6번(재평가 권고) 항목은 노란 계열 */
+.flag.flag--reassess.on{background:#FBF4E2;border-color:#E6CF9B}
+.flag.flag--reassess input:checked{background:#C08A2E;border-color:#C08A2E}
+.reassess{display:none;margin-top:12px;border:1px solid #E6CF9B;background:#FBF4E2;border-radius:14px;
+          padding:13px 14px;color:#5C4513}
+.reassess.show{display:block;animation:rise .4s var(--ease-out) both}
+.reassess h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:14.6px;color:#7A5514;
+            letter-spacing:-.02em;font-weight:800;line-height:1.4}
+.reassess h3 .mark{display:inline-flex;width:20px;height:20px;border-radius:50%;background:#C08A2E;
+                   color:#fff;font-size:12px;font-weight:800;align-items:center;justify-content:center;flex:none}
+.reassess p{margin:0;font-size:13.2px;line-height:1.65}
+.reassess b{color:#5C4513;font-weight:800}
 
 /* ── 5문항 ── */
 .q{padding:14px 0;border-bottom:1px solid var(--line-soft)}
@@ -206,7 +221,17 @@ h1 em{font-style:normal;color:var(--terra)}
            background:var(--green-soft);border:1px solid #D4E0CF;border-radius:999px;padding:4px 9px}
 .keep-pill svg{width:11px;height:11px;flex:none}
 .keep-note{font-size:10.6px;font-weight:500;color:var(--muted-2)}
-.result-actions{margin-top:14px}
+/* P0-1: 결과 카드 인라인 구매 CTA (B·C형만 표시) */
+.result-cta{display:none;margin-top:14px;padding-top:13px;border-top:1px dashed var(--line)}
+.result-cta.show{display:block;animation:rise .4s var(--ease-out) both}
+.result-cta .rc-lead{margin:0 0 2px;font-size:14.8px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.45}
+.result-cta .rc-sub{margin:0 0 11px;font-size:12.4px;color:var(--muted);line-height:1.5}
+.result-cta .btn{font-size:15px;padding:14px 16px}
+.result-cta .rc-note{margin:8px 0 0;font-size:10.6px;color:var(--muted-2);line-height:1.5;text-align:center}
+.result-actions{margin-top:10px;text-align:center}
+.link-btn{background:none;border:0;padding:4px 2px;font-family:inherit;font-size:12.4px;font-weight:700;
+          color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.link-btn:hover{color:var(--navy)}
 
 /* ── 4번 맛보기(1동작) ── */
 .ex{display:grid;gap:14px}
@@ -236,6 +261,11 @@ h1 em{font-style:normal;color:var(--terra)}
 .banner h3{margin:0 0 8px;font-size:19px;line-height:1.38;letter-spacing:-.025em;font-weight:800}
 .banner p{margin:0 0 12px;font-size:13.4px;color:#DAE2EB;line-height:1.65}
 .banner .price{font-weight:800;color:#fff}
+/* P0-3: 가격 앵커 */
+.price-anchor{margin:0 0 12px;padding:10px 12px;background:rgba(255,255,255,.08);
+              border:1px solid rgba(255,255,255,.16);border-radius:12px}
+.banner .price-anchor .pa-line{margin:0;font-size:12.8px;font-weight:700;color:#FFF3E8;line-height:1.55}
+.banner .price-anchor .pa-note{margin:4px 0 0;font-size:10.8px;color:#A9BDD4;line-height:1.5}
 .includes{list-style:none;display:grid;grid-template-columns:1fr;gap:5px 12px;margin:0 0 14px;padding:12px 13px;
           background:rgba(255,255,255,.07);border-radius:12px;font-size:12.8px;color:#E7EDF4}
 .includes li{display:flex;gap:7px;align-items:flex-start;line-height:1.5}
@@ -244,7 +274,7 @@ h1 em{font-style:normal;color:var(--terra)}
 .banner-price{display:flex;align-items:baseline;gap:5px}
 .banner-price .now{font-size:23px;font-weight:800;letter-spacing:-.04em;color:#fff;line-height:1}
 .banner-price .per{font-size:11.5px;color:#A9BDD4}
-.banner .btn{width:auto;padding:12px 20px;font-size:14.4px;flex:none}
+.banner .btn{width:auto;padding:12px 20px;font-size:14.4px;flex:0 1 auto;max-width:100%;white-space:normal;line-height:1.3}
 
 /* P0-1 PDF 목차 + 흐린 3쪽 미리보기 */
 .preview-card .kicker-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}
@@ -257,8 +287,10 @@ h1 em{font-style:normal;color:var(--terra)}
 .toc li:last-child{border-bottom:0;padding-bottom:2px}
 .toc .pg{flex:none;width:52px;font-size:10.2px;font-weight:700;color:var(--terra);letter-spacing:0;
          font-variant-numeric:tabular-nums;white-space:nowrap}
-.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 12px}
-.thumbs figure{margin:0}
+/* P1-5: 모바일 가로 스냅 스크롤(큰 폭) — 데스크톱에서는 3열 그리드 */
+.thumbs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+        margin:2px -4px 10px;padding:2px 4px 8px;scrollbar-width:thin}
+.thumbs figure{margin:0;flex:0 0 58%;min-width:0;scroll-snap-align:center}
 .thumb{position:relative;border-radius:9px;overflow:hidden;background:#F3EEE5;border:1px solid #E7DCCD;
        aspect-ratio:440/622;box-shadow:0 6px 14px -8px rgba(21,43,71,.30)}
 .thumb img{display:block;width:100%;height:100%;object-fit:cover}
@@ -276,6 +308,7 @@ h1 em{font-style:normal;color:var(--terra)}
            letter-spacing:-.02em;text-align:center}
 .pdf-badge svg{width:13px;height:13px;flex:none}
 .micro{margin:9px 2px 0;font-size:10.4px;line-height:1.55;color:var(--muted-2);font-weight:500;letter-spacing:-.005em}
+.preview-cta{margin-top:11px;font-size:14px;padding:13px 16px}
 
 /* P0-2 단품 vs 올인원 팩 가격 비교 */
 .opt-box{border-radius:16px;padding:13px;border:1px solid var(--line);background:#FCFAF6}
@@ -304,18 +337,28 @@ h1 em{font-style:normal;color:var(--terra)}
 .save-line{margin-top:7px;display:inline-flex;align-items:center;gap:5px;font-size:10.4px;font-weight:700;
            color:var(--terra-deep);background:#FCEEE6;border-radius:8px;padding:4px 8px}
 
-/* 쿠팡 준비물 */
-.coupang-head{margin:24px 0 4px;font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.025em}
+/* 쿠팡 준비물 — P0-5·P1-6: FAQ 뒤 2차 영역 */
+.coupang-area{margin-top:2px}
+.coupang-head{margin:26px 0 4px;font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.025em;line-height:1.4}
+.coupang-sub{margin-bottom:6px}
+.coupang-disclosure{margin:10px 0 12px;padding:11px 13px;background:#F3EBDD;border:1px solid #E3D5C2;
+                    border-radius:12px;font-size:12.4px;color:#4E4233;line-height:1.58}
+.coupang-disclosure b{color:var(--navy);font-weight:800}
+.coupang-disclosure span{font-size:11.4px;color:var(--muted)}
 .items{display:grid;gap:12px;margin:12px 0 6px}
 .item{border:1px solid var(--line);background:var(--paper);border-radius:16px;padding:15px 14px;
       transition:border-color .25s var(--ease), transform .25s var(--ease-out), box-shadow .25s var(--ease)}
 .item:hover{border-color:#D9B8A6;transform:translateY(-2px);box-shadow:0 8px 20px rgba(21,43,71,.06)}
-.item .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.item .top{display:flex;justify-content:space-between;gap:6px 10px;align-items:baseline;flex-wrap:wrap}
 .item h4{margin:0 0 6px;font-size:15px;color:var(--navy);font-weight:800;letter-spacing:-.02em;line-height:1.4}
-.item .tag{font-size:11px;color:var(--terra);border:1px solid #E8C6B4;border-radius:999px;padding:2px 8px;white-space:nowrap;font-weight:600}
+.item .tag{font-size:11px;color:var(--terra);border:1px solid #E8C6B4;border-radius:999px;padding:2px 8px;
+          white-space:normal;line-height:1.35;font-weight:600}
 .item p{margin:0 0 8px;font-size:13.4px;color:var(--ink-2);line-height:1.62}
 .item .why{font-size:12.6px;color:var(--ink-2);background:var(--ivory);border:1px solid var(--line-soft);border-radius:10px;padding:9px 11px;line-height:1.62}
 .item .why b{color:var(--navy)}
+.item .criteria{margin-top:8px;font-size:12.4px;color:var(--ink-2);background:#F3F7F0;border:1px solid #D4E0CF;
+               border-radius:10px;padding:9px 11px;line-height:1.62}
+.item .criteria b{color:#2F4A35}
 .item a.go{display:inline-block;margin-top:11px;font-size:13.4px;font-weight:800;color:var(--navy);
            text-decoration:none;border-bottom:2px solid #E8C6B4;padding-bottom:2px}
 .item a.go:hover{border-bottom-color:var(--terra)}
@@ -413,6 +456,10 @@ footer.site strong{color:var(--navy)}
   .includes{grid-template-columns:1fr 1fr}
   .related-grid{grid-template-columns:1fr 1fr}
   .why-figure{margin:0 0 14px}
+  .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible;
+          scroll-snap-type:none;margin:2px 0 10px;padding:0}
+  .thumbs figure{flex:none}
+  .hero-cta{width:auto;padding-left:28px;padding-right:28px}
 }
 @media (min-width:720px){
   .page{padding:12px 28px 0;max-width:680px}
