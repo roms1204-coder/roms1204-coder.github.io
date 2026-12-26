@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T06:00:38+09:00",
+  "updated_at": "2026-12-26T10:01:20+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 31,
+  "count": 32,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1072,6 +1072,33 @@
         }
       ],
       "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-26-sijd",
+      "slug": "sijd",
+      "title_ko": "천장관절 통증·기능장애(SIJD · 엉치엉덩관절 통증)",
+      "aliases": [
+        "천장관절",
+        "엉치엉덩관절",
+        "SIJD",
+        "sacroiliac"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/sijd/",
+      "groble_url": "https://www.groble.im/products/FMAwYD",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "저항 밴드(루프밴드) 세트",
+          "url": "https://link.coupang.com/a/juvnzsT6B2"
+        }
+      ],
+      "updated_at": "2026-12-26"
     }
   ]
 }
