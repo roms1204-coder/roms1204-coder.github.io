@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T15:51:40+09:00",
+  "updated_at": "2026-12-26T19:16:01+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -34,8 +34,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/wrist-check/",
       "groble_url": "https://www.groble.im/products/AMq36y",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/WVQkiCyUg1s",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7723553888627952948",
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
@@ -49,7 +49,7 @@
           "url": "https://link.coupang.com/a/joAELKec5Q"
         }
       ],
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "2026-12-12-trigger-finger",
