@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T12:32:46+09:00",
+  "updated_at": "2026-12-26T15:51:40+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -71,8 +71,8 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/trigger-finger/",
       "groble_url": "https://www.groble.im/products/x7kfcK",
-      "youtube_url": null,
-      "tiktok_url": null,
+      "youtube_url": "https://youtube.com/shorts/zMHhej7n69g",
+      "tiktok_url": "https://www.tiktok.com/@body.check.note/video/7723457929864629510",
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
@@ -86,7 +86,7 @@
           "url": "https://link.coupang.com/a/jqekyhpV48"
         }
       ],
-      "updated_at": "2026-12-12"
+      "updated_at": "2026-12-26"
     },
     {
       "id": "2026-12-13-pttd",
@@ -1089,9 +1089,9 @@
       "groble_url": "https://www.groble.im/products/FMAwYD",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhZtWnQo0tg/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhZtpXiGbqN",
+      "tistory_url": "https://book-start.tistory.com/22",
       "coupang_links": [
         {
           "name": "저항 밴드(루프밴드) 세트",
