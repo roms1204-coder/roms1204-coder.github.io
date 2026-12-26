@@ -458,16 +458,16 @@
      "pv": "p.05 · 미리보기"
     },
     {
-     "src": "../assets/preview/sijd/sijd-p09-blur.png",
-     "alt": "안내서 9쪽 미리보기(흐림)",
-     "cap": "운동 1~2",
-     "pv": "p.09 · 미리보기"
-    },
-    {
      "src": "../assets/preview/sijd/sijd-p11-blur.png",
      "alt": "안내서 11쪽 미리보기(흐림)",
      "cap": "12주 진행표",
      "pv": "p.11 · 미리보기"
+    },
+    {
+     "src": "../assets/preview/sijd/sijd-p12-blur.png",
+     "alt": "안내서 12쪽 미리보기(흐림)",
+     "cap": "주간 통증 기록표",
+     "pv": "p.12 · 미리보기"
     }
    ]
   },
