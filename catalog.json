@@ -1,17 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T20:11:17+09:00",
+  "updated_at": "2026-12-27T21:10:03+09:00",
   "parts": [
     "관절·근육",
     "신경",
     "수술 후 재활",
+    "안면·눈",
     "내장기·전신"
   ],
   "statuses": [
     "live",
     "rnd_pending"
   ],
-  "count": 33,
+  "count": 34,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1144,6 +1145,43 @@
         {
           "name": "중족골 패드(앞볼 압력 분산 패드)",
           "url": "https://link.coupang.com/a/jOoblAkXDg"
+        }
+      ],
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-forehead-lines",
+      "slug": "forehead-lines",
+      "title_ko": "이마 주름·눈가 주름 (눈꺼풀 보상·눈 근육 자가 점검)",
+      "aliases": [
+        "이마 주름",
+        "이마 가로주름",
+        "눈가 주름",
+        "눈꺼풀 처짐",
+        "눈꺼풀 보상",
+        "안검하수",
+        "얼굴 운동",
+        "Forehead Lines",
+        "Forehead Wrinkles",
+        "Crow's Feet"
+      ],
+      "part": "안면·눈",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/forehead-lines/",
+      "groble_url": "https://www.groble.im/products/BLWtKG",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "온열 안대·눈 찜질팩",
+          "url": "https://link.coupang.com/a/jO4CjzdRqC"
+        },
+        {
+          "name": "자외선 차단 선스틱",
+          "url": "https://link.coupang.com/a/jO4DQXeP3A"
         }
       ],
       "updated_at": "2026-12-27"
