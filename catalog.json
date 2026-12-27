@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T15:46:46+09:00",
+  "updated_at": "2026-12-27T19:41:59+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -791,7 +791,16 @@
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
-      "coupang_links": [],
+      "coupang_links": [
+        {
+          "name": "보행보조기 (보행기·목발·지팡이)",
+          "url": "https://link.coupang.com/a/jO1G47irds"
+        },
+        {
+          "name": "욕실 안전 손잡이",
+          "url": "https://link.coupang.com/a/jO1I7432xU"
+        }
+      ],
       "updated_at": "2026-12-27"
     },
     {
