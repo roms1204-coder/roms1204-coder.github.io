@@ -255,7 +255,7 @@ def build_client_data(t: dict) -> str:
         "sticky": t["sales"].get("sticky", {}),
         "sales": {
             "visible": bool(t["sales"].get("visible", True)),
-            "url": t["sales"].get("groble_url"),
+            "url": t["sales"].get("groble_url") if t["sales"].get("visible", True) else None,
             "price_label": t["sales"].get("price_label"),
             "cta_label": t["sales"].get("cta_label"),
         },

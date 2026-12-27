@@ -441,11 +441,12 @@
   "locked_html": "<b>정확한 횟수·기간</b>과 <b>주차별 진행표</b>·기록표는 홈케어 안내서(PDF)에 있습니다."
  },
  "sales": {
-  "groble_url": "https://www.groble.im/products/BLWtKG",
+  "paused_at": "2026-12-27",
+  "pause_note": "판매 중단 — 중재 근거 약함(그로블 BLWtKG 판매중단·noindex). 재개 시 groble_url 입력 후 visible:true",
   "price": 3000,
   "price_label": "3,000원",
   "pages": 14,
-  "visible": true,
+  "visible": false,
   "kicker": "홈케어 안내서 · PDF · A4 14쪽",
   "title": "이마 주름·눈가 주름 홈케어 안내서",
   "desc_html": "이마 주름이 '눈꺼풀 보상'인지 먼저 확인하는 습관 관리 안내서입니다. 이마 주름이 생기는 3가지 길, 얼굴 운동 근거 정리, 주차별 진행표, 동작 네 가지의 횟수·시간과 주의점, 출력용 기록표를 A4 14쪽에 담았습니다.",

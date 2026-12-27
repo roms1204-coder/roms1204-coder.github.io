@@ -310,8 +310,9 @@
     <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:13px 22px">{{ labels.evidence_btn }}</button>
   </div>
 
-  {% if tool.sales.visible and coupang_items %}
+  {% if coupang_items %}
   <!-- P0-5·P1-6: 쿠팡 파트너스 2차 영역 (FAQ·근거 뒤). 적신호(1~5)·A형이면 tool.js가 .hide -->
+  <!-- 쿠팡 노출은 판매 상태(sales.visible)와 분리 — 판매 중단 후에도 쿠팡 카드는 유지 -->
   <div class="sales coupang-area" id="coupangArea">
     <h2 class="coupang-head">{{ tool.coupang_title or labels.coupang_title }}</h2>
     <p class="sub coupang-sub">{{ (tool.coupang_sub_html or labels.coupang_sub)|safe }}</p>
@@ -354,6 +355,7 @@
   </footer>
 </div>
 
+{% if tool.sales.visible %}
 <!-- 하단 고정 안내서 보기 (결과 B·C · 적신호(1~5) 없음 · 결과 카드가 화면에 들어올 때 표시: P0-1) -->
 <div class="sticky-cta" id="stickyCta" role="region" aria-label="{{ labels.sticky_aria }}" aria-hidden="true">
   <button class="sticky-close" id="stickyClose" type="button" aria-label="{{ labels.sticky_close_aria }}">×</button>
@@ -363,6 +365,7 @@
   </div>
   <a class="sticky-btn" id="stickyBtn" href="{{ tool.sales.groble_url }}" target="_blank" rel="noopener">{{ tool.sales.sticky.btn }} <span class="ar">→</span></a>
 </div>
+{% endif %}
 
 <!-- 근거 모달 -->
 <div class="modal" id="evidenceModal" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
