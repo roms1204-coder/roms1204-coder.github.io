@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T22:27:09+09:00",
+  "updated_at": "2026-12-27T23:19:44+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -646,7 +646,7 @@
     {
       "id": "rnd-cubital-tunnel",
       "slug": "cubital-tunnel",
-      "title_ko": "팔꿈치터널증후군 (척골신경 포착)",
+      "title_ko": "팔꿈치터널증후군 (척골신경 포착 · 새끼손가락 저림 자가 점검)",
       "aliases": [
         "팔꿈치터널증후군",
         "팔꿈치 터널",
@@ -655,22 +655,28 @@
         "척골신경 포착",
         "척골신경병증",
         "새끼손가락 저림",
+        "새끼손가락 저림 원인",
+        "약손가락 저림",
+        "4·5번째 손가락 저림",
+        "팔꿈치 안쪽 저림",
+        "손목터널증후군 감별",
+        "팔꿈치터널증후군 자가진단",
         "Cubital Tunnel Syndrome",
         "Ulnar Neuropathy at the Elbow",
         "CuTS",
         "UNE"
       ],
       "part": "신경",
-      "status": "rnd_pending",
-      "web_url": null,
-      "groble_url": null,
+      "status": "live",
+      "web_url": "https://bodychecknote.com/cubital-tunnel/",
+      "groble_url": "https://www.groble.im/products/Jvz8kR",
       "youtube_url": null,
       "tiktok_url": null,
       "insta_url": null,
       "threads_url": null,
       "tistory_url": null,
       "coupang_links": [],
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-27"
     },
     {
       "id": "2026-12-24-meniscus-rehab",
