@@ -2,7 +2,7 @@
 """build_geo.py — bodychecknote.com GEO(생성형 엔진 최적화) A안 일괄 빌드 스크립트
 
 한 번 실행하면 아래를 멱등하게 재생성/갱신한다(반복 실행해도 중복·손상 없음).
-  1. HTML 52페이지(홈·도구 26·가이드 9·영문 9·디렉토리·가이드 목록·정책 4) <head>에
+  1. HTML 52페이지(홈·도구 26·가이드 9·영문 10·디렉토리·가이드 목록·정책 4) <head>에
      <!-- geo:start --> … <!-- geo:end --> 블록 주입/교체
        - JSON-LD: 홈 WebSite+Organization+Person / 도구 MedicalWebPage /
                   가이드 MedicalWebPage / 영문 MedicalWebPage(en-US) / 정책·목록 WebPage
@@ -13,8 +13,8 @@
   2-b. 도구 중 answer_blocks 가 있는 6종: 해설 소제목 직후에 40~80어절 자기완결 답변 캡슐 주입/교체
      (문안은 data/geo-meta.json tools.<slug>.answer_blocks. 형식은 boringmarketer/boring-marketing-skills
       v4.1.1 — MIT © 2026 Boring Marketing, LLC seo-content 지침 발췌·적용)
-  3. 영문 9편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
-  4. en/index.html: 영문 9종 허브(EN_PAIRS) 재생성(빌드 산출물, HTTP 404 해소)
+  3. 영문 10편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
+  4. en/index.html: 영문 10종 허브(EN_PAIRS) 재생성(빌드 산출물, HTTP 404 해소)
   5. sitemap.xml: /en/ 허브 등록
   6. .indexnow-urls.txt: 이번 실행에서 바뀐 URL 목록(IndexNow 제출용)
 
@@ -45,11 +45,11 @@ ANS_START = "<!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안�
 ANS_END = "<!-- GEO:ANS-END -->"
 
 # 영문 ↔ 국문 짝 (hreflang 상호 지정 · /en/ 허브 카드 순서)
-#   라이브 en/ 하위 폴더 기준 9종(구 5종 + 2026-12-27 신규 rcrsp·koa·neck·tkr).
+#   라이브 en/ 하위 폴더 기준 10종(구 5종 + 2026-12-27 rcrsp·koa·neck·tkr + 2026-12-28 tennis-elbow).
 #   새 영문 페이지가 배포되면 여기에 추가한다(없는 페이지는 main 에서 즉시 실패, 미등재 en/ 폴더는 경고).
 EN_PAIRS = [
     "achilles", "pttd", "cnslbp", "trigger-finger", "wrist-check",
-    "rcrsp", "koa", "neck", "tkr",
+    "rcrsp", "koa", "neck", "tkr", "tennis-elbow",
 ]
 NUM_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
 
@@ -57,7 +57,7 @@ NUM_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eig
 def num_word(n: int) -> str:
     return NUM_WORDS[n] if 0 <= n < len(NUM_WORDS) else str(n)
 
-# data/geo-meta.json 의 en.<slug> 가 아직 없는 영문 페이지(2026-12-27 배포 4종)는
+# data/geo-meta.json 의 en.<slug> 가 아직 없는 영문 페이지(2026-12-27 rcrsp·koa·neck·tkr, 2026-12-28 tennis-elbow)는
 #   라이브 en/index.html 카드 문안을 그대로 유지한다(geo-meta 에 en.<slug> 를 추가하면 그 값이 우선).
 EN_HUB_CARD_FALLBACK = {
     "rcrsp": {
@@ -75,6 +75,10 @@ EN_HUB_CARD_FALLBACK = {
     "tkr": {
         "card_title": "Knee replacement recovery check",
         "card_desc": "Stiff knee after knee replacement surgery? Free 5-question recovery check, red-flag screen, and one gentle starter move.",
+    },
+    "tennis-elbow": {
+        "card_title": "Outer elbow pain (tennis elbow) self-check",
+        "card_desc": "Sharp, stabbing pain on the outside of the elbow when you grip a cup or shake hands? Free 5-question self-check, red-flag screen, and one gentle starter move.",
     },
 }
 
@@ -444,10 +448,10 @@ EN_HUB = {
     "url": SITE + "/en/",
     "title": "Free 3-Minute Self-Checks (English) | Gentle Day · BodyCheckNote",
     "description": (
-        "Nine free 3-minute self-checks in English — Achilles tendon pain, low back pain, "
+        "Ten free 3-minute self-checks in English — Achilles tendon pain, low back pain, "
         "inner ankle pain (PTTD), trigger finger, thumb-side wrist pain, shoulder pain when "
-        "lifting your arm (RCRSP), knee osteoarthritis, stiff heavy neck, and knee replacement "
-        "recovery. Reviewed by a licensed physical therapist. Educational only."
+        "lifting your arm (RCRSP), knee osteoarthritis, stiff heavy neck, knee replacement "
+        "recovery, and outer elbow pain (tennis elbow). Reviewed by a licensed physical therapist. Educational only."
     ),
 }
 
