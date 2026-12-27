@@ -2,7 +2,7 @@
 """build_geo.py — bodychecknote.com GEO(생성형 엔진 최적화) A안 일괄 빌드 스크립트
 
 한 번 실행하면 아래를 멱등하게 재생성/갱신한다(반복 실행해도 중복·손상 없음).
-  1. HTML 39페이지(홈·도구 18·가이드 9·영문 5·디렉토리·가이드 목록·정책 4) <head>에
+  1. HTML 52페이지(홈·도구 26·가이드 9·영문 9·디렉토리·가이드 목록·정책 4) <head>에
      <!-- geo:start --> … <!-- geo:end --> 블록 주입/교체
        - JSON-LD: 홈 WebSite+Organization+Person / 도구 MedicalWebPage /
                   가이드 MedicalWebPage / 영문 MedicalWebPage(en-US) / 정책·목록 WebPage
@@ -13,8 +13,8 @@
   2-b. 도구 중 answer_blocks 가 있는 6종: 해설 소제목 직후에 40~80어절 자기완결 답변 캡슐 주입/교체
      (문안은 data/geo-meta.json tools.<slug>.answer_blocks. 형식은 boringmarketer/boring-marketing-skills
       v4.1.1 — MIT © 2026 Boring Marketing, LLC seo-content 지침 발췌·적용)
-  3. 영문 5편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
-  4. en/index.html: 영문 5종 허브 신설(빌드 산출물, HTTP 404 해소)
+  3. 영문 9편: 깨진 Gumroad 404 CTA에 data-geo-gumroad-cta="hidden" 플래그 부여(삭제 아님)
+  4. en/index.html: 영문 9종 허브(EN_PAIRS) 재생성(빌드 산출물, HTTP 404 해소)
   5. sitemap.xml: /en/ 허브 등록
   6. .indexnow-urls.txt: 이번 실행에서 바뀐 URL 목록(IndexNow 제출용)
 
@@ -44,8 +44,48 @@ BLUF_END = "<!-- GEO:BLUF-END -->"
 ANS_START = "<!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->"
 ANS_END = "<!-- GEO:ANS-END -->"
 
-# 영문 ↔ 국문 짝 (hreflang 상호 지정)
-EN_PAIRS = ["achilles", "pttd", "cnslbp", "trigger-finger", "wrist-check"]
+# 영문 ↔ 국문 짝 (hreflang 상호 지정 · /en/ 허브 카드 순서)
+#   라이브 en/ 하위 폴더 기준 9종(구 5종 + 2026-12-27 신규 rcrsp·koa·neck·tkr).
+#   새 영문 페이지가 배포되면 여기에 추가한다(없는 페이지는 main 에서 즉시 실패, 미등재 en/ 폴더는 경고).
+EN_PAIRS = [
+    "achilles", "pttd", "cnslbp", "trigger-finger", "wrist-check",
+    "rcrsp", "koa", "neck", "tkr",
+]
+NUM_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
+
+
+def num_word(n: int) -> str:
+    return NUM_WORDS[n] if 0 <= n < len(NUM_WORDS) else str(n)
+
+# data/geo-meta.json 의 en.<slug> 가 아직 없는 영문 페이지(2026-12-27 배포 4종)는
+#   라이브 en/index.html 카드 문안을 그대로 유지한다(geo-meta 에 en.<slug> 를 추가하면 그 값이 우선).
+EN_HUB_CARD_FALLBACK = {
+    "rcrsp": {
+        "card_title": "Shoulder pain when lifting your arm (RCRSP)",
+        "card_desc": "Sharp catch reaching for the seatbelt or aching at night? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+    },
+    "koa": {
+        "card_title": "Knee osteoarthritis self-check",
+        "card_desc": "Stiff, sore knee going down stairs or after sitting? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+    },
+    "neck": {
+        "card_title": "Stiff, heavy neck self-check",
+        "card_desc": "Heavy, stiff neck after hours at a desk? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+    },
+    "tkr": {
+        "card_title": "Knee replacement recovery check",
+        "card_desc": "Stiff knee after knee replacement surgery? Free 5-question recovery check, red-flag screen, and one gentle starter move.",
+    },
+}
+
+
+def en_card(meta: dict, slug: str) -> dict:
+    """en 허브 카드 문안: geo-meta.json en.<slug> 우선, 없으면 라이브 카드 대체 문안."""
+    if slug in meta["en"]:
+        return meta["en"][slug]
+    if slug in EN_HUB_CARD_FALLBACK:
+        return EN_HUB_CARD_FALLBACK[slug]
+    raise SystemExit(f"en/{slug}: data/geo-meta.json 의 en.{slug} 항목도, 카드 대체 문안도 없습니다.")
 
 # 도구 페이지 BLUF 스타일 — 두 팔레트(틸·네이비/테라) 모두와 맞는 중립 흰 카드
 GEO_STYLE = """<style id="geo-style">
@@ -403,7 +443,12 @@ def guides_hub_ld(meta: dict, info: dict, guide_infos: dict) -> dict:
 EN_HUB = {
     "url": SITE + "/en/",
     "title": "Free 3-Minute Self-Checks (English) | Gentle Day · BodyCheckNote",
-    "description": "Five free 3-minute self-checks in English — Achilles tendon pain, low back pain, inner ankle pain (PTTD), trigger finger, and thumb-side wrist pain. Reviewed by a licensed physical therapist. Educational only.",
+    "description": (
+        "Nine free 3-minute self-checks in English — Achilles tendon pain, low back pain, "
+        "inner ankle pain (PTTD), trigger finger, thumb-side wrist pain, shoulder pain when "
+        "lifting your arm (RCRSP), knee osteoarthritis, stiff heavy neck, and knee replacement "
+        "recovery. Reviewed by a licensed physical therapist. Educational only."
+    ),
 }
 
 
@@ -413,7 +458,7 @@ def en_hub_ld(meta: dict) -> dict:
         {
             "@type": "ListItem",
             "position": i,
-            "name": meta["en"][slug]["card_title"],
+            "name": en_card(meta, slug)["card_title"],
             "url": f"{SITE}/en/{slug}/",
         }
         for i, slug in enumerate(slugs, 1)
@@ -512,6 +557,9 @@ def head_block(kind: str, slug, meta: dict, info: dict, extra: dict | None = Non
     return "\n".join(parts)
 
 
+HEAD_BLOCK_RE = re.compile(r"<!-- geo:start.*?<!-- geo:end -->", re.S)
+
+
 def strip_head_block(html_text: str) -> str:
     """기존 geo 블록을 뺀 HTML(og:url 누락 판정 등은 블록 밖의 원래 머리글만 본다)."""
     return re.sub(r"\n?<!-- geo:start.*?<!-- geo:end -->\n?", "\n", html_text, flags=re.S)
@@ -520,11 +568,13 @@ def strip_head_block(html_text: str) -> str:
 def apply_head_block(html_text: str, block: str) -> str:
     if not block:
         return html_text
-    # 기존 블록 제거(주변 개행 포함) 후 </head> 직전에 결정적으로 삽입
-    s = strip_head_block(html_text)
-    if "</head>" not in s:
+    # 이미 geo 블록이 있으면 그 자리에서 내용만 교체한다 — 매번 지웠다가 </head> 직전에 다시 넣으면
+    # build_ia.py 가 뒤에 넣은 ia-style 뒤로 블록이 밀려(hip-oa 등) 불필요한 배치 diff 가 생긴다.
+    if HEAD_BLOCK_RE.search(html_text):
+        return HEAD_BLOCK_RE.sub(lambda _: block, html_text, count=1)
+    if "</head>" not in html_text:
         raise SystemExit("</head>를 찾지 못했습니다.")
-    return s.replace("</head>", block + "\n</head>", 1)
+    return html_text.replace("</head>", block + "\n</head>", 1)
 
 
 # ────────────────────────────── BLUF (도구 19종) ──────────────────────────────
@@ -657,7 +707,7 @@ def apply_gumroad_flag(html_text: str, live: bool) -> str:
 def build_en_hub(meta: dict) -> str:
     cards = []
     for slug in EN_PAIRS:
-        e = meta["en"][slug]
+        e = en_card(meta, slug)
         cards.append(
             f'      <li class="card">\n'
             f'        <h3><a href="/en/{slug}/">{esc(e["card_title"])}</a></h3>\n'
@@ -710,7 +760,7 @@ def build_en_hub(meta: dict) -> str:
     <section class="hero">
       <span class="eyebrow">ENGLISH · FREE · 3 MINUTES</span>
       <h1>Free 3-Minute Self-Checks</h1>
-      <p class="lead">Five short, plain-English self-checks from <b>Gentle Day (BodyCheckNote)</b>. Each one screens safety red flags first, asks 5 questions, and shows one gentle starter exercise you can preview today.</p>
+      <p class="lead">{num_word(len(EN_PAIRS))} short, plain-English self-checks from <b>Gentle Day (BodyCheckNote)</b>. Each one screens safety red flags first, asks 5 questions, and shows one gentle starter exercise you can preview today.</p>
       <ul class="badges">
         <li>Reviewed by a licensed physical therapist</li>
         <li>No login · no install · nothing sent to a server</li>
@@ -854,9 +904,11 @@ def validate(site: Path, meta: dict) -> dict:
             txt = m.group(1)
             last_reviewed_count += txt.count('"lastReviewed"')
     unresolved = sorted({i for i, _ in refs if i not in defined})
-    # hreflang 검증: 5쌍 상호 일치
+    # hreflang 검증: 상호 일치 — geo-meta.json en 항목이 있는 짝만 검사(없는 영문 페이지는 pending 으로 보고)
     pair_status = {}
     for slug in EN_PAIRS:
+        if slug not in meta["en"]:
+            continue
         ko = f"{slug}/index.html"
         en = f"en/{slug}/index.html"
         ko_links = hreflang_map.get(ko, [])
@@ -879,6 +931,7 @@ def validate(site: Path, meta: dict) -> dict:
         "date_errors": date_errors,
         "lastReviewed": last_reviewed_count,
         "hreflang_pairs": pair_status,
+        "hreflang_pending": [s for s in EN_PAIRS if s not in meta["en"]],
         "stray_hreflang": stray_hreflang,
         "defined_ids": len(defined),
     }
@@ -899,6 +952,8 @@ def print_validation(st: dict):
     bad = [s for s, ok in st["hreflang_pairs"].items() if not ok]
     if bad:
         print("   hreflang pair mismatch:", bad)
+    if st.get("hreflang_pending"):
+        print(f"   hreflang pending(geo-meta.json en 미등재): {', '.join(st['hreflang_pending'])}")
     if st["stray_hreflang"]:
         print("   stray hreflang:", st["stray_hreflang"])
 
@@ -931,6 +986,15 @@ def main():
         kind, slug = args.set_reviewed[0].split(":", 1)
         set_reviewed(site, meta, kind, slug, args.set_reviewed[1])
         return
+
+    # EN_PAIRS 와 실제 라이브 en/ 폴더 정합성 점검(누락 슬러그는 실패, 미등재 영문 페이지는 경고)
+    en_missing = [s for s in EN_PAIRS if not (site / "en" / s / "index.html").exists()]
+    if en_missing:
+        raise SystemExit(f"EN_PAIRS 중 라이브 en/<slug>/index.html 이 없는 슬러그: {en_missing}")
+    en_dir = site / "en"
+    en_extra = sorted(p.name for p in en_dir.iterdir() if p.is_dir() and p.name not in EN_PAIRS) if en_dir.is_dir() else []
+    if en_extra:
+        print(f"[build_geo] 경고: en/ 에 있으나 EN_PAIRS 에 없는 영문 페이지(허브·hreflang 누락): {en_extra}")
 
     pages = all_pages(site, meta)
     guide_infos = {}

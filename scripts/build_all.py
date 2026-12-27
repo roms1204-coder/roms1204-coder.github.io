@@ -15,6 +15,9 @@
   python3 scripts/build_all.py --only sijd     # 1종만
   python3 scripts/build_all.py --out /tmp/x    # 다른 출력 폴더
   python3 scripts/build_all.py --activate-bundle [URL]   # 검증용: 번들 visible=true 강제(실제 발행 아님)
+  python3 scripts/build_all.py --only mortons-neuroma --out . --post
+        # 사이트 루트로 빌드한 뒤 build_ia.py → build_geo.py 를 자동 후처리(GEO·IA 블록 복원)
+        #   순서: ia-style → geo 블록 — 현재 라이브 페이지의 <head> 블록 순서와 같다
 종료 코드: 0 = 빌드·게이트 PASS, 1 = 검증/게이트 실패
 """
 from __future__ import annotations
@@ -350,6 +353,8 @@ def main() -> None:
     ap.add_argument("--out", default=str(HERE / "dist"), help="출력 폴더(기본 dist/)")
     ap.add_argument("--activate-bundle", nargs="?", const="https://www.groble.im/products/TEST-ACTIVATE",
                     default=None, help="검증 전용: 번들 visible=true + 이 URL로 강제 활성화")
+    ap.add_argument("--post", action="store_true",
+                    help="빌드·누수 게이트 PASS 후 build_ia.py → build_geo.py 사이트 전역 후처리 실행(GEO·IA 블록 복원; --out 이 이 사이트 루트일 때만)")
     args = ap.parse_args()
 
     out_dir = Path(args.out).resolve()
@@ -396,6 +401,18 @@ def main() -> None:
     if rc != 0:
         print("\n[RESULT] FAIL — 유료 누수 검사에서 위반이 있어 빌드를 중단합니다.", file=sys.stderr)
         raise SystemExit(1)
+
+    if args.post:
+        # build_all 렌더 결과에는 build_geo/build_ia 가 넣는 블록(GEO 헤드·BLUF·답변 캡슐·IA crumb/same)이 없다.
+        # 사이트 루트 빌드일 때만 후처리를 이어 달아, 재빌드 후 블록이 빠진 페이지가 남지 않게 한다.
+        if out_dir != HERE.resolve():
+            fail(f"--post 는 사이트 루트(--out {HERE})에서만 쓸 수 있습니다.")
+        for script in ("build_ia.py", "build_geo.py"):
+            print(f"\n[post] python3 scripts/{script} --site {out_dir}")
+            r = subprocess.run([sys.executable, str(HERE / "scripts" / script), "--site", str(out_dir)])
+            if r.returncode != 0:
+                fail(f"후처리 실패: {script} (exit {r.returncode})")
+
     print(f"\n[RESULT] PASS — {len(slugs)}종 빌드 · 유료 누수 0건 · 출력: {out_dir}")
 
 

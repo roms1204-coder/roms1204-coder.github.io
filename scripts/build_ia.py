@@ -13,6 +13,8 @@
 손대지 않는 것: 도구 본문·deep-guide·그로블/쿠팡 링크·애드센스 스크립트·/en/ 페이지·메인 푸터의 도구 18링크.
 
 사용: python3 scripts/build_ia.py [--site PATH] [--date YYYY-MM-DD]
+      --date 를 생략하면 KST 오늘 날짜. 이미 더 늦은 날짜가 directory/index.html·sitemap.xml 에
+      적혀 있으면 과거로 덮어쓰지 않고 그 날짜를 유지한다(날짜 회귀 방지).
 """
 from __future__ import annotations
 
@@ -21,10 +23,36 @@ import html
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 SITE_URL = "https://bodychecknote.com"
-TODAY_DEFAULT = "2026-12-21"
+KST = timezone(timedelta(hours=9))
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def kst_today() -> str:
+    """KST(Asia/Seoul) 오늘 날짜 YYYY-MM-DD — --date 미지정 시 기본값."""
+    return datetime.now(KST).date().isoformat()
+
+
+def current_directory_date(site: Path) -> str | None:
+    """라이브 directory/index.html·sitemap.xml 이 이미 찍고 있는 최신 날짜(과거 덮어쓰기 방지용)."""
+    found = []
+    dpath = site / "directory" / "index.html"
+    if dpath.exists():
+        t = dpath.read_text(encoding="utf-8")
+        found += re.findall(r"최종 업데이트 (\d{4}-\d{2}-\d{2})", t)
+        found += re.findall(r"최종 검토 (\d{4}-\d{2}-\d{2})", t)
+    sp = site / "sitemap.xml"
+    if sp.exists():
+        m = re.search(
+            r"<loc>" + re.escape(SITE_URL + "/directory/") + r"</loc><lastmod>(\d{4}-\d{2}-\d{2})</lastmod>",
+            sp.read_text(encoding="utf-8"),
+        )
+        if m:
+            found.append(m.group(1))
+    return max(found) if found else None
 
 REGIONS = [
     ("neck", "목·어깨", "목·어깨의 뻐근함, 팔 저림, 굳은 어깨를 다루는 자가체크입니다."),
@@ -553,6 +581,12 @@ def patch_tool_page(s: str, it, bucket, related, items):
 
 # ────────────────────────────── sitemap ──────────────────────────────
 def patch_sitemap(s: str, date: str) -> str:
+    # 기존 lastmod 가 더 늦으면 과거 날짜로 덮어쓰지 않는다
+    m = re.search(
+        r"<loc>" + re.escape(SITE_URL + "/directory/") + r"</loc><lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", s
+    )
+    if m and m.group(1) > date:
+        date = m.group(1)
     entry = f'  <url><loc>{SITE_URL}/directory/</loc><lastmod>{date}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>\n'
     if f"<loc>{SITE_URL}/directory/</loc>" in s:
         return re.sub(r'  <url><loc>' + re.escape(SITE_URL + "/directory/") + r'</loc>.*?</url>\n?', entry, s, count=1, flags=re.S)
@@ -566,16 +600,21 @@ def patch_sitemap(s: str, date: str) -> str:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", default=str(Path(__file__).resolve().parent.parent))
-    ap.add_argument("--date", default=TODAY_DEFAULT)
+    ap.add_argument("--date", default=None, help="기준일 YYYY-MM-DD (생략 시 KST 오늘)")
     ap.add_argument("--check", action="store_true", help="파일을 쓰지 않고 무엇이 바뀔지만 출력")
     args = ap.parse_args()
     site = Path(args.site).resolve()
-    date = args.date
+    requested = args.date or kst_today()
+    if not DATE_RE.match(requested):
+        raise SystemExit("--date 는 YYYY-MM-DD 형식이어야 합니다.")
+    existing = current_directory_date(site)
+    date = max(requested, existing) if existing else requested
 
     items, index_html = load_items(site)
     N = len(items)
     by_slug = {it["slug"]: it for it in items}
-    print(f"[build_ia] site={site} live={N} date={date}")
+    guarded = f" (요청 {requested} → 기존 최신 날짜 유지: 과거로 덮어쓰지 않음)" if date != requested else ""
+    print(f"[build_ia] site={site} live={N} date={date}{guarded}")
 
     changed = []
 
