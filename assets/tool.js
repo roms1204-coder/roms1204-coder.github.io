@@ -201,7 +201,8 @@
     return {
       type: type,
       scores: s,
-      ans: { q1: answers.q1 || "", q4: answers.q4 || "", q5: answers.q5 || "" },
+      /* 전체 답변(q1~q5)을 그대로 넘긴다 — note_rules가 모든 문항을 참조할 수 있게(기존 q4·q5 접근 동일) */
+      ans: answers,
       loc: s.loc, when: s.when, dur: s.dur, other: s.other, sign: s.sign,
       signNote: answers.q5 === "b",
       otherNote: answers.q4 === "b" || answers.q4 === "c",
@@ -258,6 +259,7 @@
 
     var nerveEl = $("rNerve");
     var noteParts = [];
+    if (res.type === "A" && DATA.notes && DATA.notes.A) noteParts.push(DATA.notes.A);
     if (res.type !== "A") {
       if (DATA.note_rules && DATA.note_rules.length) {
         /* 도구별 메모 규칙(quiz.note_rules: {when, key}) — 없으면 기존 sign/other/spread 선택 유지 */

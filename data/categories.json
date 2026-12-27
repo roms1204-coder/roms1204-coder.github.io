@@ -6,6 +6,7 @@
     {"key": "back-hip", "label": "허리·엉덩이"},
     {"key": "knee", "label": "무릎"},
     {"key": "foot", "label": "발목·발"},
+    {"key": "face", "label": "안면·눈"},
     {"key": "postop", "label": "수술 후 재활"}
   ],
   "natures": [

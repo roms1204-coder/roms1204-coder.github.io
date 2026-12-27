@@ -60,6 +60,7 @@ REGIONS = [
     ("back-hip", "허리·엉덩이", "허리 통증과 디스크 수술 후 회복, 허벅지 뒤 햄스트링 손상을 모았습니다."),
     ("knee", "무릎", "계단·보행 시 무릎 통증과 무릎 수술 후 12주 회복을 모았습니다."),
     ("foot", "발목·발", "발바닥·뒤꿈치·아킬레스·발목 불안정을 다룹니다."),
+    ("face", "안면·눈", "이마 주름·눈가 주름처럼 얼굴·눈 둘레 고민을 다루는 자가체크입니다."),
 ]
 REGION_LABEL = {k: label for k, label, _ in REGIONS}
 REGION_LABEL["postop"] = "수술 후 재활"
@@ -75,6 +76,7 @@ RELATED_EXTRA = {
     "cnslbp": ["koa"],
     "lumbar-discectomy": ["tkr"],
     "hamstring": ["aclr"],
+    "forehead-lines": ["neck", "cervical-radiculopathy", "frozen-shoulder"],
 }
 
 GUIDES = [
@@ -259,7 +261,7 @@ def build_directory(items, date):
     title = f"전체 자가체크 도구 {N}종 — 부위별 디렉토리 | 다정한 하루"
     desc = (
         f"현직 물리치료사가 국제 진료지침과 임상 연구를 바탕으로 만든 무료 자가체크 도구 {N}종을 "
-        "목·어깨, 팔꿈치·손목·손, 허리·엉덩이, 무릎, 발목·발, 수술 후 재활로 정리한 디렉토리. "
+        "목·어깨, 팔꿈치·손목·손, 허리·엉덩이, 무릎, 발목·발, 안면·눈, 수술 후 재활로 정리한 디렉토리. "
         "부위를 고르거나 증상 성격(저림·신경 / 움직일 때 통증·근육 / 수술 후 재활)과 검색으로 3분 자가체크를 찾으세요."
     )
 
