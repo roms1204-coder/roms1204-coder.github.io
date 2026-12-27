@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T21:10:03+09:00",
+  "updated_at": "2026-12-27T22:27:09+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1168,7 +1168,7 @@
       "part": "안면·눈",
       "status": "live",
       "web_url": "https://bodychecknote.com/forehead-lines/",
-      "groble_url": "https://www.groble.im/products/BLWtKG",
+      "groble_url": null,
       "youtube_url": null,
       "tiktok_url": null,
       "insta_url": null,
