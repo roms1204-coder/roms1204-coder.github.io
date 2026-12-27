@@ -232,19 +232,22 @@
     badge.style.background = info.color;
     $("rTypeName").textContent = info.name;
     $("rTypeDesc").textContent = info.desc;
-    $("resultSub").textContent = res.type === "A"
-      ? (DATA.sub.A || "") : (DATA.sub["default"] || "");
+    $("resultSub").textContent = DATA.sub[res.type] || DATA.sub["default"] || "";
 
     var L = DATA.labels;
-    var locLab = L.loc[res.scores.loc];
-    var whenLab = L.when[res.scores.when];
-    var durLab = L.dur[res.scores.dur];
+    /* 점수 칩 앞말: 도구별 labels.prefix(없으면 기존 기본값 — 기존 도구 출력 불변) */
+    var PF = L.prefix || { loc: "아픈 곳 ", when: "유발 ", dur: "기간·심도 " };
+    /* 칩 값은 quiz.fields 순서(앞 3개)를 따른다 — 기존 도구는 [loc, when, dur]라 출력 동일 */
+    var FF = DATA.fields || ["loc", "when", "dur", "other", "sign"];
+    var locLab = L.loc[res.scores[FF[0]]];
+    var whenLab = L.when[res.scores[FF[1]]];
+    var durLab = L.dur[res.scores[FF[2]]];
     var otherLab = L.other[res.ans.q4] || "";
     var signLab = L.sign[res.ans.q5] || "";
     $("rScores").innerHTML =
-      '<span class="score">아픈 곳 ' + locLab + '</span>' +
-      '<span class="score">유발 ' + whenLab + '</span>' +
-      '<span class="score">기간·심도 ' + durLab + '</span>' +
+      '<span class="score">' + PF.loc + locLab + '</span>' +
+      '<span class="score">' + PF.when + whenLab + '</span>' +
+      '<span class="score">' + PF.dur + durLab + '</span>' +
       '<span class="score">' + L.other_field + ' ' + otherLab + '</span>' +
       '<span class="score">' + signLab + '</span>';
 
@@ -254,15 +257,25 @@
     $("rWarn").innerHTML = "<b>이럴 때는 멈추세요</b> · " + info.warn;
 
     var nerveEl = $("rNerve");
-    if (res.type !== "A" && res.signNote) {
-      nerveEl.innerHTML = DATA.notes.sign;
-    } else if (res.type !== "A" && res.otherNote) {
-      nerveEl.innerHTML = DATA.notes.other;
-    } else if (res.type !== "A" && res.spreadNote) {
-      nerveEl.innerHTML = DATA.notes.spread;
-    } else {
-      nerveEl.innerHTML = "";
+    var noteParts = [];
+    if (res.type !== "A") {
+      if (DATA.note_rules && DATA.note_rules.length) {
+        /* 도구별 메모 규칙(quiz.note_rules: {when, key}) — 없으면 기존 sign/other/spread 선택 유지 */
+        for (var nr = 0; nr < DATA.note_rules.length; nr++) {
+          var ruleN = DATA.note_rules[nr], hitN = false;
+          try { hitN = !!new Function("s", "a", "return (" + ruleN.when + ");")(res.scores, res.ans); }
+          catch (e) { hitN = false; }
+          if (hitN && DATA.notes[ruleN.key]) noteParts.push(DATA.notes[ruleN.key]);
+        }
+      } else if (res.signNote) {
+        noteParts.push(DATA.notes.sign);
+      } else if (res.otherNote) {
+        noteParts.push(DATA.notes.other);
+      } else if (res.spreadNote) {
+        noteParts.push(DATA.notes.spread);
+      }
     }
+    nerveEl.innerHTML = noteParts.filter(function (x) { return x; }).join(" ");
 
     var fn = $("rFunc");
     if (res.type === "B" || res.type === "C") {

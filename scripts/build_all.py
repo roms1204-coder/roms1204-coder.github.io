@@ -249,6 +249,7 @@ def build_client_data(t: dict) -> str:
         "results": results,
         "labels": q["labels"],
         "notes": q["notes"],
+        "note_rules": q.get("note_rules") or [],
         "func_note": q["func_note"],
         "sub": q["sub"],
         "sticky": t["sales"].get("sticky", {}),
