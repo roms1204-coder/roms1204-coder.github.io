@@ -227,16 +227,8 @@ def build_jsonld(t: dict, site: dict, region_label: str, faq: list[dict]) -> tup
         ],
     }
     dump = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
+    # FAQPage JSON-LD는 Google FAQ 리치결과 폐지(2023)로 미출력 — 화면의 FAQ 본문만 유지한다.
     faq_ld = ""
-    if faq:
-        faq_ld = dump({
-            "@context": "https://schema.org", "@type": "FAQPage",
-            "mainEntity": [
-                {"@type": "Question", "name": f["q"],
-                 "acceptedAnswer": {"@type": "Answer", "text": strip_tags(f["a"])}}
-                for f in faq
-            ],
-        })
     return dump(med), dump(crumb), faq_ld
 
 

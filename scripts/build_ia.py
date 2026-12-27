@@ -476,9 +476,9 @@ def same_html(it, bucket, related, items, wrap=False):
 
 
 def add_footer_link_tool(s: str) -> str:
-    if re.search(r'<nav aria-label="사이트 안내"[^>]*>(?:(?!</nav>).)*href="/directory/"', s, re.S):
+    if re.search(r'<nav[^>]*aria-label="사이트 안내"[^>]*>(?:(?!</nav>).)*href="/directory/"', s, re.S):
         return s
-    m = re.search(r'(<nav aria-label="사이트 안내"[^>]*>)(<a href="/"[^>]*>자가체크 도구</a>)', s, re.S)
+    m = re.search(r'(<nav[^>]*aria-label="사이트 안내"[^>]*>)(<a href="/"[^>]*>자가체크 도구</a>)', s, re.S)
     if not m:
         raise SystemExit("도구 페이지 푸터 nav(사이트 안내)를 찾지 못했습니다.")
     first_a = m.group(2)
@@ -516,11 +516,15 @@ def patch_tool_page(s: str, it, bucket, related, items):
         s = s.replace("</head>", IA_STYLE + "\n</head>", 1)
 
     # 2) BreadcrumbList JSON-LD (교체 또는 </head> 직전 삽입)
-    ld = crumbs_jsonld(it, bucket)
-    if 'id="ia-breadcrumb-jsonld"' in s:
-        s = re.sub(r'<script type="application/ld\+json" id="ia-breadcrumb-jsonld">.*?</script>', lambda _: ld, s, count=1, flags=re.S)
+    #    SSOT 템플릿 페이지가 이미 ld-breadcrumb 를 넣었다면 중복 주입하지 않고 기존 ia 블록만 제거한다.
+    if 'id="ld-breadcrumb"' in s:
+        s = re.sub(r'<script type="application/ld\+json" id="ia-breadcrumb-jsonld">.*?</script>\n?', '', s, count=1, flags=re.S)
     else:
-        s = s.replace("</head>", ld + "\n</head>", 1)
+        ld = crumbs_jsonld(it, bucket)
+        if 'id="ia-breadcrumb-jsonld"' in s:
+            s = re.sub(r'<script type="application/ld\+json" id="ia-breadcrumb-jsonld">.*?</script>', lambda _: ld, s, count=1, flags=re.S)
+        else:
+            s = s.replace("</head>", ld + "\n</head>", 1)
 
     family_b = ("<main" not in s)
 

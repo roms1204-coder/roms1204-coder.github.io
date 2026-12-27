@@ -482,7 +482,8 @@ def head_block(kind: str, slug, meta: dict, info: dict, extra: dict | None = Non
         if not has_og_url:
             parts.append(og_url_meta(info))
         parts.append(GEO_STYLE)
-        parts.append(f'<script type="application/ld+json" id="geo-medical-webpage">{jld(tool_ld(slug, meta, info))}</script>')
+        if 'id="ld-medical-webpage"' not in info["html"]:
+            parts.append(f'<script type="application/ld+json" id="geo-medical-webpage">{jld(tool_ld(slug, meta, info))}</script>')
     elif kind == "guide":
         if not has_og_url:
             parts.append(og_url_meta(info))
