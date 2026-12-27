@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:16:01+09:00",
+  "updated_at": "2026-12-27T10:01:46+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -11,7 +11,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 32,
+  "count": 33,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1103,6 +1103,37 @@
         }
       ],
       "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-27-mortons-neuroma",
+      "slug": "mortons-neuroma",
+      "title_ko": "모튼 신경종(발바닥 신경 압박 · 3·4번째 발가락 사이)",
+      "aliases": [
+        "모튼 신경종",
+        "모튼스 뉴로마",
+        "발바닥 신경 압박",
+        "앞볼 통증",
+        "발가락 저림",
+        "조약돌 밟는 느낌",
+        "Morton's neuroma",
+        "interdigital neuroma"
+      ],
+      "part": "신경",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/mortons-neuroma/",
+      "groble_url": "https://www.groble.im/products/9txDRh",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 서포트 기능성 인솔(깔창)",
+          "url": "https://link.coupang.com/a/jqABxs4Fz2"
+        }
+      ],
+      "updated_at": "2026-12-27"
     }
   ]
 }
