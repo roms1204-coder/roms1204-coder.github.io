@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T23:19:44+09:00",
+  "updated_at": "2026-12-28T11:14:49+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 34,
+  "count": 35,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1191,6 +1191,55 @@
         }
       ],
       "updated_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-28-tmd",
+      "slug": "tmd",
+      "title_ko": "턱관절 장애 (TMD · 이 악물기·친 턱 습관 자가 점검)",
+      "aliases": [
+        "턱관절 장애",
+        "턱관절장애",
+        "턱관절",
+        "턱관절 통증",
+        "턱 통증",
+        "턱 아플 때",
+        "입 벌릴 때 턱 통증",
+        "턱에서 소리",
+        "턱관절 소리",
+        "이 악물기",
+        "이갈이",
+        "친 턱",
+        "친턱",
+        "턱 괴기",
+        "뺨 통증",
+        "관자놀이 통증",
+        "턱 잠김",
+        "TMD",
+        "TMJ",
+        "TMJ disorder",
+        "Temporomandibular Disorder",
+        "Temporomandibular Disorders"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/tmd/",
+      "groble_url": "https://www.groble.im/products/yrktZ7",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "경추 베개",
+          "url": "https://link.coupang.com/a/jwa67PKvHE"
+        },
+        {
+          "name": "얼굴 냉온찜질팩",
+          "url": "https://link.coupang.com/a/jP42il0ZFI"
+        }
+      ],
+      "updated_at": "2026-12-28"
     }
   ]
 }
