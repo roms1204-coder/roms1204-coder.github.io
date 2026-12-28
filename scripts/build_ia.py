@@ -60,7 +60,7 @@ REGIONS = [
     ("back-hip", "허리·엉덩이", "허리 통증과 디스크 수술 후 회복, 허벅지 뒤 햄스트링 손상을 모았습니다."),
     ("knee", "무릎", "계단·보행 시 무릎 통증과 무릎 수술 후 12주 회복을 모았습니다."),
     ("foot", "발목·발", "발바닥·뒤꿈치·아킬레스·발목 불안정을 다룹니다."),
-    ("face", "안면·눈", "이마 주름·눈가 주름처럼 얼굴·눈 둘레 고민을 다루는 자가체크입니다."),
+    ("face", "안면·눈", "이마 주름·눈가 주름, 턱관절 장애처럼 얼굴과 눈 둘레 고민을 다루는 자가체크입니다."),
 ]
 REGION_LABEL = {k: label for k, label, _ in REGIONS}
 REGION_LABEL["postop"] = "수술 후 재활"
@@ -77,6 +77,7 @@ RELATED_EXTRA = {
     "lumbar-discectomy": ["tkr"],
     "hamstring": ["aclr"],
     "forehead-lines": ["neck", "cervical-radiculopathy", "frozen-shoulder"],
+    "tmd": ["neck", "cervical-radiculopathy", "frozen-shoulder"],
 }
 
 GUIDES = [
