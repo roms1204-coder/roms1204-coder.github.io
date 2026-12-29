@@ -26,7 +26,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -34,14 +34,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
@@ -50,16 +50,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <!-- geo:end -->
@@ -74,15 +78,6 @@
   <!-- IA:CRUMB-START -->
   <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#arm">팔꿈치·손목·손</a></li><li aria-current="page">팔꿈치터널증후군(CuTS)</li></ol></nav>
   <!-- IA:CRUMB-END -->
-
-  <nav class="crumbs" aria-label="현재 위치">
-    <ol>
-      <li><a href="/">홈</a></li>
-      <li><a href="/directory/">전체 도구</a></li>
-      <li><a href="/directory/#arm">팔꿈치·손목·손</a></li>
-      <li aria-current="page">팔꿈치터널증후군 (척골신경 포착)</li>
-    </ol>
-  </nav>
 
   <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
   <div class="alert" id="redAlert" role="alert" aria-live="assertive">
@@ -104,16 +99,10 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-27 · 현직 물리치료사 검수</p>
-    <p><strong>새끼손가락·약손가락 저림은 손목터널증후군이 아니라 팔꿈치 안쪽에서 척골신경이 눌려서도 생깁니다.</strong> 척골신경은 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나며, 팔꿈치를 오래 굽히거나 딱딱한 곳에 기대면 눌리기 쉽습니다. 팔꿈치터널증후군은 상지에서 두 번째로 흔한 압박신경병증이며, 전문의 합의 6가지 단서 중 3가지 이상이면 가능성을 높게 보지만 병원 진찰과 검사로 확인합니다. 손목터널증후군은 엄지·검지·가운데 손가락이, 팔꿈치터널증후군은 새끼손가락·약손가락이 주로 저립니다. 교육과 활동 조정은 여러 연구에서 근거가 가장 탄탄한 관리법이며, 신경활주 운동과 야간부목은 연구마다 결과가 엇갈려 근거가 제한적입니다. 공식 치료 지침이 없어 전문의 합의·임상 연구와 기전을 정리했습니다. 오늘은 수건으로 잘 때 팔꿈치 굽힘을 줄이는 자세 한 가지를 해 보세요. 손 근육 위축·힘 빠짐·감각 저하, 물건을 자주 떨어뜨림, 목에서 팔로 뻗치는 저림·힘 빠짐이 있으면 진료가 먼저입니다. 이 글은 교육·참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>새끼손가락·약손가락이 저리면 손목터널증후군이 아니라 팔꿈치터널증후군일 수 있어요.</li><li>팔꿈치를 오래 굽히거나 딱딱한 곳에 기대면 신경이 눌려요. 활동 조정이 가장 근거가 탄탄해요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
-
-  <!-- BLUF 3줄 요약 -->
-  <section class="geo-bluf" aria-label="3줄 요약">
-    <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-27 · 현직 물리치료사 검수</p>
-    <p><strong>무엇인가요</strong> — 새끼손가락·약손가락 저림이 손목터널증후군이 아니라 팔꿈치 안쪽 척골신경 압박에서 오는지 5문항으로 확인하는 자가 점검 도구입니다.<br /><strong>무엇을 얻나요</strong> — 진료가 먼저인 신호 5가지와, 진료·수술 평가 먼저형·팔꿈치 굽힘·압박 습관형·손목터널 감별형 중 내 유형, 오늘 해 볼 자세 한 가지를 알려 드립니다.<br /><strong>어디서 행동하나요</strong> — 아래 <b>먼저 확인할 신호</b>와 <b>5문항 자가 점검</b>을 마치고, 결과 카드에서 내 유형과 오늘의 자세를 확인하세요.</p>
-  </section>
 
   <!-- 0. Why 해설 -->
   <section class="card why" id="whyCard">
@@ -123,41 +112,21 @@
     
     <div class="why-block">
       <h3><span class="pick">①</span><span>새끼손가락이 저리면, 왜 팔꿈치 안쪽을 봐야 하나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>척골신경은 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나며, 이 구간에서 눌리기 쉽습니다. 팔꿈치를 오래 굽히거나 딱딱한 곳에 기대면 그 자리가 좁아지고 신경이 늘어나 저림이 생깁니다. 상지에서 두 번째로 흔한 압박신경병증입니다. 전문의 합의 6가지 단서 중 3가지 이상이면 가능성을 높게 보지만, 병원 진찰과 검사로 확인합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>척골신경이 팔꿈치 안쪽 뼈 뒤를 지나다 눌리면 새끼손가락과 약손가락이 저립니다.</b></p><p style="margin-top:8px">척골신경은 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나며, 이 구간에서 눌리기 쉽습니다. 팔꿈치를 오래 굽히거나 딱딱한 곳에 기대면 그 자리가 좁아지고 신경이 늘어나 저림이 생깁니다. 상지에서 두 번째로 흔한 압박신경병증입니다. 전문의 합의 6가지 단서 중 3가지 이상이면 가능성을 높게 보지만, 병원 진찰과 검사로 확인합니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d1-ulnar-nerve.png" alt="팔꿈치 안쪽을 보는 도해. 테라코타 선으로 그린 척골신경이 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나 손의 새끼손가락과 약손가락까지 이어지고, 눌리기 쉬운 두 곳이 테라코타 원으로 표시되어 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">테라코타 선: 척골신경. 원 두 곳: 팔꿈치 안쪽 뼈 바로 뒤와, 그 아래 팔 근육 두 갈래 사이.</figcaption></figure></div>
+      <div class="ans"><p><b>척골신경이 팔꿈치 안쪽 뼈 뒤를 지나다 눌리면 새끼손가락과 약손가락이 저립니다.</b></p><p style="margin-top:8px">척골신경은 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나며, 이 구간에서 눌리기 쉽습니다. 팔꿈치를 오래 굽히거나 딱딱한 곳에 기대면 그 자리가 좁아지고 신경이 늘어나 저림이 생깁니다. 상지에서 두 번째로 흔한 압박신경병증입니다. 전문의 합의 6가지 단서 중 3가지 이상이면 가능성을 높게 보지만, 병원 진찰과 검사로 확인합니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d1-ulnar-nerve.webp" alt="팔꿈치 안쪽을 보는 도해. 테라코타 선으로 그린 척골신경이 팔꿈치 안쪽 뼈 뒤와 그 아래 팔 근육 두 갈래 사이를 지나 손의 새끼손가락과 약손가락까지 이어지고, 눌리기 쉬운 두 곳이 테라코타 원으로 표시되어 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">테라코타 선: 척골신경. 원 두 곳: 팔꿈치 안쪽 뼈 바로 뒤와, 그 아래 팔 근육 두 갈래 사이.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">②</span><span>손목터널증후군과는 어떻게 다른가요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>손목터널증후군은 정중신경이 손목 앞쪽에서 눌리는 질환입니다. 저림이 오는 손가락과 두드렸을 때 저림이 생기는 위치가 다릅니다. 목 디스크(경추 신경근병증)는 목에서 팔로 뻗치는 저림·힘 빠짐이 함께 옵니다. 두 질환이 함께 있을 수 있어, 저림 분포가 섞이면 신경 전도·초음파 검사로 확인합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>손목터널증후군은 엄지·검지·가운데 손가락이, 팔꿈치터널증후군은 새끼손가락·약손가락이 주로 저립니다.</b></p><p style="margin-top:8px">손목터널증후군은 정중신경이 손목 앞쪽에서 눌리는 질환입니다. 저림이 오는 손가락과 두드렸을 때 저림이 생기는 위치가 다릅니다. 목 디스크(경추 신경근병증)는 목에서 팔로 뻗치는 저림·힘 빠짐이 함께 옵니다. 두 질환이 함께 있을 수 있어, 저림 분포가 섞이면 신경 전도·초음파 검사로 확인합니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d2-cts-vs-cuts.png" alt="손바닥 두 개를 나란히 그린 도해. 왼손은 엄지·검지·가운데 손가락만 테라코타색으로 칠해져 있고, 오른손은 약손가락·새끼손가락만 테라코타색으로 칠해져 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">왼쪽(테라코타: 엄지·검지·가운데): 손목터널증후군. 오른쪽(테라코타: 약손가락·새끼손가락): 팔꿈치터널증후군.</figcaption></figure><div style="overflow-x:auto;margin:8px 0 6px"><table style="width:100%;border-collapse:collapse;font-size:12.4px;line-height:1.5;table-layout:fixed;word-break:keep-all"><caption style="caption-side:top;text-align:left;font-size:12px;color:var(--ink-2);padding:0 0 5px">손목터널증후군과 팔꿈치터널증후군 비교</caption><thead><tr><th style="width:24%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">구분</th><th style="width:38%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">팔꿈치터널증후군</th><th style="width:38%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">손목터널증후군</th></tr></thead><tbody><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">저리는 손가락</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">새끼손가락·약손가락(4·5번째)</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">엄지·검지·가운데 손가락</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">두드리면 저림</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">팔꿈치 안쪽 뼈 뒤</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손목 앞쪽</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">심해지는 자세</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">팔꿈치를 오래 굽힘, 팔꿈치 안쪽을 기댐</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손목을 굽힘, 밤에 손을 흔듦</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">손의 모양·힘</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손 근육 위축, 손가락 사이 움푹 들어감</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">엄지 벌림 근 위축(비교적 늦게)</td></tr></tbody></table></div><p style="margin-top:8px">손목터널증후군이 의심되면 <a href="https://bodychecknote.com/cts/">손목터널증후군 자가 점검</a>을 함께 보세요.</p></div>
+      <div class="ans"><p><b>손목터널증후군은 엄지·검지·가운데 손가락이, 팔꿈치터널증후군은 새끼손가락·약손가락이 주로 저립니다.</b></p><p style="margin-top:8px">손목터널증후군은 정중신경이 손목 앞쪽에서 눌리는 질환입니다. 저림이 오는 손가락과 두드렸을 때 저림이 생기는 위치가 다릅니다. 목 디스크(경추 신경근병증)는 목에서 팔로 뻗치는 저림·힘 빠짐이 함께 옵니다. 두 질환이 함께 있을 수 있어, 저림 분포가 섞이면 신경 전도·초음파 검사로 확인합니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d2-cts-vs-cuts.webp" alt="손바닥 두 개를 나란히 그린 도해. 왼손은 엄지·검지·가운데 손가락만 테라코타색으로 칠해져 있고, 오른손은 약손가락·새끼손가락만 테라코타색으로 칠해져 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">왼쪽(테라코타: 엄지·검지·가운데): 손목터널증후군. 오른쪽(테라코타: 약손가락·새끼손가락): 팔꿈치터널증후군.</figcaption></figure><div style="overflow-x:auto;margin:8px 0 6px"><table style="width:100%;border-collapse:collapse;font-size:13px;line-height:1.5;table-layout:fixed;word-break:keep-all"><caption style="caption-side:top;text-align:left;font-size:13px;color:var(--ink-2);padding:0 0 5px">손목터널증후군과 팔꿈치터널증후군 비교</caption><thead><tr><th style="width:24%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">구분</th><th style="width:38%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">팔꿈치터널증후군</th><th style="width:38%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">손목터널증후군</th></tr></thead><tbody><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">저리는 손가락</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">새끼손가락·약손가락(4·5번째)</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">엄지·검지·가운데 손가락</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">두드리면 저림</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">팔꿈치 안쪽 뼈 뒤</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손목 앞쪽</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">심해지는 자세</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">팔꿈치를 오래 굽힘, 팔꿈치 안쪽을 기댐</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손목을 굽힘, 밤에 손을 흔듦</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">손의 모양·힘</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손 근육 위축, 손가락 사이 움푹 들어감</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">엄지 벌림 근 위축(비교적 늦게)</td></tr></tbody></table></div><p style="margin-top:8px">손목터널증후군이 의심되면 <a href="https://bodychecknote.com/cts/">손목터널증후군 자가 점검</a>을 함께 보세요.</p></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">③</span><span>평소 어떤 자세가 팔꿈치 안쪽 신경을 압박하나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>팔꿈치를 90° 이상 굽히면 안쪽 통로가 좁아지고, 책상·팔걸이·창틀에 팔꿈치 안쪽을 대면 신경이 뼈에 직접 눌립니다. 잘 때도 팔꿈치를 굽힌 채 오래 있으면 밤새 눌리고 늘어날 수 있습니다. 교육과 활동 조정은 여러 연구에서 근거가 가장 탄탄한 관리법입니다. 팔꿈치 안쪽 뼈 뒤는 신경이 얕게 지나므로, 세게 누르거나 강하게 마사지하지 않습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>전화를 어깨에 끼우기, 팔꿈치를 책상 모서리에 대기, 팔베개처럼 팔꿈치를 굽히거나 누르는 자세입니다.</b></p><p style="margin-top:8px">팔꿈치를 90° 이상 굽히면 안쪽 통로가 좁아지고, 책상·팔걸이·창틀에 팔꿈치 안쪽을 대면 신경이 뼈에 직접 눌립니다. 잘 때도 팔꿈치를 굽힌 채 오래 있으면 밤새 눌리고 늘어날 수 있습니다. 교육과 활동 조정은 여러 연구에서 근거가 가장 탄탄한 관리법입니다. 팔꿈치 안쪽 뼈 뒤는 신경이 얕게 지나므로, 세게 누르거나 강하게 마사지하지 않습니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d4-desk-phone.png" alt="왼쪽은 전화를 귀에 대고 팔꿈치를 굽힌 채 딱딱한 책상에 댄 자세(테라코타 엑스 표시), 오른쪽은 전화를 스피커폰으로 두고 팔뚝을 접은 수건에 올려 팔꿈치를 편안한 각도로 둔 자세(초록 체크)" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">왼쪽(테라코타 X): 팔꿈치를 굽힌 채 딱딱한 책상에 댄 자세. 오른쪽(초록 체크): 팔꿈치 아래에 쿠션을 두고 편안하게 둔 자세.</figcaption></figure></div>
+      <div class="ans"><p><b>전화를 어깨에 끼우기, 팔꿈치를 책상 모서리에 대기, 팔베개처럼 팔꿈치를 굽히거나 누르는 자세입니다.</b></p><p style="margin-top:8px">팔꿈치를 90° 이상 굽히면 안쪽 통로가 좁아지고, 책상·팔걸이·창틀에 팔꿈치 안쪽을 대면 신경이 뼈에 직접 눌립니다. 잘 때도 팔꿈치를 굽힌 채 오래 있으면 밤새 눌리고 늘어날 수 있습니다. 교육과 활동 조정은 여러 연구에서 근거가 가장 탄탄한 관리법입니다. 팔꿈치 안쪽 뼈 뒤는 신경이 얕게 지나므로, 세게 누르거나 강하게 마사지하지 않습니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/d4-desk-phone.webp" alt="왼쪽은 전화를 귀에 대고 팔꿈치를 굽힌 채 딱딱한 책상에 댄 자세(테라코타 엑스 표시), 오른쪽은 전화를 스피커폰으로 두고 팔뚝을 접은 수건에 올려 팔꿈치를 편안한 각도로 둔 자세(초록 체크)" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">왼쪽(테라코타 X): 팔꿈치를 굽힌 채 딱딱한 책상에 댄 자세. 오른쪽(초록 체크): 팔꿈치 아래에 쿠션을 두고 편안하게 둔 자세.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">④</span><span>신경 스트레칭과 야간부목은 효과가 있나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>무작위 연구에서 야간부목군·신경활주군·대조군 사이에 차이가 없었고, 여러 연구를 모은 검토도 최선의 물리치료 방법을 권고할 수 없다고 결론했습니다. 활동 조정과 함께 45° 굽힘 야간부목을 쓴 전향적 연구에서는 88%가 수술을 피했지만, 다른 검토는 근거 확실성을 매우 낮음으로 평가했습니다. 그래서 이 페이지의 맛보기는 스트레칭이 아니라 잘 때 굽힘을 줄이는 자세 하나이고, 확인된 표준처럼 횟수와 세트를 정해 드리지 않습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
       <div class="ans"><p><b>근거가 제한적입니다. 스트레칭은 오래 유지하지 말고, 야간부목은 편하고 안전할 때만 보조적으로 씁니다.</b></p><p style="margin-top:8px">무작위 연구에서 야간부목군·신경활주군·대조군 사이에 차이가 없었고, 여러 연구를 모은 검토도 최선의 물리치료 방법을 권고할 수 없다고 결론했습니다. 활동 조정과 함께 45° 굽힘 야간부목을 쓴 전향적 연구에서는 88%가 수술을 피했지만, 다른 검토는 근거 확실성을 매우 낮음으로 평가했습니다. 그래서 이 페이지의 맛보기는 스트레칭이 아니라 잘 때 굽힘을 줄이는 자세 하나이고, 확인된 표준처럼 횟수와 세트를 정해 드리지 않습니다.</p></div>
     </div>
     
@@ -305,15 +274,10 @@
   <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
   <section class="card" id="exCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>오늘 해 볼 것 — 수건으로 잘 때 팔꿈치 굽힘 줄이기</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>수건을 둥글게 말아 팔꿈치 안쪽 굽힘 주름에 가볍게 댑니다. 빠지지 않게 천으로 느슨하게 고정하고, 조이지 않습니다. 가능하면 등을 대고 자고, 옆으로 자면 감은 팔을 위쪽에 둡니다. 손이 저리거나 시리면 즉시 풀고, 불편하면 하지 않습니다. 활동 조정과 함께 야간부목을 쓴 전향적 연구에서 88%가 수술을 피했지만 다른 검토는 근거 확실성 매우 낮음으로 봤고, 수건은 직접 비교 연구가 없습니다. 혈액순환·피부 질환·당뇨가 있으면 의료진에게 확인하세요. 근거 없는 스트레칭을 오래 유지하거나 팔꿈치 안쪽을 세게 누르지 않습니다. 정확한 횟수·기간과 주차별 진행표는 홈케어 안내서에서 다룹니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="sub">자는 동안 팔꿈치가 굽혀지지 않게 돕는 자세입니다.</p>
     <div class="ex">
       <figure class="figure">
-        <img src="./assets/d3-sleep-elbow.png" alt="왼쪽은 옆으로 누워 팔꿈치를 세게 굽힌 채 손을 얼굴 가까이 둔 자세(테라코타 엑스 표시), 오른쪽은 등을 대고 누워 팔꿈치를 편안하게 펴고 수건을 팔꿈치 안쪽 굽힘 주름에 감아 굽힘이 덜 되게 한 자세(초록 체크)" width="1024" height="1024" loading="lazy" />
+        <img src="./assets/d3-sleep-elbow.webp" alt="왼쪽은 옆으로 누워 팔꿈치를 세게 굽힌 채 손을 얼굴 가까이 둔 자세(테라코타 엑스 표시), 오른쪽은 등을 대고 누워 팔꿈치를 편안하게 펴고 수건을 팔꿈치 안쪽 굽힘 주름에 감아 굽힘이 덜 되게 한 자세(초록 체크)" width="1024" height="1024" loading="lazy" />
         <figcaption>왼쪽: 팔꿈치를 굽힌 채 옆으로 잔 자세. 오른쪽: 수건을 팔꿈치 안쪽 굽힘 주름에 감은 모습.</figcaption>
       </figure>
       <div>
@@ -370,7 +334,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p04-blur.png" alt="안내서 팔꿈치터널증후군이 생기는 세 가지 길 요약표 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p04-blur.webp" alt="안내서 팔꿈치터널증후군이 생기는 세 가지 길 요약표 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.04 · 미리보기</span>
           </div>
@@ -379,7 +343,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p08-blur.png" alt="안내서 12주 주차별 진행표 ① 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p08-blur.webp" alt="안내서 12주 주차별 진행표 ① 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.08 · 미리보기</span>
           </div>
@@ -388,7 +352,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p13-blur.png" alt="안내서 출력용 8~12주 경과 기록표 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/cubital-tunnel/cubital-tunnel-p13-blur.webp" alt="안내서 출력용 8~12주 경과 기록표 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.13 · 미리보기</span>
           </div>
@@ -472,18 +436,6 @@
   <div class="evidence-btn">
     <button type="button" class="btn secondary" id="openEvidence" style="width:auto; padding:13px 22px">근거 요약 보기</button>
   </div>
-
-  
-
-  <!-- 같은 부위 다른 자가체크 -->
-  <section class="related" aria-labelledby="related-title">
-    <h2 id="related-title">같은 부위 다른 자가체크</h2>
-    <p class="lead">팔꿈치·손목·손 자가체크 5종 중 함께 보면 좋은 도구입니다.</p>
-    <div class="related-grid">
-      <a href="/cts/"><b>손목터널증후군(CTS)</b><span>밤마다 손이 저려 깬다면 · 손목터널증후군 3분 확인</span></a><a href="/tennis-elbow/"><b>테니스 엘보</b><span>물건만 쥐어도 팔꿈치 바깥쪽이 찌릿할 때 · 3분 확인</span></a><a href="/wrist-check/"><b>드퀘르벵 건초염</b><span>엄지 쪽 손목 통증 3분 자가체크</span></a><a href="/trigger-finger/"><b>방아쇠수지</b><span>손가락이 딸깍 걸릴 때 3분 자가체크</span></a>
-    </div>
-    <a class="related-more" href="/directory/#arm">팔꿈치·손목·손 자가체크 5종 전체 보기 →</a>
-  </section>
 
   <!-- IA:SAME-START -->
   <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">

@@ -274,7 +274,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -282,14 +282,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "발목·발", "item": "https://bodychecknote.com/directory/#foot"}, {"@type": "ListItem", "position": 4, "name": "내측 경골 스트레스 증후군(MTSS)", "item": "https://bodychecknote.com/mtss/"}]}</script>
@@ -299,16 +299,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/mtss/#webpage", "url": "https://bodychecknote.com/mtss/", "name": "달리면 정강이뼈 안쪽이 아플 때 — 정강이 통증 5문항 자가 점검 | 다정한 하루", "description": "달리기·점프 후 정강이뼈 안쪽 뒤 경계가 넓게 아프고 쉬면 가라앉는 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 쿠션 깔창·정적 스트레칭 대신 오늘 해 볼 무릎 굽힌 발뒤꿈치 들기를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "내측 경골 스트레스 증후군(MTSS · 정강이 통증)", "alternateName": ["정강이 통증", "정강이 스트레스 증후군", "정강이뼈 통증", "내측 경골 스트레스 증후군", "Shin Splints", "Medial Tibial Stress Syndrome", "MTSS", "LIMP", "tibial loading pain"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "달리기·점프 후 정강이뼈 안쪽 뒤 경계가 5 cm 이상 넓게 아프다"}, {"@type": "MedicalSignOrSymptom", "name": "쉬면 가라앉다가 다시 뛰면 아프다"}]}, "mainEntity": {"@type": "WebApplication", "name": "정강이 통증 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-25", "lastReviewed": "2026-12-25", "citation": [{"@type": "CreativeWork", "name": "달리기 환자의 부하 유발 안쪽 다리 통증 — 비침습 치료를 정리한 체계적 고찰", "isPartOf": {"@type": "Periodical", "name": "Phys Ther Sport"}, "datePublished": "2026"}]}</script>
@@ -360,7 +364,7 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-25 · 현직 물리치료사 검수</p>
-    <p><strong>달리기·점프 후 정강이뼈 안쪽 뒤 경계가 5 cm 이상 넓게 아프고, 쉬면 가라앉다가 다시 뛰면 아프면</strong> 내측 경골 스트레스 증후군(MTSS)을 먼저 의심합니다. 충격 흡수 깔창이나 정적 스트레칭보다 과회내를 받쳐 주는 아치 지지 깔창과 신경근 훈련, 상대적 부하 감량이 중심이며 지금은 통증이 가볍게 느껴지는 범위에서 무릎 굽힌 발뒤꿈치 들기부터 시작하세요. 손끝 하나로 짚는 좁은 통증·밤 통증·한 발로 못 뜸·한쪽 종아리 붓기와 열감·발열이 있으면 운동보다 진료가 먼저입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>달리기·점프 후 정강이뼈 안쪽 뒤 경계가 넓게 아프고 쉬면 가라앉으면 정강이 통증을 의심해 보세요.</li><li>충격 흡수 깔창보다 아치 지지 깔창과 운동량 조절이 중심이에요. 통증이 가벼운 범위에서 시작하세요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
@@ -373,50 +377,20 @@
       </figure>
       <div>
         <h2>정강이뼈가 회복보다 부하를 더 받으면 생기는 일</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>내측 경골 스트레스 증후군(MTSS)은 달리기·점프 부하가 뼈의 회복을 앞지를 때 정강이뼈 안쪽 뒤 경계 겉면과 피질골에 부종·미세손상이 쌓이는 상태입니다. 정의는 운동 중 후내측 경골연 통증과 촉진 시 5 cm 이상 넓은 압통이며, 달리기 손상의 약 9%를 차지하고 군인·운동선수에서는 4~35%가 경험합니다. 손끝 하나로 짚을 만큼 좁고 밤에도 아프면 더 심한 끝인 피로 골절을 먼저 확인해야 하므로 5문항에서 아픈 범위를 첫째로 묻습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>정강이뼈(경골)는 체중을 받는 다리의 주된 뼈이고, <b>안쪽 뒤 경계</b>는 달리기·점프 때 굽힘·비틀림 부하가 몰리는 자리입니다. 뼈는 걸음마다 작은 충격을 견디며 낡은 부분을 갈아 끼우는데(골형성), 갑자기 훈련량·강도·빈도가 늘거나 표면·신발이 바뀌면 회복이 부하(골흡수)를 못 따라가 미세손상이 쌓입니다. 그러면 이곳 겉면(골막)과 피질골에 부종·미세손상이 생겨, <b>누르면 5 cm 이상 넓게</b> 아픕니다. 달리기 손상 중 약 9%를 차지하고, 군인·운동선수에서는 4~35%가 경험하는 흔한 문제입니다.</p>
         <h3><span class="pick">①</span>왜 ‘정강이 스트레스’라는 이름이 헷갈리나요</h3>
         <p>‘정강이뼈 스트레스’라는 말이 뼈 피로 골절로 오해되기 쉬워, 최근에는 ‘부하로 생기는 안쪽 다리 통증’이라는 뜻의 새 이름이 제안됐습니다. 중요한 것은 이름이 아니라 <b>정강이뼈가 반복 부하를 견디지 못한 연속선</b>(골막 부종 → 골수 부종 → 피질골 신호이상) 위에 있다는 점입니다. 손끝 하나로 짚을 만큼 좁고 밤에도 아프면 그 연속선의 더 심한 끝(피로 골절)일 수 있어 먼저 진료가 필요합니다.</p>
         <h3><span class="pick">②</span>정적 스트레칭과 충격 흡수 깔창은 왜 예방이 안 되나요</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>무작위 연구 12편·8,197명을 모은 예방 연구에서 권고된 것은 신경근 훈련(균형·착지·점프·근력·코어를 묶은 훈련, 확실성 높음)과 과회내를 교정하는 아치 지지 깔창(확실성 중등도)이었습니다. 반대로 충격 흡수만 하는 깔창은 확실성 높음으로 효과가 없었고, 정적 스트레칭 프로그램과 특수 양말도 근거가 없었습니다. 포함 연구 대부분이 군인 대상이어서 일반 달리기 인구로 일반화할 때는 주의가 필요합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>예방 연구를 모아 정리하면(무작위 연구 12편·8,197명), 예방에 권고된 것은 <b>신경근 훈련</b>(균형·착지·점프·근력·코어를 묶은 훈련, 확실성 높음)과 <b>과회내(발이 안쪽으로 무너지는 것)를 교정하는 아치 지지 깔창</b>(확실성 중등도)이었습니다. 반대로 <b>충격 흡수만 하는 깔창</b>(확실성 높음으로 효과 없음), <b>정적 스트레칭 프로그램</b>, 특수 양말은 효과가 없거나 근거가 없었습니다. 즉 ‘종아리를 더 늘리는 것’보다 <b>‘발이 무너지지 않게 아치를 받쳐 주고, 충격을 흡수하는 근육을 키우고, 부하를 조절하는 것’</b>이 중심입니다.</p>
         <h3><span class="pick">③</span>이미 생긴 정강이 통증, 무엇이 근거 있나요</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>이미 생긴 정강이 통증의 비침습 치료를 정리한 체계적 고찰(무작위 연구 3편·130명)에서는 분명히 우월한 치료가 없다고 정리했습니다. 아치 지지 깔창을 포함한 다중모달 치료는 위약보다 단기 통증을 줄였지만 오래가지 않았고, 운동을 더해도 비교군보다 낫지는 않았습니다. 다만 운동을 더하면 통증보다 발 자세·삶의 질이 먼저 좋아졌고, 8주 고관절 외전근 훈련은 반대쪽 골반 하강과 동적 무릎 외반을 줄였습니다. 그래서 상대적 부하 감량 → 아치·근력 교정 → 보폭·걷기-달리기 → 단계적 복귀 순서로 갑니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>이미 생긴 정강이 통증의 비침습 치료를 정리한 연구(무작위 연구 3편·130명)에서는 <b>분명히 우월한 치료가 없다</b>고 정리했습니다. 아치 지지 깔창+여러 치료를 묶은 경우 위약보다 단기 통증을 줄였지만 오래가지는 않았고, 운동을 더해도 비교군보다 낫지는 않았습니다. 다만 운동을 더하면 통증보다 <b>발 자세·삶의 질</b>이 먼저 좋아졌고, 8주 고관절 외전근 훈련은 반대쪽 골반 하강·동적 무릎 외반을 줄였으며, 심리 기반 교육을 함께하면 주관적 부하·운동공포가 줄었습니다. 그래서 치료의 축은 <b>상대적 부하 감량 → 기여 요인 교정(아치·근력) → 보폭·걷기-달리기 → 단계적 복귀</b>입니다.</p>
         <h3><span class="pick">④</span>어떤 사람에게 잘 생기나요 — 위험요인</h3>
         <p>위험요인 분석(논문 21편)에서는 <b>발 자세</b>(발 자세 지수·보행 중 동적 아치 높이 변화)가 가장 큰 차이를 보였고, 발목 안쪽으로 돌리는 가동범위·발목 바깥으로 힘을 주는 근력(외번 근력)·양 무릎 간격도 차이가 있었습니다. 여성(남성보다 약 2배), 체중·체질량지수, 과거 정강이 통증이나 달리기 손상력, 달리기 경력이 적은 초보도 위험요인입니다. 반대로 발목을 발등 쪽으로 당기는 가동범위와 무릎 정렬 각도는 위험요인으로 확인되지 않았습니다.</p>
         <h3><span class="pick">⑤</span>보폭을 살짝 짧게, ‘조용하고 가볍게’</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>편안한 속도에서 보폭을 평소보다 8% 짧게 하거나 ‘조용하고 가볍게’ 굴리는 큐를 주면 수직 경골 가속도가 8~9% 줄었습니다(27명 교차 연구). 걸음 빈도를 7.5% 올린 큐는 유의미한 차이가 없었고 중등도 속도에서는 효과가 없었습니다. 이 방법의 통증·복귀 같은 임상 결과를 보는 무작위 연구는 아직 진행 중이므로, 통증과 자연스러움을 보며 조절하는 보조 수단으로 씁니다. 보폭을 줄일 때는 뒤꿈치로 세게 찍지 말고 발바닥 전체로 사뿐히 내려놓습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>편안한 속도에서 보폭을 평소보다 8% 짧게 하거나 ‘조용하고 가볍게’ 굴리는 큐를 주면, 수직 경골 가속도가 8~9% 줄었습니다(27명 교차 연구). 걸음 빈도를 7.5% 올린 것은 유의미한 차이가 없었고, 중등도 속도에서는 효과가 없었습니다. 이 방법의 임상 결과(통증·복귀)를 보는 무작위 연구는 아직 진행 중이므로, 통증과 자연스러움을 보며 조절하는 보조 수단으로 씁니다.</p>
         <h3><span class="pick">⑥</span>좋아지는 병입니다 — 기대는 어디까지</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>정강이 통증은 대개 보존적으로 좋아지지만 통증이 멈추는 데는 수주, 뼈가 튼튼해지려면 수개월이 걸립니다. 통증이 사라져도 뼈는 아직 회복 중이므로 서둘러 달리기를 늘리지 말고, 휴식 후 재개할 때는 주간 증가를 10% 이내로 하며 새 신발·표면·경사는 한 번에 하나씩 바꿉니다. 완전히 쉬기보다 통증 없는 걷기·자전거·수영으로 유지하며 조절하는 편이 좋고, 2~4주 부하 조절에도 나아지지 않거나 달리면 더 심해지면 진료를 받으세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>정강이 통증은 대개 보존적으로 좋아지지만, 통증이 멈추는 데는 수주, 뼈가 튼튼해지려면 수개월이 걸립니다. <b>통증이 사라져도 뼈는 아직 회복 중</b>이므로 서둘러 달리기를 늘리지 않습니다. 휴식 후 달리기를 재개할 때는 주간 증가를 10% 이내로 하고, 새 신발·표면·경사는 한 번에 하나씩 바꿉니다. 완전히 쉬기보다 통증 없는 걷기·자전거·수영으로 유지하며 조절하는 편이 좋습니다. 보폭을 짧게 할 때는 뒤꿈치로 땅을 세게 찍지 말고 발바닥 전체로 부드럽게 사뿐히 내려놓는 느낌으로 하세요.</p>
         <h3><span class="pick">⑦</span>오늘의 1동작 — 무릎 굽힌 발뒤꿈치 들기</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>의자에 앉아 무릎을 90도 정도 굽히고 접은 수건 위에 두 발을 올린 뒤, 뒤꿈치를 천천히 올렸다가 천천히 내립니다. 무릎을 굽히면 종아리 뒤 깊은 가자미근이 일합니다. 운동 중 통증이 가볍게 느껴지는 범위에서 다음 날 아침 악화가 없을 때만 이어가고, 날카로운 통증이 생기면 즉시 멈춥니다. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>의자에 앉아 무릎을 굽힌 채 접은 수건 위에 두 발을 올리고, 뒤꿈치를 천천히 올렸다가 천천히 내립니다. 무릎을 굽힌 상태에서 발뒤꿈치를 들면 종아리 뒤 깊은 근육(가자미근)이 일합니다. 운동 중 통증이 가볍게 느껴지는 범위에서 다음 날 아침 악화가 없을 때만 이어가고, 아래 4번에서 그림과 자세를 볼 수 있습니다. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.</p>
         <p class="small">※ 해부 도해 번호 — ① 후내측 경골연(붉은 부하 부위) ② 경골 단면 — 피질골 미세손상 ③ 가자미근 ④ 후경골근 힘줄. 번호와 범례는 안내서 5쪽과 같습니다.</p>
       </div>

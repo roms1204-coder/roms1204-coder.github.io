@@ -65,7 +65,7 @@
  "why": {
   "figure": {
    "web": {
-    "src": "./assets/tha-rehab-anatomy.png",
+    "src": "./assets/tha-rehab-anatomy.webp",
     "alt": "고관절 인공관절의 구성: 골반 쪽 비구컵, 공 모양의 인공 헤드, 허벅지뼈 속 대퇴 스템, 바깥쪽 대전자",
     "w": 440,
     "h": 722
@@ -82,12 +82,12 @@
    {
     "no": "②",
     "heading": "회복 단계는 무엇으로 판단하나요?",
-    "answer_html": "<p><b>주수가 아니라 통증·붓기, 보조기 없이 걷기, 골반 하강 없는 한 발 서기 같은 기준으로 올라갑니다.</b></p><p>수술 직후에는 조직을 보호하며 근육을 깨우고, 이후 관절 범위와 근력을 정상화하며, 마지막에는 유산소·균형·지구력을 늘립니다. 단계는 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 올라갑니다.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/tha-rehab-rehab-phases.png\" alt=\"보행보조기로 걷기, 보조기 없이 독립 보행, 계단 오르기로 이어지는 회복 흐름\" width=\"780\" height=\"421\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">보행보조기 보행 → 독립 보행 → 계단·활동 늘리기 순서로 나아갑니다.</figcaption></figure>"
+    "answer_html": "<p><b>주수가 아니라 통증·붓기, 보조기 없이 걷기, 골반 하강 없는 한 발 서기 같은 기준으로 올라갑니다.</b></p><p>수술 직후에는 조직을 보호하며 근육을 깨우고, 이후 관절 범위와 근력을 정상화하며, 마지막에는 유산소·균형·지구력을 늘립니다. 단계는 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 올라갑니다.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/tha-rehab-rehab-phases.webp\" alt=\"보행보조기로 걷기, 보조기 없이 독립 보행, 계단 오르기로 이어지는 회복 흐름\" width=\"780\" height=\"421\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">보행보조기 보행 → 독립 보행 → 계단·활동 늘리기 순서로 나아갑니다.</figcaption></figure>"
    },
    {
     "no": "③",
     "heading": "수술 후 90도 제한, 지금도 지켜야 하나요?",
-    "answer_html": "<p><b>8,800명이 넘는 환자를 모아 분석한 연구들은 일률적인 주의 자세가 탈구를 줄였다는 근거를 찾지 못했습니다. 집도의 지시가 최우선입니다.</b></p><p>예전에는 뒤쪽 절개 후 고관절을 90도 넘게 굽히거나 다리를 모으거나 안쪽으로 돌리는 자세를 피하라고 했습니다. 최근 연구들은 일률적인 제한이 조기 탈구를 줄이지 못했다고 보고하고, 집도의 지시가 없다면 제한을 두지 않는 쪽을 권하기도 합니다. 병원과 수술 방법에 따라 다르므로, 안내받은 제한은 임의로 어기지 말고 바꾸기 전에 집도의에게 확인하세요.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/tha-rehab-precautions-2panel.png\" alt=\"뒤쪽 절개와 앞쪽 절개에서 피하라고 안내받는 고관절 움직임 방향을 X 표시로 비교한 그림\" width=\"780\" height=\"790\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">뒤쪽 절개(왼쪽)와 앞쪽 절개(오른쪽)에서 피하라는 방향이 다릅니다.</figcaption></figure>"
+    "answer_html": "<p><b>8,800명이 넘는 환자를 모아 분석한 연구들은 일률적인 주의 자세가 탈구를 줄였다는 근거를 찾지 못했습니다. 집도의 지시가 최우선입니다.</b></p><p>예전에는 뒤쪽 절개 후 고관절을 90도 넘게 굽히거나 다리를 모으거나 안쪽으로 돌리는 자세를 피하라고 했습니다. 최근 연구들은 일률적인 제한이 조기 탈구를 줄이지 못했다고 보고하고, 집도의 지시가 없다면 제한을 두지 않는 쪽을 권하기도 합니다. 병원과 수술 방법에 따라 다르므로, 안내받은 제한은 임의로 어기지 말고 바꾸기 전에 집도의에게 확인하세요.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/tha-rehab-precautions-2panel.webp\" alt=\"뒤쪽 절개와 앞쪽 절개에서 피하라고 안내받는 고관절 움직임 방향을 X 표시로 비교한 그림\" width=\"780\" height=\"790\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">뒤쪽 절개(왼쪽)와 앞쪽 절개(오른쪽)에서 피하라는 방향이 다릅니다.</figcaption></figure>"
    },
    {
     "no": "④",
@@ -467,19 +467,19 @@
   "preview": {
    "thumbs": [
     {
-     "src": "../assets/preview/tha-rehab/tha-rehab-p04-blur.png",
+     "src": "../assets/preview/tha-rehab/tha-rehab-p04-blur.webp",
      "alt": "안내서 4쪽 미리보기(흐림)",
      "cap": "단계별 이행 기준표",
      "pv": "p.04 · 미리보기"
     },
     {
-     "src": "../assets/preview/tha-rehab/tha-rehab-p08-blur.png",
+     "src": "../assets/preview/tha-rehab/tha-rehab-p08-blur.webp",
      "alt": "안내서 8쪽 미리보기(흐림)",
      "cap": "12주 주차별 진행표",
      "pv": "p.08 · 미리보기"
     },
     {
-     "src": "../assets/preview/tha-rehab/tha-rehab-p13-blur.png",
+     "src": "../assets/preview/tha-rehab/tha-rehab-p13-blur.webp",
      "alt": "안내서 13쪽 미리보기(흐림)",
      "cap": "출력용 자가 기록 체크표",
      "pv": "p.13 · 미리보기"

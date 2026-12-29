@@ -62,7 +62,7 @@
  "why": {
   "figure": {
    "web": {
-    "src": "./assets/sijd-anatomy.png",
+    "src": "./assets/sijd-anatomy.webp",
     "alt": "뒤에서 본 골반 해부 도해 — 엉치뼈와 골반이 만나는 천장관절 부위를 붉게 표시한 그림",
     "w": 440,
     "h": 306
@@ -400,7 +400,7 @@
   "h2": "오늘 바로 해 볼 것 — 무릎 아래 수건 받치고 골반 기울임",
   "sub_html": "",
   "figure": {
-   "src": "./assets/sijd-pelvic-tilt.png",
+   "src": "./assets/sijd-pelvic-tilt.webp",
    "alt": "바닥에 누워 무릎을 굽히고 수건을 받친 채 양손을 아랫배에 얹고 꼬리뼈를 발 쪽으로 말아 골반을 기울이는 자세",
    "w": 380,
    "h": 385,
@@ -452,19 +452,19 @@
   "preview": {
    "thumbs": [
     {
-     "src": "../assets/preview/sijd/sijd-p05-blur.png",
+     "src": "../assets/preview/sijd/sijd-p05-blur.webp",
      "alt": "안내서 5쪽 미리보기(흐림)",
      "cap": "해부·역학",
      "pv": "p.05 · 미리보기"
     },
     {
-     "src": "../assets/preview/sijd/sijd-p11-blur.png",
+     "src": "../assets/preview/sijd/sijd-p11-blur.webp",
      "alt": "안내서 11쪽 미리보기(흐림)",
      "cap": "12주 진행표",
      "pv": "p.11 · 미리보기"
     },
     {
-     "src": "../assets/preview/sijd/sijd-p12-blur.png",
+     "src": "../assets/preview/sijd/sijd-p12-blur.webp",
      "alt": "안내서 12쪽 미리보기(흐림)",
      "cap": "주간 통증 기록표",
      "pv": "p.12 · 미리보기"

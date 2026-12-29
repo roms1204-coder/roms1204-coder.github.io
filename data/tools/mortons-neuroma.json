@@ -460,19 +460,19 @@
   "preview": {
    "thumbs": [
     {
-     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p05-blur.png",
+     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p05-blur.webp",
      "alt": "안내서 5쪽 미리보기(흐림)",
      "cap": "해부·역학",
      "pv": "p.05 · 미리보기"
     },
     {
-     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p11-blur.png",
+     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p11-blur.webp",
      "alt": "안내서 11쪽 미리보기(흐림)",
      "cap": "12주 진행표",
      "pv": "p.11 · 미리보기"
     },
     {
-     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p12-blur.png",
+     "src": "../assets/preview/mortons-neuroma/mortons-neuroma-p12-blur.webp",
      "alt": "안내서 12쪽 미리보기(흐림)",
      "cap": "주간 통증 기록표",
      "pv": "p.12 · 미리보기"

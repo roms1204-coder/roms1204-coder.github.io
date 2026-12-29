@@ -278,7 +278,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -286,14 +286,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "목·어깨", "item": "https://bodychecknote.com/directory/#neck"}, {"@type": "ListItem", "position": 4, "name": "어깨 외회전 제한·수평외전 통증", "item": "https://bodychecknote.com/shoulder-er-horabd/"}]}</script>
@@ -303,16 +303,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/shoulder-er-horabd/#webpage", "url": "https://bodychecknote.com/shoulder-er-horabd/", "name": "팔을 뒤로 젖히면 앞어깨가 아플 때 — 어깨 외회전 제한·수평외전 통증 5문항 자가 점검 | 다정한 하루", "description": "팔을 몸에 붙이고 팔뚝을 바깥으로 돌리기가 막히고, 팔을 어깨 높이로 들고 뒤로 벌리면 어깨 앞쪽이 아픈 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해 볼 팔 옆 바깥돌리기 보조를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "어깨 외회전 제한·수평외전 통증 (오구상완인대·앞쪽 관절낭 구축)", "alternateName": ["어깨 외회전 제한", "수평외전 통증", "오구상완인대", "앞쪽 관절낭", "어깨 앞쪽 통증", "Shoulder external rotation restriction", "Horizontal abduction pain", "Coracohumeral ligament"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "팔을 몸에 붙이고 팔뚝을 바깥으로 돌리기가 막힌다"}, {"@type": "MedicalSignOrSymptom", "name": "팔을 어깨 높이로 들고 뒤로 벌리면 어깨 앞쪽이 아프다"}]}, "mainEntity": {"@type": "WebApplication", "name": "어깨 외회전 제한·수평외전 통증 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-25", "lastReviewed": "2026-12-24", "citation": [{"@type": "CreativeWork", "name": "원발성 유착성 관절낭염의 진단과 비수술 치료 — 국내 진료지침", "isPartOf": {"@type": "Periodical", "name": "Ann Rehabil Med"}, "datePublished": "2025"}]}</script>
@@ -364,7 +368,7 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-24 · 현직 물리치료사 검수</p>
-    <p><strong>팔을 몸에 붙이고 바깥으로 돌리기가 막히고, 어깨 높이에서 뒤로 벌릴 때 어깨 앞쪽이 아프면</strong> 앞쪽 관절낭·오구상완인대 구축을 먼저 의심합니다. 90°로 벌려 뒤로 돌리지 말고, 팔 옆 막대·수건 바깥돌리기 보조와 낮은 거상도 스트레칭으로 시작해 12주에 걸쳐 단계적으로 늘리세요. 발열·큰 외상·급성 격통으로 팔을 못 듦·팔·손 힘 빠짐·왼쪽 어깨 통증과 가슴 조임이 있으면 운동보다 진료가 먼저입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>팔을 몸에 붙이고 바깥으로 돌리기가 막히고 어깨 앞이 아프면 어깨 앞쪽이 굳었는지 의심해 보세요.</li><li>어깨 앞쪽 관절 주머니가 굳은 상태예요. 높이 벌려 뒤로 돌리지 말고 낮은 범위에서 천천히 늘려요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
@@ -373,55 +377,30 @@
   <section class="card why" id="whyCard">
     <div class="anat">
       <figure>
-        <img src="./assets/shoulder-er-anatomy.png" alt="오른쪽 어깨를 앞에서 본 해부 도해: 1 오구돌기, 2 오구상완인대, 3 상완골 머리(위팔뼈 머리), 4 앞쪽 관절낭" width="340" height="222" loading="lazy" />
+        <img src="./assets/shoulder-er-anatomy.webp" alt="오른쪽 어깨를 앞에서 본 해부 도해: 1 오구돌기, 2 오구상완인대, 3 상완골 머리(위팔뼈 머리), 4 앞쪽 관절낭" width="340" height="222" loading="lazy" />
       </figure>
       <div>
         <h2>어깨 앞쪽의 오구상완인대와 앞쪽 관절낭이 굳으면 생기는 일</h2>
         <p>어깨 앞쪽에는 오구돌기에서 위팔뼈로 이어지는 <b>오구상완인대</b>가 있고, 그 아래로 <b>앞쪽 관절낭</b>이 관절을 감싸고 있습니다. 이 인대는 팔을 몸에 붙인 상태에서 팔뚝을 바깥으로 돌릴 때(외회전) 가장 팽팽해집니다. 유착성 관절낭염처럼 이 부위가 두꺼워지고 굳으면, 팔을 몸에 붙이고 바깥으로 돌리기가 막히고 어깨 높이에서 팔을 뒤로 벌릴 때(수평외전) 앞쪽이 당기며 아픕니다. 사체 연구에서 오구상완인대를 잘라내자 바깥돌리기가 평균 32도 늘었다는 보고가 있습니다.</p>
         <h3><span class="pick">①</span>팔을 뒤로 벌릴 때 아픈 곳을 먼저 가려야 합니다</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>수평외전 통증이 어깨 앞쪽이면 앞쪽 관절낭·오구상완인대의 긴장을 먼저 봅니다. 어깨 위 뼈 선(견쇄관절)이 아프면 가슴 가로질러 당기거나 저항을 주며 뒤로 벌릴 때 그 부위가 아픈지 확인하고, 어깨 뒤쪽이면 뒤쪽 관절낭 구축이나 안쪽 충돌을, 팔을 들 때 빠질 것 같은 불안감이 있으면 전방 불안정·관절순 문제를 봅니다. 저항성 수평외전 검사는 민감도 72%·특이도 85%, 가슴 가로질러 당기는 검사는 77%·79%였고 견쇄관절 압통은 민감도가 높아도 특이도가 낮아 단독으로 확정하지 않습니다. 아픈 위치가 다르면 운동 방향도 달라지므로 5문항 점검에서 아픈 곳을 먼저 묻습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>수평외전 통증이 <b>어깨 앞쪽</b>이면 앞쪽 관절낭·오구상완인대의 긴장을 먼저 봅니다. <b>어깨 위 뼈 선(견쇄관절)</b>이면 가슴 가로질러 당기거나 저항을 주며 뒤로 벌릴 때 그 부위가 아픈지 확인합니다. <b>어깨 뒤쪽</b>이면 뒤쪽 관절낭 구축이나 안쪽 충돌을 의심하고, 팔을 들 때 빠질 것 같은 불안감이 있으면 전방 불안정·관절순 문제를 봅니다. 위치가 다르면 운동 방향도 달라지므로, 5문항 점검에서 아픈 위치를 먼저 묻습니다.</p>
         <figure class="figure standalone">
-          <img src="./assets/shoulder-er-pain-sites.png" alt="어깨 통증 부위 3분할 도해: 1 어깨 앞쪽(앞쪽 관절낭·오구상완인대 긴장), 2 어깨 위 뼈(견쇄관절), 3 어깨 뒤쪽(뒤쪽 관절낭·안쪽 충돌)" width="520" height="340" loading="lazy" />
+          <img src="./assets/shoulder-er-pain-sites.webp" alt="어깨 통증 부위 3분할 도해: 1 어깨 앞쪽(앞쪽 관절낭·오구상완인대 긴장), 2 어깨 위 뼈(견쇄관절), 3 어깨 뒤쪽(뒤쪽 관절낭·안쪽 충돌)" width="520" height="340" loading="lazy" />
           <figcaption><b>수평외전에서 아픈 곳에 따라 원인이 다릅니다</b> — ① 어깨 앞쪽이면 앞쪽 관절낭·오구상완인대 긴장, ② 어깨 위 뼈(견쇄관절)면 견쇄관절 문제, ③ 어깨 뒤쪽이면 뒤쪽 관절낭·안쪽 충돌을 먼저 봅니다.</figcaption>
         </figure>
         <h3><span class="pick">②</span>90도로 벌려 돌리기는 오구상완인대를 늘리는 자세가 아닙니다</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>사체 연구에서 오구상완인대의 긴장은 낮은 거상도(0~30도)에서 팔을 살짝 뒤로 보내 안쪽으로 모은 채 바깥으로 돌릴 때 가장 컸고, 90도 옆으로 벌린 채 바깥으로 돌리거나 굽힌 채 돌릴 때는 오히려 양의 긴장이 없었습니다. 사체에서 이 인대를 잘라내자 바깥돌리기가 평균 32도 늘었다는 보고도 있습니다. 그래서 어깨를 옆으로 90도 벌려 뒤로 돌리는 스트레칭보다 팔을 몸에 붙이고 천천히 바깥으로 돌리는 동작과 낮은 거상도 오구상완인대 스트레칭으로 시작합니다. 손목만 꺾지 말고 위팔뼈 전체를 부드럽게 바깥으로 돌립니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>사체 연구에서 오구상완인대의 긴장은 낮은 거상도(0~30도)에서 팔을 살짝 뒤로 보내고 안쪽으로 모은 채 바깥으로 돌릴 때 가장 컸고, 90도 옆으로 벌린 채 바깥으로 돌리거나 굽힌 채 돌릴 때는 오히려 양의 긴장이 없었습니다. 그래서 집에서 &lsquo;어깨를 옆으로 90도 벌려 뒤로 돌리는 스트레칭&rsquo;을 하기보다, 팔을 몸에 붙이고 천천히 바깥으로 돌리는 동작과 낮은 거상도 스트레칭으로 시작합니다.</p>
         <figure class="figure standalone">
-          <img src="./assets/shoulder-er-wrong-right.png" alt="잘못된 자세와 올바른 자세 비교 도해: X 90도 옆으로 벌린 채 뒤로 돌리기, O 팔을 몸 옆에 두고 손바닥만 바깥으로 돌리기" width="520" height="347" loading="lazy" />
+          <img src="./assets/shoulder-er-wrong-right.webp" alt="잘못된 자세와 올바른 자세 비교 도해: X 90도 옆으로 벌린 채 뒤로 돌리기, O 팔을 몸 옆에 두고 손바닥만 바깥으로 돌리기" width="520" height="347" loading="lazy" />
           <figcaption><b>X는 하지 말고 O로</b> — 90도로 벌린 채 뒤로 돌리면 오구상완인대가 거의 늘지 않고 어깨 앞·위쪽을 자극할 수 있습니다. 팔을 몸 옆·뒤로 낮게 두고, 손목만 꺾지 말고 위팔뼈 전체를 부드럽게 바깥으로 돌립니다.</figcaption>
         </figure>
         <h3><span class="pick">③</span>무엇이 도움이 되었나요</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>2025년 국내 유착성 관절낭염 지침은 도수치료와 범위 운동을 근거 낮음으로 권고하고, 스스로 하는 스트레칭은 운동 교육과 함께 쓰는 보조로 봅니다. 운동치료를 정리한 메타분석에서는 다중모달 운동에 정적 스트레칭을 더하면 수동 범위가, 운동을 포함한 프로그램은 능동 굴곡이 유의하게 늘었고, 기기 치료를 더해도 이득이 없었습니다. 유착성 관절낭염 환자 20명에게 6회 도수치료를 한 연구에서는 뒤쪽 활주가 바깥돌리기를 앞쪽 활주보다 훨씬 많이 늘렸습니다. 다만 근거의 확실성은 전반적으로 낮음~매우 낮음이어서 하나만 반복하기보다 조합으로 씁니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>2025년 국내 유착성 관절낭염 지침은 도수치료와 범위 운동을 권고(근거 낮음)하고, 스스로 하는 스트레칭은 운동 교육과 함께 쓰는 보조로 봅니다. 운동치료를 정리한 연구에서는 다중모달 운동에 정적 스트레칭을 더하면 수동 범위가 유의하게 늘었고, 운동을 포함한 프로그램도 능동 굴곡을 늘렸습니다. 기기 치료를 더해도 이득이 없었고, 유착성 관절낭염 환자에게 6회 도수를 한 연구에서는 뒤쪽 활주가 앞쪽 활주보다 바깥돌리기를 훨씬 많이 늘렸습니다. 다만 근거의 확실성은 전반적으로 낮음~매우 낮음이어서, 하나만 반복하기보다 조합으로 씁니다.</p>
         <h3><span class="pick">④</span>집에서는 &lsquo;통증 신호등&rsquo;을 지켜요</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>운동 중 통증이 가볍게 느껴지는 범위이고 다음 날 아침 뻣뻣함이 더 심해지지 않으면 계획대로 진행합니다. 통증이 뚜렷하게 오르거나 날카롭게 아프면 강도와 범위를 줄이세요. 세트와 횟수는 공식 표준이 없어 사람마다 다르게 조정해야 하며, 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다. 아래 4번의 팔 옆 바깥돌리기 보조를 다음 날 아침 상태와 함께 메모해 두면 강도를 정하기 쉽습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>운동 중 통증이 가볍게 느껴지는 범위이고 다음 날 아침 뻣뻣함이 더 심해지지 않으면 계획대로 진행합니다. 통증이 뚜렷하게 오르거나 날카롭게 아프면 강도와 범위를 줄이세요. 세트와 횟수는 공식 표준이 없어 사람마다 다르게 조정해야 하며, 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.</p>
         <h3><span class="pick">⑤</span>이럴 때는 먼저 병원</h3>
         <p>발열·발적·부종, 최근 큰 외상 뒤 변형·팔을 전혀 못 듦, 원인 모름 체중 감소·야간 지속통·암 병력, 팔·손의 감각·근력 저하, 왼쪽 어깨 통증과 함께 가슴 조임·호흡곤란·식은땀, 50세 이상 양쪽 어깨 아침 경직이 있으면 운동보다 진료가 먼저입니다. 4~6주 꾸준히 해도 나아지지 않거나 점점 심해지면 진료를 상담하세요.</p>
         <h3><span class="pick">⑥</span>좋아지는 데 얼마나 걸리나요</h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>유착성 관절낭염은 경과가 길어 수개월에서 1~2년 이상 걸리기도 하고 일부는 어느 정도 제한이 남기도 합니다. 당뇨·갑상선 질환·이상지질혈증이 있으면 위험이 높고 회복이 느릴 수 있으니 조급해하지 말고 12주를 한 단계씩 이어 가세요. 90도로 벌려 뒤로 돌리는 세게 하는 스트레칭은 어깨 앞쪽을 자극할 수 있고, 아프다고 팔을 전혀 안 쓰는 것도 굳음과 근력 저하를 키웁니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
         <p>유착성 관절낭염은 경과가 길어 수개월에서 1~2년 이상 걸리기도 하고 일부는 어느 정도 제한이 남기도 합니다. 당뇨·갑상선 질환·이상지질혈증이 있으면 위험이 높고 회복이 느릴 수 있으니 조급해하지 말고 12주를 한 단계씩 이어 가세요. 반대로 90도로 벌려 뒤로 돌리는 세게 하는 스트레칭은 어깨 앞쪽을 자극할 수 있고, &lsquo;아프니까&rsquo; 팔을 전혀 안 쓰는 것도 굳음과 근력 저하를 키웁니다.</p>
         <h3><span class="pick">⑦</span>오늘의 1동작 — 팔 옆 막대·수건 바깥돌리기 보조</h3>
         <p>의자에 앉아 팔꿈치를 90도로 접어 아픈 팔을 몸통에 붙이고(팔꿈치와 옆구리 사이에 돌돌 만 수건을 끼우면 편합니다), 양손으로 막대나 수건을 잡아 건강한 손으로 밀어 아픈 팔뚝이 천천히 바깥으로 돌아가게 돕습니다. 통증이 가볍게 느껴지는 범위까지만, 팔꿈치가 몸에서 떨어지지 않게 합니다. 아래 4번에서 그림과 자세를 볼 수 있습니다. 운동은 자세를 정확히 유지하는 범위에서 시작해, 통증이 가볍고 다음 날 아침 악화가 없을 때만 조금씩 늘려 가세요. 나에게 맞는 횟수·세트·주차별 강도 조절법은 홈케어 안내서에서 다룹니다.</p>
@@ -537,7 +516,7 @@
     <p class="sub">팔을 몸에 붙인 채(0도 외전) 팔뚝을 바깥으로 돌리는 범위는 오구상완인대와 앞쪽 관절낭을 부드럽게 움직이는 범위입니다. <b>90도로 팔을 옆으로 벌려 억지로 돌리지 말고</b>, 통증이 없는 범위에서 천천히 시작하세요. (발열·큰 외상·급성 격통으로 팔을 못 들거나 팔·손 힘이 갑자기 빠지면 먼저 진료가 우선입니다.)</p>
     <div class="ex">
       <figure class="figure">
-        <img src="./assets/shoulder-er-free-er.png" alt="의자에 앉아 팔꿈치를 90도로 접어 아픈 팔을 몸통에 붙이고, 팔꿈치와 옆구리 사이에 수건 롤을 끼운 채 양손으로 막대를 잡아 아픈 팔뚝이 바깥으로 돌아가게 돕는 동작" width="380" height="567" loading="lazy" />
+        <img src="./assets/shoulder-er-free-er.webp" alt="의자에 앉아 팔꿈치를 90도로 접어 아픈 팔을 몸통에 붙이고, 팔꿈치와 옆구리 사이에 수건 롤을 끼운 채 양손으로 막대를 잡아 아픈 팔뚝이 바깥으로 돌아가게 돕는 동작" width="380" height="567" loading="lazy" />
         <figcaption><b>팔 옆 막대·수건 바깥돌리기 보조</b> — 팔꿈치 90도·팔을 몸통에 붙이고, 건강한 손으로 막대 반대쪽을 밀어 아픈 팔뚝이 천천히 바깥으로 돌아가게 합니다.</figcaption>
       </figure>
       <div>

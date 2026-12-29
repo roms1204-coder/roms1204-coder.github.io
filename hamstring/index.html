@@ -303,7 +303,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -311,14 +311,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "허리·엉덩이", "item": "https://bodychecknote.com/directory/#back-hip"}, {"@type": "ListItem", "position": 4, "name": "햄스트링 좌상(HSI)", "item": "https://bodychecknote.com/hamstring/"}]}</script>
@@ -328,16 +328,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/hamstring/#webpage", "url": "https://bodychecknote.com/hamstring/", "name": "허벅지 뒤가 아플 때 — 햄스트링 좌상 자가 점검 | 다정한 하루", "description": "허벅지 뒤 햄스트링이 찢어지듯 아프거나 앉았다 일어날 때 당기는 분을 위한 5문항 자가 점검. 지금 내 상태와 먼저 진료받을 신호를 확인하고, 오늘부터 해도 되는 동작 하나를 바로 시작하세요. 현직 물리치료사가 연구 자료를 바탕으로 만든 무료 교육용 확인입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "햄스트링 좌상", "alternateName": ["햄스트링 부상", "허벅지 뒤 근육 손상", "Hamstring strain"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "허벅지 뒤 통증"}, {"@type": "MedicalSignOrSymptom", "name": "무릎을 펴거나 앉았다 일어날 때 당기는 느낌"}]}, "mainEntity": {"@type": "WebApplication", "name": "햄스트링 좌상 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-22", "lastReviewed": "2026-12-22", "citation": [{"@type": "CreativeWork", "name": "햄스트링 좌상 — 임상진료지침 2022", "isPartOf": {"@type": "Periodical", "name": "J Orthop Sports Phys Ther"}, "datePublished": "2022"}]}</script>
@@ -389,7 +393,7 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-22 · 현직 물리치료사 검수</p>
-    <p><strong>뛰거나 공을 차다 허벅지 뒤가 당기거나 찢어지는 느낌이 있었다면</strong> 허벅지 뒤 근육과 힘줄이 만나는 자리의 부분 손상(햄스트링 좌상)이 흔합니다. 오늘은 바닥에 누워 무릎을 천천히 펴는 동작을 통증이 오기 직전에서 멈추며 하루 2번 해 보세요. 나에게 맞는 횟수·세트는 홈케어 안내서에서 다룹니다. 다치던 순간 ‘뚝’ 소리와 함께 체중을 못 싣거나 멍·큰 부종, 다리 저림·힘이 빠짐이 있으면 진료를 먼저 받으세요. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>뛰거나 공을 차다 허벅지 뒤가 당기거나 찢어지는 느낌이 있었다면 햄스트링 손상을 의심해 보세요.</li><li>허벅지 뒤 근육과 힘줄이 만나는 자리 손상이 흔해요. 통증 직전까지 천천히 펴는 동작이 좋아요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
@@ -398,7 +402,7 @@
   <section class="card">
     <div class="anat">
       <figure>
-        <img src="./assets/hamstring-anatomy.png" alt="뒤에서 본 허벅지 해부 도해. 좌골결절, 반건양근·반막양근(무릎 안쪽), 대퇴이두근(무릎 바깥쪽), 흔한 손상 부위인 근육-힘줄 이행부가 주황색으로 표시됨" width="1280" height="1152" loading="lazy" />
+        <img src="./assets/hamstring-anatomy.webp" alt="뒤에서 본 허벅지 해부 도해. 좌골결절, 반건양근·반막양근(무릎 안쪽), 대퇴이두근(무릎 바깥쪽), 흔한 손상 부위인 근육-힘줄 이행부가 주황색으로 표시됨" width="1280" height="1152" loading="lazy" />
       </figure>
       <div>
         <h2>아픈 곳은 뼈가 아니라 &lsquo;허벅지 뒤 가운데, 근육과 힘줄이 만나는 자리&rsquo;입니다</h2>
@@ -470,7 +474,7 @@
       <div class="q">
         <div class="qt"><span class="n">4</span><span>앉아서 무릎을 펴거나 허리를 숙여 허벅지를 늘리면 어디가 아픈가요?</span></div>
         <figure class="qfig">
-          <img src="./assets/hamstring-anatomy.png" alt="허벅지 뒤 해부 그림: 좌골결절, 반건양근·반막양근(안쪽), 대퇴이두근(바깥쪽), 흔한 손상 부위(근육-힘줄 이행부)" width="1280" height="1152" loading="lazy" />
+          <img src="./assets/hamstring-anatomy.webp" alt="허벅지 뒤 해부 그림: 좌골결절, 반건양근·반막양근(안쪽), 대퇴이두근(바깥쪽), 흔한 손상 부위(근육-힘줄 이행부)" width="1280" height="1152" loading="lazy" />
           <figcaption>그림 참고 — 허벅지 뒤 가운데(대퇴이두근·근육-힘줄 이행부) / 엉덩이 아래 깊은 곳(좌골결절)</figcaption>
         </figure>
         <div class="opts">
@@ -520,7 +524,7 @@
     <p class="sub">바닥에 누워 <b>무릎을 천천히 펴는 동작</b>입니다. 통증이 오기 직전에서 멈추는 것이 규칙입니다.</p>
     <div class="ex">
       <figure class="figure">
-        <img src="./assets/ex-extender.png" alt="바닥에 등을 대고 누워 한쪽 허벅지를 두 손으로 잡고 90도로 든 채, 무릎을 천천히 펴는 동작을 보여주는 그림" width="1234" height="616" />
+        <img src="./assets/ex-extender.webp" alt="바닥에 등을 대고 누워 한쪽 허벅지를 두 손으로 잡고 90도로 든 채, 무릎을 천천히 펴는 동작을 보여주는 그림" width="1234" height="616" />
         <figcaption>그림은 <b>무릎을 천천히 펴는 순간</b>입니다. 발목은 힘을 빼고 발끝을 살짝 아래로 편안하게 둡니다.</figcaption>
       </figure>
       <div>

@@ -292,7 +292,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -300,14 +300,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <script type="application/ld+json" id="ia-breadcrumb-jsonld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://bodychecknote.com/"}, {"@type": "ListItem", "position": 2, "name": "전체 도구", "item": "https://bodychecknote.com/directory/"}, {"@type": "ListItem", "position": 3, "name": "무릎", "item": "https://bodychecknote.com/directory/#knee"}, {"@type": "ListItem", "position": 4, "name": "반월상연골 수술 후 재활", "item": "https://bodychecknote.com/meniscus-rehab/"}]}</script>
@@ -317,16 +317,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <script type="application/ld+json" id="geo-medical-webpage">{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": "https://bodychecknote.com/meniscus-rehab/#webpage", "url": "https://bodychecknote.com/meniscus-rehab/", "name": "반월상연골 수술 후 재활 자가 점검 — 절제술·봉합술 언제부터 걸어도 될까 | 다정한 하루", "description": "반월상연골 부분 절제술·봉합술 후 언제부터 걸어도 되는지 5문항으로 확인하고, 오늘 해 볼 대퇴사두근 등척성 수축 한 동작을 바로 해 보세요. 집도의 지시가 언제나 우선입니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://bodychecknote.com/#website"}, "about": {"@type": "MedicalCondition", "name": "반월상연골 수술 후 재활 (부분 절제술·봉합술)", "alternateName": ["반월상연골", "반월상연골 파열", "반월상연골 수술", "반월상연골 봉합술", "반월상연골 절제술", "반월상연골 봉합", "반월판", "Meniscus Repair", "Meniscectomy", "Meniscus Surgery"], "signOrSymptom": [{"@type": "MedicalSignOrSymptom", "name": "수술 기록에 부분 절제술 또는 봉합술이라고 적혀 있어 언제부터 걷고 굽혀도 되는지 궁금하다"}, {"@type": "MedicalSignOrSymptom", "name": "수술 후 무릎이 붓고 굽힘 범위·체중부하 제한이 있다"}]}, "mainEntity": {"@type": "WebApplication", "name": "반월상연골 수술 후 재활 5문항 자가 점검", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, "medicalAudience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "reviewedBy": {"@id": "https://bodychecknote.com/about/#author"}, "author": {"@id": "https://bodychecknote.com/about/#author"}, "publisher": {"@id": "https://bodychecknote.com/#organization"}, "dateModified": "2026-12-24", "lastReviewed": "2026-12-24", "citation": [{"@type": "CreativeWork", "name": "2024 EU-US 반월상연골 재활 합의 Part I — 절제술·봉합술·재건술 후 관리", "isPartOf": {"@type": "Periodical", "name": "Knee Surg Sports Traumatol Arthrosc"}, "datePublished": "2025"}]}</script>
@@ -374,7 +378,7 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-24 · 현직 물리치료사 검수</p>
-    <p><strong>반월상연골 수술 후 언제부터 걷고 굽혀도 되는지 헷갈린다면</strong> 먼저 수술 기록에 적힌 방식을 확인하세요. 부분 절제술은 통증·붓기가 허락하는 만큼 수술 직후부터 걸어 다니고 무릎을 굽혀도 된다는 것이 2025 국제 전문가 합의입니다. 봉합술은 유형에 따라 4~6주 체중부하·각도(0~90°) 제한이 붙을 수 있고, 재활은 세로형 최소 4개월·기타 6~9개월이 걸립니다. 어떤 경우든 담당 집도의의 지시가 우선입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>반월상연골 수술 뒤 언제부터 걷고 굽혀도 되는지 헷갈리면 수술 기록 방식을 먼저 확인해 보세요.</li><li>부분 절제는 통증·붓기만 허락하면 움직여도 돼요. 봉합은 제한이 있어 집도의 지시가 우선이에요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
@@ -482,44 +486,19 @@
   <!-- Why: 원인·해부·수술 방식별 차이 -->
   <section class="card why" id="whyCard">
     <h2>반월상연골은 무슨 역할을 하나요?</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>반월상연골은 허벅지뼈와 정강이뼈 사이에 끼어 있는 C자 모양의 물렁뼈로, 무릎에 실리는 충격을 나눠 받치고 관절을 안정시키는 쿠션 역할을 합니다. 무릎이 아프다고 다 반월상연골 문제는 아니며, 무릎 관절염이나 십자인대 손상처럼 비슷하게 아픈 다른 원인도 있습니다. 수술 기록에 적힌 방식(부분 절제술·봉합술·뿌리파열 봉합·재건)에 따라 회복 속도와 지켜야 할 제한이 크게 달라지므로, 먼저 수술 방식을 확인하는 것이 출발점입니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="capsule"><b>무릎뼈 사이에서 충격을 나눠 받치고 관절을 안정시키는 쿠션입니다.</b></p>
 
     <h2>절제술과 봉합술은 왜 다른가요?</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>부분 절제술은 파열된 부분을 잘라내고 남은 연골을 바로 쓰는 수술이어서, 통증과 붓기가 허락하는 만큼 수술 직후부터 전체 체중부하와 무릎을 굽히는 범위가 허용된다는 것이 2025 국제 전문가 합의입니다. 반면 봉합술은 꿰맨 부위가 붙을 때까지 제한이 붙습니다. 합의는 파열 유형별로 4~6주 체중부하·각도 제한(0~90°)을 제시하며, 재활 기간은 세로 파열 최소 4개월, 복합·방사형·뿌리·수평 파열 6~9개월을 참고합니다. 같은 무릎 수술이라도 두 수술의 회복 지침은 완전히 다릅니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="capsule"><b>절제술은 남은 연골을 바로 쓰고, 봉합술은 꿰맨 부위가 붙을 때까지 제한합니다.</b></p>
 
     <h2>언제부터 굽히고 걸어도 되나요?</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>절제술 후에는 수술 직후부터 통증과 붓기가 허락하는 범위에서 걸어 다니고 무릎을 굽혀도 된다는 것이 국제 전문가 합의의 권고입니다. 목발은 걸음이 정상화될 때까지 잠시 쓰고, 보조기는 필요하지 않습니다. 봉합술 후에는 집도의가 정한 체중부하와 굽힘 각도(예: 4~6주 0~90°)를 지키며, 주수만이 아니라 거의 완전한 무릎 가동범위, 붓기 없음, 허벅지 앞 근육의 조절을 확인해 다음 단계로 올라갑니다. 어떤 경우든 담당 집도의의 지시가 우선입니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="capsule"><b>절제술은 수술 직후부터 통증·붓기가 허락하는 만큼, 봉합술은 집도의가 정한 각도·시점을 지킵니다.</b></p>
     <p>합의는 주수가 아니라 굽힘 범위·붓기·근육 조절로 단계를 정합니다.</p>
 
     <h2>봉합 후 피할 동작은?</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>봉합술 후에는 깊은 쪼그려 앉기, 점프, 무릎을 비트는 회전 동작을 최소 4개월 피하라는 것이 합의의 권고입니다. 세로 파열 봉합 기준으로 허용되는 무릎 굽힘 각도를 회복 주차에 맞춰 단계적으로 넓혀 갑니다. 봉합술 후에는 좌우(내측·외측)보다 파열 유형이 재활을 결정하며, 붓기·통증이 생기면 양을 줄이고 집도의에게 확인합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="capsule"><b>깊은 쪼그려 앉기, 점프, 무릎 회전은 봉합술 후 최소 4개월 피합니다.</b></p>
 
     <h2>퇴행성 파열도 수술해야 하나요?</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>나이가 들며 닳아 생긴 퇴행성 반월상연골 파열은 운동을 포함한 비수술 치료가 먼저라는 것이 2025 국제 전문가 합의(근거 높음)입니다. 퇴행성 내측 파열 환자 140명을 12주 감독 하 운동치료와 부분 절제술로 나눈 시험에서 2년째 무릎 기능 점수 차이는 0.9점으로 임상적으로 의미가 없었고, 10년 추적에서도 장기적으로 수술이 운동치료보다 낫다는 근거는 없었습니다. 다만 버킷핸들·완전 방사형 파열, 젊은 환자의 뿌리 파열은 조기 수술이 필요할 수 있으므로 진료로 판단합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="capsule"><b>나이가 들며 닳아 생긴 퇴행성 파열은 운동 등 비수술 치료가 먼저입니다.</b></p>
     <p>12주 운동치료는 부분 절제술과 2년째 기능 점수 차이가 0.9점(임상적 의미 없음)이었고, 10년 추적도 비슷했습니다.</p>
   </section>

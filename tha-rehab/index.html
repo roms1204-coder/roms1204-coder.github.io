@@ -26,7 +26,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -34,14 +34,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
@@ -50,16 +50,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <!-- geo:end -->
@@ -74,15 +78,6 @@
   <!-- IA:CRUMB-START -->
   <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#back-hip">허리·엉덩이</a></li><li aria-current="page">고관절 인공관절 수술 후 재활(THA)</li></ol></nav>
   <!-- IA:CRUMB-END -->
-
-  <nav class="crumbs" aria-label="현재 위치">
-    <ol>
-      <li><a href="/">홈</a></li>
-      <li><a href="/directory/">전체 도구</a></li>
-      <li><a href="/directory/#back-hip">허리·엉덩이</a></li>
-      <li aria-current="page">고관절 인공관절 수술 후 재활(THA)</li>
-    </ol>
-  </nav>
 
   <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
   <div class="alert" id="redAlert" role="alert" aria-live="assertive">
@@ -104,22 +99,16 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-27 · 현직 물리치료사 검수</p>
-    <p><strong>고관절 인공관절 수술(전치환술·반치환술) 후에는</strong> 주수가 아니라 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 다음 단계로 올라갑니다. 수술은 관절 면을 바꾸는 일이고 걷기·근력·관절 움직임은 재활로 되찾아야 합니다. 일률적인 주의 자세(90도 제한 등)가 초기 탈구를 줄였다는 근거는 약하며, 수술 방법(뒤쪽·앞쪽 절개)과 집도의 지시가 언제나 우선입니다. 오늘은 누운 자세로 무릎 관절 뒤(오금) 아래 베개를 받치고 대퇴사두근 등척성 수축을 가볍게 해 보세요. 수술 부위 열·발적·진물, 갑자기 다리가 짧아지고 안쪽으로 돌아감, 넘어진 뒤 체중부하 불가, 한쪽 다리 부종·숨참·가슴 답답, 발이 잘 안 들리거나 감각 둔함이 있으면 운동보다 진료가 먼저입니다. 이 글은 교육용 참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>고관절 인공관절 수술 뒤에는 통증·붓기와 걷기·한 발 서기 기준으로 다음 단계로 올라가요.</li><li>수술은 관절 면을 바꾸는 일이고, 걷기·근력은 재활로 되찾아요. 집도의 지시가 언제나 우선이에요.</li><li>아래 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
-
-  <!-- BLUF 3줄 요약 -->
-  <section class="geo-bluf" aria-label="3줄 요약">
-    <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-27 · 현직 물리치료사 검수</p>
-    <p><strong>① 무엇인가요</strong> 고관절 인공관절 수술 후 관절 움직임·근력·걷기를 되찾기 위한 단계별 재활 안내이자 자가 점검 도구입니다.<br /><strong>② 무엇을 얻나요</strong> 병원에 먼저 가야 할 신호 5가지와, 지금 내가 집도의 확인 먼저형·기초 다지기형·활동 늘리기형 중 어디인지 알려 드립니다.<br /><strong>③ 어디서 행동하나요</strong> 아래 5문항 자가 점검을 마치고, 오늘 해 볼 대표 동작 한 가지를 바로 해 보세요. 집도의 지시가 언제나 우선입니다.</p>
-  </section>
 
   <!-- 0. Why 해설 -->
   <section class="card why" id="whyCard">
     
     <figure class="why-figure">
-      <img src="./assets/tha-rehab-anatomy.png" alt="고관절 인공관절의 구성: 골반 쪽 비구컵, 공 모양의 인공 헤드, 허벅지뼈 속 대퇴 스템, 바깥쪽 대전자" width="440" height="722" loading="lazy" />
+      <img src="./assets/tha-rehab-anatomy.webp" alt="고관절 인공관절의 구성: 골반 쪽 비구컵, 공 모양의 인공 헤드, 허벅지뼈 속 대퇴 스템, 바깥쪽 대전자" width="440" height="722" loading="lazy" />
     </figure>
     
     <h2>수술은 관절 면을 바꾸고, 걷기와 근력은 재활로 되찾습니다</h2>
@@ -127,61 +116,31 @@
     
     <div class="why-block">
       <h3><span class="pick">①</span><span>고관절 인공관절 수술은 무엇을 바꾸나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>고관절 인공관절 수술은 손상된 관절 면을 인공관절로 바꿉니다. 전치환술은 비구컵과 대퇴골 머리·목을 모두, 반치환술은 대퇴골 쪽만 바꿉니다. 수술만으로 기능이 돌아오지는 않아, 관절 움직임·근력·보행을 되찾는 재활이 함께 권장됩니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
       <div class="ans"><p><b>수술은 관절 면을 바꾸고, 걷기와 근력은 재활로 되찾습니다.</b></p><p>고관절 인공관절 수술은 손상된 관절 면을 인공관절로 바꿉니다. 전치환술은 비구컵과 대퇴골 머리·목을 모두, 반치환술은 대퇴골 쪽만 바꿉니다. 수술만으로 기능이 돌아오지는 않아, 관절 움직임·근력·보행을 되찾는 재활이 함께 권장됩니다.</p></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">②</span><span>회복 단계는 무엇으로 판단하나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>수술 직후에는 조직을 보호하며 근육을 깨우고, 이후 관절 범위와 근력을 정상화하며, 마지막에는 유산소·균형·지구력을 늘립니다. 단계는 주수가 아니라 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 올라갑니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>주수가 아니라 통증·붓기, 보조기 없이 걷기, 골반 하강 없는 한 발 서기 같은 기준으로 올라갑니다.</b></p><p>수술 직후에는 조직을 보호하며 근육을 깨우고, 이후 관절 범위와 근력을 정상화하며, 마지막에는 유산소·균형·지구력을 늘립니다. 단계는 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 올라갑니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/tha-rehab-rehab-phases.png" alt="보행보조기로 걷기, 보조기 없이 독립 보행, 계단 오르기로 이어지는 회복 흐름" width="780" height="421" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">보행보조기 보행 → 독립 보행 → 계단·활동 늘리기 순서로 나아갑니다.</figcaption></figure></div>
+      <div class="ans"><p><b>주수가 아니라 통증·붓기, 보조기 없이 걷기, 골반 하강 없는 한 발 서기 같은 기준으로 올라갑니다.</b></p><p>수술 직후에는 조직을 보호하며 근육을 깨우고, 이후 관절 범위와 근력을 정상화하며, 마지막에는 유산소·균형·지구력을 늘립니다. 단계는 통증·붓기 최소, 보조기 없이 집 안 보행, 골반 하강 없는 한 발 서기, 통증 없는 완전한 관절 범위 같은 기준으로 올라갑니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/tha-rehab-rehab-phases.webp" alt="보행보조기로 걷기, 보조기 없이 독립 보행, 계단 오르기로 이어지는 회복 흐름" width="780" height="421" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">보행보조기 보행 → 독립 보행 → 계단·활동 늘리기 순서로 나아갑니다.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">③</span><span>수술 후 90도 제한, 지금도 지켜야 하나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>예전에는 뒤쪽 절개 후 고관절을 90도 넘게 굽히거나 다리를 모으거나 안쪽으로 돌리는 자세를 피하라고 했습니다. 8,800명이 넘는 환자를 모아 분석한 연구들은 일률적인 주의 자세가 초기 탈구를 줄였다는 근거를 찾지 못했습니다. 다만 병원과 수술 방법에 따라 다르므로, 안내받은 제한은 임의로 어기지 말고 바꾸기 전에 집도의에게 확인하세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>8,800명이 넘는 환자를 모아 분석한 연구들은 일률적인 주의 자세가 탈구를 줄였다는 근거를 찾지 못했습니다. 집도의 지시가 최우선입니다.</b></p><p>예전에는 뒤쪽 절개 후 고관절을 90도 넘게 굽히거나 다리를 모으거나 안쪽으로 돌리는 자세를 피하라고 했습니다. 최근 연구들은 일률적인 제한이 조기 탈구를 줄이지 못했다고 보고하고, 집도의 지시가 없다면 제한을 두지 않는 쪽을 권하기도 합니다. 병원과 수술 방법에 따라 다르므로, 안내받은 제한은 임의로 어기지 말고 바꾸기 전에 집도의에게 확인하세요.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/tha-rehab-precautions-2panel.png" alt="뒤쪽 절개와 앞쪽 절개에서 피하라고 안내받는 고관절 움직임 방향을 X 표시로 비교한 그림" width="780" height="790" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">뒤쪽 절개(왼쪽)와 앞쪽 절개(오른쪽)에서 피하라는 방향이 다릅니다.</figcaption></figure></div>
+      <div class="ans"><p><b>8,800명이 넘는 환자를 모아 분석한 연구들은 일률적인 주의 자세가 탈구를 줄였다는 근거를 찾지 못했습니다. 집도의 지시가 최우선입니다.</b></p><p>예전에는 뒤쪽 절개 후 고관절을 90도 넘게 굽히거나 다리를 모으거나 안쪽으로 돌리는 자세를 피하라고 했습니다. 최근 연구들은 일률적인 제한이 조기 탈구를 줄이지 못했다고 보고하고, 집도의 지시가 없다면 제한을 두지 않는 쪽을 권하기도 합니다. 병원과 수술 방법에 따라 다르므로, 안내받은 제한은 임의로 어기지 말고 바꾸기 전에 집도의에게 확인하세요.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/tha-rehab-precautions-2panel.webp" alt="뒤쪽 절개와 앞쪽 절개에서 피하라고 안내받는 고관절 움직임 방향을 X 표시로 비교한 그림" width="780" height="790" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">뒤쪽 절개(왼쪽)와 앞쪽 절개(오른쪽)에서 피하라는 방향이 다릅니다.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">④</span><span>수술 후 운동은 얼마나 도움이 되나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>여러 연구를 모아 보면 수술 후 운동이 기능 점수를 크게 바꿨다는 근거는 약했고, 서로 다른 재활 프로그램 사이에도 차이가 없었습니다. 그래도 조기 이동과 개인에게 맞춘 재활은 회복에 도움이 될 수 있다고 봅니다. 효과에는 개인차가 크므로 무리하지 않는 범위에서 시작하세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
       <div class="ans"><p><b>운동이 기능 점수를 크게 바꿨다는 근거는 강하지 않지만, 조기 이동과 개인에게 맞춘 재활이 회복을 돕는다고 권장됩니다.</b></p><p>여러 연구를 모아 보면 수술 후 운동이 기능 점수를 크게 바꿨다는 근거는 약했고, 서로 다른 재활 프로그램 사이에도 차이가 없었습니다. 그래도 조기 이동과 개인에게 맞춘 재활은 회복에 도움이 될 수 있다고 봅니다. 효과에는 개인차가 크므로 무리하지 않는 범위에서 시작하세요.</p></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">⑤</span><span>수술 전에 미리 준비하는 운동도 도움이 되나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>수술 전 재활은 합병증·근력·기능에 유리할 수 있다는 분석이 있지만, 효과는 대개 첫 6개월에 나타나고 시간이 지나며 약해집니다. 연구 수가 적고 결과가 엇갈리므로, 수술을 앞두고 있다면 걷기·근력·균형을 꾸준히 하는 정도로 상의하세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
       <div class="ans"><p><b>수술 전 근력·체력 준비는 특히 첫 몇 달에 도움이 될 수 있지만, 효과의 크기는 크지 않을 수 있습니다.</b></p><p>수술 전 재활은 합병증·근력·기능에 유리할 수 있다는 분석이 있지만, 효과는 대개 첫 6개월에 나타나고 시간이 지나며 약해집니다. 연구 수가 적고 결과가 엇갈리므로, 수술을 앞두고 있다면 걷기·근력·균형을 꾸준히 하는 정도로 상의하세요.</p></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">⑥</span><span>앞쪽 절개와 뒤쪽 절개는 무엇이 다른가요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>앞쪽 절개는 초기 통증이 덜하고 보행보조기를 더 빨리 끝낸다는 연구가 있지만, 허벅지 바깥 감각 신경 손상 가능성이 높고 1년·5년 결과는 큰 차이가 없었습니다. 어떤 방법이든 집도의의 지시를 따르는 것이 가장 중요합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
       <div class="ans"><p><b>앞쪽 절개는 초기 통증·보행이 조금 빠를 수 있지만 허벅지 바깥 감각이 둔해질 수 있고, 장기 결과는 비슷합니다.</b></p><p>앞쪽 절개는 초기 통증이 덜하고 보행보조기를 더 빨리 끝낸다는 연구가 있지만, 허벅지 바깥 감각 신경 손상 가능성이 높고 1년·5년 결과는 큰 차이가 없었습니다. 어떤 방법이든 집도의의 지시를 따르는 것이 가장 중요합니다.</p></div>
     </div>
     
@@ -320,11 +279,6 @@
   <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
   <section class="card" id="exCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>오늘 해 볼 동작 — 누운 자세 대퇴사두근 등척성 수축</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>바닥에 누워 다리를 펴고 무릎 관절 뒤(오금) 아래에 베개나 수건을 받칩니다. 무릎을 편 채로 발뒤꿈치로 바닥을 살짝 밀어 무릎 뒤를 베개 쪽으로 누르며 허벅지 앞에 힘을 줍니다. 허벅지 앞이 팽팽해진 상태를 잠시 유지한 뒤 천천히 풉니다. 정확한 유지 시간·횟수·세트와 주차별 진행표는 홈케어 안내서에서 다룹니다. 어지럽거나 수술 부위 통증이 생기면 즉시 멈추세요.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="sub">무릎을 펴고 허벅지 앞에 힘을 주는 동작입니다. 수술 직후 잘 켜지지 않는 근육을 깨우는 동작입니다.</p>
     <div class="ex">
       <figure class="figure">
@@ -385,7 +339,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/tha-rehab/tha-rehab-p04-blur.png" alt="안내서 4쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/tha-rehab/tha-rehab-p04-blur.webp" alt="안내서 4쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.04 · 미리보기</span>
           </div>
@@ -394,7 +348,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/tha-rehab/tha-rehab-p08-blur.png" alt="안내서 8쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/tha-rehab/tha-rehab-p08-blur.webp" alt="안내서 8쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.08 · 미리보기</span>
           </div>
@@ -403,7 +357,7 @@
         
         <figure>
           <div class="thumb">
-            <img src="../assets/preview/tha-rehab/tha-rehab-p13-blur.png" alt="안내서 13쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
+            <img src="../assets/preview/tha-rehab/tha-rehab-p13-blur.webp" alt="안내서 13쪽 미리보기(흐림)" width="440" height="622" loading="lazy" />
             <span class="lock-chip" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 7V5.2a2.8 2.8 0 015.6 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
             <span class="pv">p.13 · 미리보기</span>
           </div>
@@ -490,6 +444,7 @@
 
   
   <!-- P0-5·P1-6: 쿠팡 파트너스 2차 영역 (FAQ·근거 뒤). 적신호(1~5)·A형이면 tool.js가 .hide -->
+  <!-- 쿠팡 노출은 판매 상태(sales.visible)와 분리 — 판매 중단 후에도 쿠팡 카드는 유지 -->
   <div class="sales coupang-area" id="coupangArea">
     <h2 class="coupang-head">홈케어에 도움이 되는 준비물</h2>
     <p class="sub coupang-sub">꼭 필요한 것은 아닙니다. 집도의·재활팀과 상의해 필요할 때만 준비하세요.</p>
@@ -516,17 +471,6 @@
     </div>
     <p class="ad-note" id="adNote">구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
   </div>
-  
-
-  <!-- 같은 부위 다른 자가체크 -->
-  <section class="related" aria-labelledby="related-title">
-    <h2 id="related-title">같은 부위 다른 자가체크</h2>
-    <p class="lead">허리·엉덩이 자가체크 7종 중 함께 보면 좋은 도구입니다.</p>
-    <div class="related-grid">
-      <a href="/hip-oa/"><b>고관절 골관절염(Hip OA)</b><span>사타구니가 아프고 걸음이 짧아질 때 · 고관절 골관절염 3분 확인</span></a><a href="/lumbar-discectomy/"><b>허리 디스크 수술(제거술)</b><span>허리 디스크 수술 후 12주 홈케어 · 3분 확인</span></a><a href="/sijd/"><b>천장관절 통증(SIJD)</b><span>앉았다 일어서면 한쪽 엉덩이가 아플 때 — 천장관절 통증 5문항 자가 점검</span></a><a href="/lss/"><b>요추 척추관 협착증(LSS)</b><span>걸으면 다리가 아프고 앉으면 괜찮아질 때 · 척추관 협착증 3분 확인</span></a>
-    </div>
-    <a class="related-more" href="/directory/#back-hip">허리·엉덩이 자가체크 7종 전체 보기 →</a>
-  </section>
 
   <!-- IA:SAME-START -->
   <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">
