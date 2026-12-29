@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T20:20:38+09:00",
+  "updated_at": "2026-12-30T08:03:33+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1334,9 +1334,9 @@
       "groble_url": "https://www.groble.im/products/fKamge",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhjLIqEgXJb/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhjLkyDErob",
+      "tistory_url": "https://book-start.tistory.com/27",
       "coupang_links": [
         {
           "name": "고무 밴드(튜빙 세트)",
@@ -1347,7 +1347,7 @@
           "url": "https://link.coupang.com/a/js5pRM8H6q"
         }
       ],
-      "updated_at": "2026-12-29"
+      "updated_at": "2026-12-30"
     }
   ]
 }
