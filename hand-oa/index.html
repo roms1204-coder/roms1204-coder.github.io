@@ -26,7 +26,7 @@
 <style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -34,14 +34,14 @@
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>
 <!-- geo:start (scripts/build_geo.py 자동 생성 — 수정은 data/geo-meta.json에서) -->
@@ -50,16 +50,20 @@
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <!-- geo:end -->
@@ -75,15 +79,6 @@
   <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#arm">팔꿈치·손목·손</a></li><li aria-current="page">손 골관절염(Hand OA)</li></ol></nav>
   <!-- IA:CRUMB-END -->
 
-  <nav class="crumbs" aria-label="현재 위치">
-    <ol>
-      <li><a href="/">홈</a></li>
-      <li><a href="/directory/">전체 도구</a></li>
-      <li><a href="/directory/#arm">팔꿈치·손목·손</a></li>
-      <li aria-current="page">손 골관절염 (Hand OA)</li>
-    </ol>
-  </nav>
-
   <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
   <div class="alert" id="redAlert" role="alert" aria-live="assertive">
     <h2><span class="num">!</span>지금은 자가 관리보다 진료가 먼저입니다</h2>
@@ -96,7 +91,7 @@
   <section class="hero">
     <div class="eyebrow">손 골관절염 3분 자가 점검</div>
     <h1>손가락 마디가 아프거나,<br /><em>엄지 뿌리가 아플 때</em></h1>
-    <p class="lead">엄지로 꼭 집기·병뚜껑·스마트폰 반복 사용이 엄지 뿌리와 손가락 마디에 부담을 줍니다. 5문항으로 내 유형과 먼저 볼 것을 확인해 보세요. <b>국제 진료지침 근거.</b> ACR 2019·EULAR 2018·프랑스 SFR/SOFMER 2026 국제 진료지침과 운동 14편·1,341명 메타분석, 엄지 뿌리 22편·1,962명 네트워크 분석을 현직 물리치료사가 일상어로 정리했습니다. 구체적인 횟수·시간은 표준이 아닌 예시입니다.</p>
+    <p class="lead">병뚜껑을 돌리거나 스마트폰을 오래 쓸 때 엄지 밑이 아프고, 손가락 마디가 굵어졌다면? 5문항으로 내 유형과 ‘먼저 진료가 필요한 신호’를 3분 안에 확인해 보세요.</p>
     <div class="chips"><span class="chip">5문항 점검</span><span class="chip">동작 1가지</span><span class="chip">근거 보기</span></div>
     <a class="btn terra hero-cta" id="heroCta" href="#flagsCard">3분 자가 점검 시작하기 ↓</a>
   </section>
@@ -104,16 +99,10 @@
   <!-- GEO:BLUF-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 bluf) -->
   <section class="geo-bluf" aria-label="3줄 요약">
     <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-29 · 현직 물리치료사 검수</p>
-    <p><strong>손가락 마디가 굵어지고 아프거나 엄지 뿌리(CMC-1)가 아프고 병뚜껑 돌리기·집기가 어렵다면 손 골관절염을 생각해 볼 수 있습니다.</strong> 손 골관절염은 세계에서 가장 흔한 말초 관절염이며, 손가락 끝마디(DIP)·가운데마디(PIP), 엄지 뿌리(CMC-1)에 잘 생깁니다. 엄지 뿌리는 1 kg을 집어도 관절 압축력이 평균 12 kg, 강하게 쥐면 최대 120 kg까지 받는 안장관절입니다. 통증은 실제지만 뼈가 녹았다는 뜻은 아니며, 교육·자기관리·관절 보호, 손 운동, 엄지 뿌리 맞춤 보조기(3개월 이상), 보조기기로 통증과 기능이 좋아질 수 있습니다. 근거는 ACR 2019·EULAR 2018·프랑스 SFR/SOFMER 2026 국제 진료지침과 신규 무작위 비교 연구 65편을 더한 체계적 문헌고찰, 14편·1,341명 운동 메타분석, 22편·1,962명 엄지 뿌리 네트워크 분석을 중심으로 했습니다. 엄지 뿌리(CMC-1) 관절 안 스테로이드 주사와 항류마티스 약은 일반적으로 권하지 않으며, 도수치료는 운동·보조기의 보조로만 제한적으로 씁니다. 오늘은 반대 손으로 엄지 끝을 잡고 엄지 물갈퀴를 편안하게 벌리는 스트레칭 한 가지를 해 보세요. 급성 열감·발적·발열, 외상 후 변형·운동 불능, 밤에 자다 깰 통증·체중감소·덩이, 양손 대칭 부종·1시간 넘는 아침 경직, 손가락 저림·힘 빠짐이 있으면 진료가 먼저입니다. 이 글은 교육·참고 정보이며 진단을 대신하지 않습니다.</p>
+    <ul class="geo-bluf-list"><li>손끝·가운데 마디가 굵고 아프거나 엄지 밑이 아파 집기가 힘들면 손 골관절염을 의심해 보세요.</li><li>통증은 실제지만 뼈가 녹는다는 뜻은 아니에요. 관절 보호·운동·보조기로 관리할 수 있어요.</li><li>아래 6가지 진료 신호와 5문항 점검으로 내 유형과 오늘 해 볼 동작을 확인하세요.</li></ul>
   </section>
   <!-- GEO:BLUF-END -->
 
-
-  <!-- BLUF 3줄 요약 -->
-  <section class="geo-bluf" aria-label="3줄 요약">
-    <p class="geo-bluf-kicker">3줄 요약 · 최종 검수 2026-12-29 · 현직 물리치료사 검수</p>
-    <p><strong>무엇인가요</strong> — 손가락 마디가 굵어지고 아프거나 엄지 뿌리가 아플 때, 5문항으로 내 유형과 먼저 볼 것을 확인하는 자가 점검 도구입니다.<br /><strong>무엇을 얻나요</strong> — 진료가 먼저인 신호 6가지와, 진료 평가 먼저형·엄지 뿌리·집기 부하형·손가락 마디·가동 저하형 중 내 유형, 오늘 해 볼 엄지 물갈퀴 스트레칭 한 가지를 알려 드립니다.<br /><strong>어디서 행동하나요</strong> — 아래 <b>먼저 확인할 신호</b>와 <b>5문항 자가 점검</b>을 마치고, 결과 카드에서 내 유형과 오늘의 동작을 확인하세요.</p>
-  </section>
 
   <!-- 0. Why 해설 -->
   <section class="card why" id="whyCard">
@@ -123,42 +112,22 @@
     
     <div class="why-block">
       <h3><span class="pick">①</span><span>손 골관절염은 어떤 병이고 왜 생기나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>손 골관절염은 세계에서 가장 흔한 말초 관절염입니다. 손가락 끝마디(DIP)·가운데마디(PIP), 엄지 뿌리(CMC-1)에 잘 생기며, 굵어진 마디는 Heberden·Bouchard 결절입니다. 반복 부하와 노화·여성·유전·비만이 함께 작용해 연골이 얇아지고 골극이 생기며 활막에 염증이 생깁니다. 2050년에는 2020년보다 48.6% 늘 전망입니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>손 골관절염은 손가락 마디와 엄지 뿌리 관절의 연골·뼈·인대·근육이 함께 변하는 질환입니다.</b></p><p style="margin-top:8px">손 골관절염은 세계에서 가장 흔한 말초 관절염입니다. 손가락 끝마디(DIP)·가운데마디(PIP), 엄지 뿌리(CMC-1)에 잘 생기며, 굵어진 마디는 Heberden·Bouchard 결절입니다. 반복 부하와 노화·여성·유전·비만이 함께 작용해 연골이 얇아지고 골극이 생기며 활막에 염증이 생깁니다. 2050년에는 2020년보다 48.6% 늘 전망입니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/01-anatomy-cmc1.png" alt="엄지 뿌리(CMC-1) 안장관절 단면 도해. 아래 큰마름뼈와 위 제1중수골 기저부가 말 안장처럼 맞물리고, 연한 파란색으로 얇아진 연골과 관절 가장자리의 작은 골극, 흰 섬유띠인 부리 인대와 등요골 인대, 붉은 엄지두덩근이 보인다. 곡선 파란 화살표는 집기 시 관절 면에 쌓이는 압축력을 나타낸다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">엄지 뿌리(CMC-1) 안장관절. 연한 파란색: 얇아진 연골. 흰 섬유띠: 부리·등요골 인대. 곡선 화살표: 집기 시 압축력.</figcaption></figure></div>
+      <div class="ans"><p><b>손 골관절염은 손가락 마디와 엄지 뿌리 관절의 연골·뼈·인대·근육이 함께 변하는 질환입니다.</b></p><p style="margin-top:8px">손 골관절염은 세계에서 가장 흔한 말초 관절염입니다. 손가락 끝마디(DIP)·가운데마디(PIP), 엄지 뿌리(CMC-1)에 잘 생기며, 굵어진 마디는 Heberden·Bouchard 결절입니다. 반복 부하와 노화·여성·유전·비만이 함께 작용해 연골이 얇아지고 골극이 생기며 활막에 염증이 생깁니다. 2050년에는 2020년보다 48.6% 늘 전망입니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/01-anatomy-cmc1.png" alt="엄지 뿌리(CMC-1) 안장관절 단면 도해. 아래 큰마름뼈와 위 제1중수골 기저부가 말 안장처럼 맞물리고, 연한 파란색으로 얇아진 연골과 관절 가장자리의 작은 골극, 흰 섬유띠인 부리 인대와 등요골 인대, 붉은 엄지두덩근이 보인다. 곡선 파란 화살표는 집기 시 관절 면에 쌓이는 압축력을 나타낸다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">엄지 뿌리(CMC-1) 안장관절. 연한 파란색: 얇아진 연골. 흰 섬유띠: 부리·등요골 인대. 곡선 화살표: 집기 시 압축력.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">②</span><span>엄지 뿌리(CMC-1)는 왜 작은 집기에도 부담이 클까요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>엄지 뿌리는 큰마름뼈와 제1중수골 기저부가 말 안장처럼 맞물려 엄지가 여러 방향으로 움직이고 맞섬할 수 있게 합니다. 하지만 손끝의 작은 힘이 지레처럼 증폭됩니다. 부리 인대가 이완되면 엄지 뿌리가 네모나게 튀어나오고(squaring), 엄지모음근이 짧아져 엄지를 안으로 말아 관절 압력을 키웁니다. 방사선학적 유병률은 80세 여성에서 39.0%까지 올라갑니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>엄지 뿌리는 1 kg 집기에 관절 압축력 평균 12 kg, 강한 쥐기에 최대 120 kg까지 받습니다.</b></p><p style="margin-top:8px">엄지 뿌리는 큰마름뼈와 제1중수골 기저부가 말 안장처럼 맞물려 엄지가 여러 방향으로 움직이고 맞섬할 수 있게 합니다. 하지만 손끝의 작은 힘이 지레처럼 증폭됩니다. 부리 인대가 이완되면 엄지 뿌리가 네모나게 튀어나오고(squaring), 엄지모음근이 짧아져 엄지를 안으로 말아 관절 압력을 키웁니다. 방사선학적 유병률은 80세 여성에서 39.0%까지 올라갑니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/04-thumb-orthosis.png" alt="엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 엄지 보조기를 착용한 손이 유리병을 들고 있다. 보조기 경계와 스트랩이 뚜렷하고 엄지 끝과 네 손가락은 자유롭게 드러나 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 보조기. 손가락은 자유롭습니다.</figcaption></figure></div>
+      <div class="ans"><p><b>엄지 뿌리는 1 kg 집기에 관절 압축력 평균 12 kg, 강한 쥐기에 최대 120 kg까지 받습니다.</b></p><p style="margin-top:8px">엄지 뿌리는 큰마름뼈와 제1중수골 기저부가 말 안장처럼 맞물려 엄지가 여러 방향으로 움직이고 맞섬할 수 있게 합니다. 하지만 손끝의 작은 힘이 지레처럼 증폭됩니다. 부리 인대가 이완되면 엄지 뿌리가 네모나게 튀어나오고(squaring), 엄지모음근이 짧아져 엄지를 안으로 말아 관절 압력을 키웁니다. 방사선학적 유병률은 80세 여성에서 39.0%까지 올라갑니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/04-thumb-orthosis.png" alt="엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 엄지 보조기를 착용한 손이 유리병을 들고 있다. 보조기 경계와 스트랩이 뚜렷하고 엄지 끝과 네 손가락은 자유롭게 드러나 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 보조기. 손가락은 자유롭습니다.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">③</span><span>보조기와 도수치료는 어디까지 도움이 되나요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>보조기는 엄지 뿌리와 첫마디의 움직임을 줄여 집기 시 관절 부하를 낮춥니다. 국제 진료지침은 엄지 뿌리 관절염에 보조기를 강하게 권고하고 3개월 이상 장기 사용을 안내합니다. 7편 분석에서 장기 통증 감소가 중등도였고, 보조기와 운동을 함께 한 경우 비용·일상활동에서 유리했습니다. 도수치료는 악력 0.87 kg의 이득이 있었지만 임상적 차이는 아니어서 운동의 보조로만 씁니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>엄지 뿌리 관절염에는 잘 맞춘 보조기를 활동 시 또는 야간에 3개월 이상 쓰도록 권고하며, 도수치료는 운동의 보조입니다.</b></p><p style="margin-top:8px">보조기는 엄지 뿌리와 첫마디의 움직임을 줄여 집기 시 관절 부하를 낮춥니다. 국제 진료지침은 엄지 뿌리 관절염에 보조기를 강하게 권고하고 3개월 이상 장기 사용을 안내합니다. 7편 분석에서 장기 통증 감소가 중등도였고, 보조기와 운동을 함께 한 경우 비용·일상활동에서 유리했습니다. 도수치료는 악력 0.87 kg의 이득이 있었지만 임상적 차이는 아니어서 운동의 보조로만 씁니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/03-cmc-traction.png" alt="장갑 낀 치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 부드럽게 엄지 뿌리 관절을 견인·활주하는 모습. 환자의 손은 손바닥이 위로 가게 편히 놓여 있고 다섯 손가락이 보이며, 엄지 끝에서 손목 쪽으로 향하는 곡선 파란 화살표가 그려져 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 <b>엄지 끝을 손목 쪽으로 부드럽게 늘리는(견인)</b> 모습입니다. 화살표: 엄지 끝 → 손목 쪽(견인 방향). 누르거나 비틀어 아프게 하는 동작이 아니며, 집에서 혼자 하는 운동이 아니라 치료실에서 운동·보조기를 돕는 도수치료로 제한적으로 씁니다.</figcaption></figure></div>
+      <div class="ans"><p><b>엄지 뿌리 관절염에는 잘 맞춘 보조기를 활동 시 또는 야간에 3개월 이상 쓰도록 권고하며, 도수치료는 운동의 보조입니다.</b></p><p style="margin-top:8px">보조기는 엄지 뿌리와 첫마디의 움직임을 줄여 집기 시 관절 부하를 낮춥니다. 국제 진료지침은 엄지 뿌리 관절염에 보조기를 강하게 권고하고 3개월 이상 장기 사용을 안내합니다. 7편 분석에서 장기 통증 감소가 중등도였고, 보조기와 운동을 함께 한 경우 비용·일상활동에서 유리했습니다. 도수치료는 악력 0.87 kg의 이득이 있었지만 임상적 차이는 아니어서 운동의 보조로만 씁니다.</p><figure style="margin:12px 0 4px;text-align:center"><img src="./assets/03-cmc-traction.png" alt="장갑 낀 치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 부드럽게 엄지 뿌리 관절을 견인·활주하는 모습. 환자의 손은 손바닥이 위로 가게 편히 놓여 있고 다섯 손가락이 보이며, 엄지 끝에서 손목 쪽으로 향하는 곡선 파란 화살표가 그려져 있다" width="1024" height="1024" loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)" /><figcaption style="font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55">치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 <b>엄지 끝을 손목 쪽으로 부드럽게 늘리는(견인)</b> 모습입니다. 화살표: 엄지 끝 → 손목 쪽(견인 방향). 누르거나 비틀어 아프게 하는 동작이 아니며, 집에서 혼자 하는 운동이 아니라 치료실에서 운동·보조기를 돕는 도수치료로 제한적으로 씁니다.</figcaption></figure></div>
     </div>
     
     <div class="why-block">
       <h3><span class="pick">④</span><span>류마티스 관절염·건선관절염·방아쇠수지와는 어떻게 다른가요?</span></h3>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>손 골관절염은 DIP·PIP·엄지 뿌리를 침범하고 아침 경직이 짧습니다. 류마티스 관절염은 MCP·PIP·손목을 대칭으로 침범하고 아침 경직이 길며 전신 피로·염증 수치가 오릅니다. 건선관절염은 DIP 침범·손가락 전체 부종·손톱 변화가 특징입니다. 급성으로 한 관절이 붓고 뜨겁고 열이 나면 화농성 관절염일 수 있어 즉시 진료가 필요합니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
-      <div class="ans"><p><b>양손 관절이 대칭으로 붓고 아침에 1시간 넘게 뻣뻣하면 류마티스 관절염을, 손가락이 걸리면 방아쇠수지를 확인합니다.</b></p><p style="margin-top:8px">손 골관절염은 DIP·PIP·엄지 뿌리를 침범하고 아침 경직이 짧습니다. 류마티스 관절염은 MCP·PIP·손목을 대칭으로 침범하고 아침 경직이 길며 전신 피로·염증 수치가 오릅니다. 건선관절염은 DIP 침범·손가락 전체 부종·손톱 변화가 특징입니다. 급성으로 한 관절이 붓고 뜨겁고 열이 나면 화농성 관절염일 수 있어 즉시 진료가 필요합니다.</p><div style="overflow-x:auto;margin:8px 0 6px"><table style="width:100%;border-collapse:collapse;font-size:12.4px;line-height:1.5;table-layout:fixed;word-break:keep-all"><caption style="caption-side:top;text-align:left;font-size:12px;color:var(--ink-2);padding:0 0 5px">손 골관절염과 헷갈리는 다른 원인 비교</caption><thead><tr><th style="width:22%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">구분</th><th style="width:34%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">손 골관절염</th><th style="width:44%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">헷갈리는 다른 원인</th></tr></thead><tbody><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">아픈 부위</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">DIP·PIP, 엄지 뿌리</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">MCP·PIP·손목 대칭(류마티스) · DIP·손톱 변화(건선) · A1 걸림(방아쇠수지)</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">아침 경직</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">짧다(대개 30분 이내)</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">1시간 이상(류마티스) · 없음(방아쇠수지)</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">특징 소견</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">마디 굵어짐(Heberden·Bouchard 결절), 엄지 뿌리 squaring</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손가락 전체 부종·손톱 함몰 · 급성 열감·발적</td></tr></tbody></table></div><p>엄지 쪽 손목이 아프면 <a href="https://bodychecknote.com/wrist-check/">드퀘르벵 건초염</a>, 손가락이 걸리면 <a href="https://bodychecknote.com/trigger-finger/">방아쇠수지</a>, 밤에 저리면 <a href="https://bodychecknote.com/cts/">손목터널증후군</a> 자가 점검을 보세요.</p></div>
+      <div class="ans"><p><b>양손 관절이 대칭으로 붓고 아침에 1시간 넘게 뻣뻣하면 류마티스 관절염을, 손가락이 걸리면 방아쇠수지를 확인합니다.</b></p><p style="margin-top:8px">손 골관절염은 DIP·PIP·엄지 뿌리를 침범하고 아침 경직이 짧습니다. 류마티스 관절염은 MCP·PIP·손목을 대칭으로 침범하고 아침 경직이 길며 전신 피로·염증 수치가 오릅니다. 건선관절염은 DIP 침범·손가락 전체 부종·손톱 변화가 특징입니다. 급성으로 한 관절이 붓고 뜨겁고 열이 나면 화농성 관절염일 수 있어 즉시 진료가 필요합니다.</p><div style="overflow-x:auto;margin:8px 0 6px"><table style="width:100%;border-collapse:collapse;font-size:13px;line-height:1.5;table-layout:fixed;word-break:keep-all"><caption style="caption-side:top;text-align:left;font-size:13px;color:var(--ink-2);padding:0 0 5px">손 골관절염과 헷갈리는 다른 원인 비교</caption><thead><tr><th style="width:22%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">구분</th><th style="width:34%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">손 골관절염</th><th style="width:44%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47">헷갈리는 다른 원인</th></tr></thead><tbody><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">아픈 부위</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">DIP·PIP, 엄지 뿌리</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">MCP·PIP·손목 대칭(류마티스) · DIP·손톱 변화(건선) · A1 걸림(방아쇠수지)</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">아침 경직</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">짧다(대개 30분 이내)</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">1시간 이상(류마티스) · 없음(방아쇠수지)</td></tr><tr><th style="padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)">특징 소견</th><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">마디 굵어짐(Heberden·Bouchard 결절), 엄지 뿌리 squaring</td><td style="padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)">손가락 전체 부종·손톱 함몰 · 급성 열감·발적</td></tr></tbody></table></div><p>엄지 쪽 손목이 아프면 <a href="https://bodychecknote.com/wrist-check/">드퀘르벵 건초염</a>, 손가락이 걸리면 <a href="https://bodychecknote.com/trigger-finger/">방아쇠수지</a>, 밤에 저리면 <a href="https://bodychecknote.com/cts/">손목터널증후군</a> 자가 점검을 보세요.</p></div>
     </div>
     
   </section>
@@ -299,11 +268,6 @@
   <!-- 4. 오늘 바로 해 볼 것 (맛보기 1동작) -->
   <section class="card" id="exCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>오늘 해 볼 것 — 엄지 물갈퀴 스트레칭</h2>
-  <!-- GEO:ANS-START (scripts/build_geo.py 자동 생성 — 문안은 data/geo-meta.json의 answer_blocks) -->
-  <div class="geo-answer" role="note">
-    <p>한 손을 손바닥이 보이게 펴고 반대 손으로 엄지 끝을 가볍게 잡아, 엄지를 손바닥에서 떼어 편안한 끝까지 벌립니다. 당김만 느끼는 지점에서 잠시 머문 뒤 천천히 놓습니다. 엄지 물갈퀴가 좁아지고 엄지모음근이 짧아지면 엄지가 안으로 말려 엄지 뿌리 관절 압력이 커지므로, 당기지 않고 편안하게 벌리는 것이 핵심입니다. 통증이 있거나 붓고 뜨거우면 하지 말고 진료를 받으세요. 통증을 참고 세게 당기거나 엄지 뿌리를 비틀지 않습니다.</p>
-  </div>
-  <!-- GEO:ANS-END -->
     <p class="sub">반대 손으로 엄지 끝을 잡아 벌리는 동작.</p>
     <div class="ex">
       <figure class="figure">
@@ -496,17 +460,6 @@
     </div>
     <p class="ad-note" id="adNote">구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.</p>
   </div>
-  
-
-  <!-- 같은 부위 다른 자가체크 -->
-  <section class="related" aria-labelledby="related-title">
-    <h2 id="related-title">같은 부위 다른 자가체크</h2>
-    <p class="lead">팔꿈치·손목·손 자가체크 6종 중 함께 보면 좋은 도구입니다.</p>
-    <div class="related-grid">
-      <a href="/wrist-check/"><b>드퀘르벵 건초염</b><span>아기 안을 때·마우스 잡을 때 엄지 쪽 손목이 찌릿하다면 — 엄지 쪽 손목 통증 3분 자가체크</span></a><a href="/trigger-finger/"><b>방아쇠수지</b><span>아침에 손가락이 굽은 채 굳거나 펼 때 걸린다면 — 손가락이 딸깍 걸릴 때 3분 자가체크</span></a><a href="/cts/"><b>손목터널증후군(CTS)</b><span>밤에 손이 저려 깨거나 엄지·검지·중지가 저리다면 — 손목터널증후군 3분 확인</span></a>
-    </div>
-    <a class="related-more" href="/directory/#arm">팔꿈치·손목·손 자가체크 6종 전체 보기 →</a>
-  </section>
 
   <!-- IA:SAME-START -->
   <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">

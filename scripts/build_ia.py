@@ -95,7 +95,7 @@ GUIDES = [
 IA_STYLE = """<style id="ia-style">
 /* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
 .ia-crumbs{margin:0;line-height:1.5}
-.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:13px;color:#5E6B65;word-break:keep-all}
 .ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
 .ia-crumbs li+li::before{content:"\\203A";color:#B8B2A4;font-weight:700}
 .ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
@@ -103,14 +103,14 @@ IA_STYLE = """<style id="ia-style">
 .ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
 .ia-same{padding:4px 0 8px;word-break:keep-all}
 .ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
-.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same .ia-lead{margin:0 0 10px;font-size:13px;color:#5E6B65}
 .ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
 @media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
 .ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
 .ia-same-grid a:hover{border-color:#8FB3A2}
-.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
-.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
-.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-grid b{display:block;font-size:15px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:13px;color:#5E6B65;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:800;color:#155851;text-decoration:none}
 .ia-same-more:hover{text-decoration:underline}
 </style>"""
 
@@ -545,6 +545,10 @@ def patch_tool_page(s: str, it, bucket, related, items):
         s = re.sub(r'<style id="ia-style">.*?</style>', lambda _: IA_STYLE, s, count=1, flags=re.S)
     else:
         s = s.replace("</head>", IA_STYLE + "\n</head>", 1)
+
+    # 2-a) 가독성 A안: 템플릿에 남은 구형 breadcrumb(.crumbs)·추천 섹션(.related) 중복 제거 — IA 블록 1개만 노출
+    s = re.sub(r'\s*<nav class="crumbs"[^>]*>.*?</nav>\s*', '\n\n  ', s, count=1, flags=re.S)
+    s = re.sub(r'\s*(?:<!--\s*같은 부위 다른 자가체크\s*-->)?\s*<section class="related"[^>]*>.*?</section>\s*', '\n\n  ', s, count=1, flags=re.S)
 
     # 2) BreadcrumbList JSON-LD (교체 또는 </head> 직전 삽입)
     #    SSOT 템플릿 페이지가 이미 ld-breadcrumb 를 넣었다면 중복 주입하지 않고 기존 ia 블록만 제거한다.

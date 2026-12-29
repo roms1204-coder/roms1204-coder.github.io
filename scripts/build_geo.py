@@ -97,16 +97,20 @@ GEO_STYLE = """<style id="geo-style">
 .geo-bluf{max-width:740px;margin:18px auto 6px;padding:16px 18px 15px;background:#FFFFFF;border:1px solid #E3D5C2;border-radius:16px;box-shadow:0 1px 0 rgba(21,43,71,.04);color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
 .geo-bluf *{box-sizing:border-box}
 .geo-bluf p{margin:0;font-size:15px;line-height:1.74}
+.geo-bluf .geo-bluf-list{margin:0;padding:0;list-style:none}
+.geo-bluf .geo-bluf-list li{position:relative;margin:0 0 5px;padding-left:15px;font-size:15px;line-height:1.74;color:#33332F}
+.geo-bluf .geo-bluf-list li:last-child{margin-bottom:0}
+.geo-bluf .geo-bluf-list li::before{content:"";position:absolute;left:1px;top:.74em;width:5px;height:5px;border-radius:50%;background:#155851}
 .geo-bluf .geo-bluf-kicker{display:block;margin:0 0 6px;font-size:12px;font-weight:800;line-height:1.5;color:#155851;letter-spacing:0}
 .geo-bluf strong{color:#0F2238;font-weight:800}
-.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:12.8px;line-height:1.5}
+.geo-bluf .geo-bluf-lang{margin:9px 0 0;font-size:13px;line-height:1.5}
 .geo-bluf .geo-bluf-lang a{color:#155851;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p{font-size:14.4px;line-height:1.72}}
+@media(max-width:480px){.geo-bluf{margin:14px 10px 4px;padding:14px 15px 13px;border-radius:14px}.geo-bluf p,.geo-bluf .geo-bluf-list li{font-size:15px;line-height:1.72}}
 /* GEO: 해설 소제목 직후 답변 캡슐 (scripts/build_geo.py — data/geo-meta.json answer_blocks) */
-.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:14.6px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
-.geo-answer p{margin:0;font-size:14.6px;line-height:1.74}
+.geo-answer{max-width:100%;margin:0 0 14px;padding:12px 14px 12px 15px;background:#FBF8F3;border:1px solid #E3D5C2;border-left:4px solid #B65C43;border-radius:10px;color:#33332F;font-size:15px;line-height:1.74;letter-spacing:-.01em;word-break:keep-all}
+.geo-answer p{margin:0;font-size:15px;line-height:1.74}
 .geo-answer strong{color:#0F2238;font-weight:800}
-@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:14px;line-height:1.72}}
+@media(max-width:480px){.geo-answer{margin:0 0 12px;padding:11px 12px 11px 13px;border-radius:9px}.geo-answer p{font-size:15px;line-height:1.72}}
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>"""
 
@@ -605,10 +609,17 @@ def bluf_block(slug: str, meta: dict, wrap: bool = False) -> str:
         kicker = f"3줄 요약 · 최종 검수 {t['last_reviewed']} · 현직 물리치료사 검수"
     else:
         kicker = f"3줄 요약 · 최종 수정 {t['date_modified']} · 현직 물리치료사 검수"
+    pts = t.get("bluf_points") or []
+    if pts:
+        # 가독성 A안: 진짜 3불릿(각 ≤55자). bluf_points 가 있으면 기존 장문 bluf 대신 노출한다.
+        lis = "".join(f"<li>{esc(x)}</li>" for x in pts)
+        summary = f'    <ul class="geo-bluf-list">{lis}</ul>'
+    else:
+        summary = f'    <p>{t["bluf"]}</p>'
     lines = [
         f'  <section class="geo-bluf" aria-label="3줄 요약">',
         f'    <p class="geo-bluf-kicker">{esc(kicker)}</p>',
-        f'    <p>{t["bluf"]}</p>',
+        summary,
     ]
     if t.get("en_slug"):
         en_url = f"/en/{t['en_slug']}/"
@@ -625,6 +636,8 @@ def bluf_block(slug: str, meta: dict, wrap: bool = False) -> str:
 def apply_bluf(html_text: str, slug: str, meta: dict) -> str:
     # 기존 블록(감싸는 wrap 포함) 제거 — 블록 밖에는 히어로의 </section>\n\n 와 다음 내용만 남는다
     s = re.sub(r"\n?\s*<!-- GEO:BLUF-START.*?<!-- GEO:BLUF-END -->\n?", "\n\n", html_text, flags=re.S)
+    # 템플릿에 하드코딩돼 있던 둘째 "3줄 요약" 블록(마커 없음) 제거 — GEO:BLUF 1개만 노출(가독성 A안)
+    s = re.sub(r"\n?[ \t]*<!-- BLUF 3줄 요약 -->\s*<section class=\"geo-bluf\".*?</section>\n?", "\n\n", s, flags=re.S)
     s = re.sub(r"\n{3,}", "\n\n", s)
     span = find_hero_end(s)
     if not span:
@@ -670,6 +683,10 @@ def apply_answer_blocks(html_text: str, slug: str, meta: dict) -> str:
     blocks = meta["tools"][slug].get("answer_blocks") or []
     s = strip_ans_blocks(html_text)
     if not blocks:
+        return s
+    # 가독성 A안: answer_blocks 가 본문(.ans·운동 단계)과 같은 내용을 두 번 노출하는 페이지는 주입 생략
+    # (data 는 보존, tools.<slug>.answer_blocks_inject=false 로 끈다)
+    if meta["tools"][slug].get("answer_blocks_inject", True) is False:
         return s
     inserts = []
     for b in blocks:

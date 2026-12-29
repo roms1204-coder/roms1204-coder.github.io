@@ -44,15 +44,6 @@
     <div class="brand"><strong>{{ site.name }}</strong><span class="dot">|</span><span>{{ site.author }}</span></div>
   </header>
 
-  <nav class="crumbs" aria-label="현재 위치">
-    <ol>
-      <li><a href="/">홈</a></li>
-      <li><a href="/directory/">전체 도구</a></li>
-      <li><a href="/directory/#{{ tool.region }}">{{ region_label }}</a></li>
-      <li aria-current="page">{{ tool.title.short }}</li>
-    </ol>
-  </nav>
-
   <!-- 적신호 알림 (안전 신호 체크 시 표시) -->
   <div class="alert" id="redAlert" role="alert" aria-live="assertive">
     <h2><span class="num">!</span>{{ tool.alert.title }}</h2>
@@ -68,12 +59,6 @@
     <p class="lead">{{ tool.hero.lead_html|safe }}</p>
     <div class="chips">{% for c in tool.hero.chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
     {% if tool.hero.cta_label %}<a class="btn terra hero-cta" id="heroCta" href="#flagsCard">{{ tool.hero.cta_label }}</a>{% endif %}
-  </section>
-
-  <!-- BLUF 3줄 요약 -->
-  <section class="geo-bluf" aria-label="3줄 요약">
-    <p class="geo-bluf-kicker">{{ labels.bluf_kicker }}</p>
-    <p>{{ tool.bluf_html|safe }}</p>
   </section>
 
   <!-- 0. Why 해설 -->
@@ -332,16 +317,6 @@
     <p class="ad-note" id="adNote">{{ tool.ad_note or labels.coupang_ad_note }}</p>
   </div>
   {% endif %}
-
-  <!-- 같은 부위 다른 자가체크 -->
-  <section class="related" aria-labelledby="related-title">
-    <h2 id="related-title">{{ labels.related_title }}</h2>
-    <p class="lead">{{ tool.related.lead_html }}</p>
-    <div class="related-grid">
-      {% for r in tool.related.same %}<a href="{{ r.href }}"><b>{{ r.title }}</b><span>{{ r.desc }}</span></a>{% endfor %}
-    </div>
-    <a class="related-more" href="{{ tool.related.more_href }}">{{ tool.related.more_label }}</a>
-  </section>
 
   <div class="disclaimer">{{ tool.disclaimer_html|safe }}</div>
 
