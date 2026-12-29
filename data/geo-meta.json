@@ -234,7 +234,7 @@
       ],
       "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
-      "en_slug": null,
+      "en_slug": "rcrsp",
       "webapp_name": "회전근개 어깨 통증 3분 상태 확인",
       "citation": {
         "name": "회전근개 어깨 통증 임상진료지침 (2025)",
@@ -262,7 +262,7 @@
       ],
       "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
-      "en_slug": null,
+      "en_slug": "koa",
       "webapp_name": "무릎 골관절염 3분 상태 확인",
       "citation": {
         "name": "무릎 골관절염 국제 진료지침(OARSI 2019)",
@@ -290,7 +290,7 @@
       ],
       "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
-      "en_slug": null,
+      "en_slug": "neck",
       "webapp_name": "비특이적 경부통 3분 상태 확인",
       "citation": {
         "name": "비특이적 경부통 — 2025 독일 S3 임상진료지침",
@@ -318,7 +318,7 @@
       ],
       "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
-      "en_slug": null,
+      "en_slug": "tennis-elbow",
       "webapp_name": "테니스 엘보 3분 상태 확인",
       "citation": {
         "name": "외측 상과 건병증 미국 스포츠·손 물리치료 학회 임상진료지침",
@@ -346,7 +346,7 @@
       ],
       "last_reviewed": "2026-12-22",
       "date_modified": "2026-12-22",
-      "en_slug": null,
+      "en_slug": "tkr",
       "webapp_name": "무릎 인공관절 수술 후 5문항 자가 점검",
       "citation": {
         "name": "2026년 무릎 인공관절 수술 후 물리치료 지침 개정판",
@@ -1703,6 +1703,97 @@
       "card_title": "Thumb-side wrist pain self-check",
       "card_desc": "Sharp pinch below your thumb when you lift your baby or scroll? Free 3-minute self-check, red-flag screen, and one gentle starter hold.",
       "gumroad_url": "https://gentleday.gumroad.com/l/wrist-check",
+      "gumroad_live": false
+    },
+    "rcrsp": {
+      "condition_en": "Rotator cuff related shoulder pain",
+      "alias": [
+        "Rotator cuff related shoulder pain",
+        "RCRSP",
+        "Shoulder impingement syndrome"
+      ],
+      "symptoms": [
+        "Sharp catch in the shoulder when lifting the arm",
+        "Night pain when lying on the shoulder"
+      ],
+      "webapp_name": "Rotator Cuff Shoulder Pain (RCRSP) 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-27",
+      "card_title": "Shoulder pain when lifting your arm (RCRSP)",
+      "card_desc": "Sharp catch reaching for the seatbelt or aching at night? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+      "gumroad_url": "https://bodychecknote.gumroad.com/l/rcrsp",
+      "gumroad_live": true
+    },
+    "koa": {
+      "condition_en": "Knee osteoarthritis",
+      "alias": [
+        "Knee osteoarthritis",
+        "Knee OA"
+      ],
+      "symptoms": [
+        "Stiff, sore knee going down stairs",
+        "Aching knee after sitting for a while"
+      ],
+      "webapp_name": "Knee Osteoarthritis 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-27",
+      "card_title": "Knee osteoarthritis self-check",
+      "card_desc": "Stiff, sore knee going down stairs or after sitting? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+      "gumroad_url": "https://bodychecknote.gumroad.com/l/koa",
+      "gumroad_live": true
+    },
+    "neck": {
+      "condition_en": "Nonspecific neck pain",
+      "alias": [
+        "Nonspecific neck pain",
+        "Neck pain"
+      ],
+      "symptoms": [
+        "Heavy, stiff neck after hours at a desk",
+        "Tightness between the shoulder blades"
+      ],
+      "webapp_name": "Neck Pain 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-27",
+      "card_title": "Stiff, heavy neck self-check",
+      "card_desc": "Heavy, stiff neck after hours at a desk? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+      "gumroad_url": "https://bodychecknote.gumroad.com/l/neck",
+      "gumroad_live": true
+    },
+    "tkr": {
+      "condition_en": "Total knee arthroplasty rehabilitation",
+      "alias": [
+        "Total knee replacement",
+        "Knee arthroplasty recovery"
+      ],
+      "symptoms": [
+        "Stiff knee after knee replacement surgery",
+        "Swelling and thigh weakness after surgery"
+      ],
+      "webapp_name": "Knee Replacement Recovery 5-Question Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-27",
+      "card_title": "Knee replacement recovery check",
+      "card_desc": "Stiff knee after knee replacement surgery? Free 5-question recovery check, red-flag screen, and one gentle starter move.",
+      "gumroad_url": "https://bodychecknote.gumroad.com/l/tkr",
+      "gumroad_live": true
+    },
+    "tennis-elbow": {
+      "condition_en": "Lateral epicondylalgia",
+      "alias": [
+        "Tennis elbow",
+        "Lateral epicondylitis"
+      ],
+      "symptoms": [
+        "Sharp pain on the outside of the elbow when gripping",
+        "Pain when shaking hands or lifting a cup"
+      ],
+      "webapp_name": "Tennis Elbow 5-Question Self-Check",
+      "last_reviewed": null,
+      "date_modified": "2026-12-28",
+      "card_title": "Outer elbow pain (tennis elbow) self-check",
+      "card_desc": "Sharp, stabbing pain on the outside of the elbow when you grip a cup or shake hands? Free 5-question self-check, red-flag screen, and one gentle starter move.",
+      "gumroad_url": null,
       "gumroad_live": false
     }
   },
