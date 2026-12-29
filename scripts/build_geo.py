@@ -759,6 +759,9 @@ def build_en_hub(meta: dict) -> str:
 <link rel="canonical" href="{EN_HUB["url"]}">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta name="google-adsense-account" content="ca-pub-7978295697158447">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7978295697158447" crossorigin="anonymous"></script>
 {EN_HUB_STYLE}
 {block}
 </head>
