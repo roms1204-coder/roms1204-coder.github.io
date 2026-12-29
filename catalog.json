@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T13:13:05+09:00",
+  "updated_at": "2026-12-29T20:20:38+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 36,
+  "count": 37,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1287,6 +1287,64 @@
         {
           "name": "손가락 냉온 찜질팩",
           "url": "https://link.coupang.com/a/jqekyhpV48"
+        }
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-shoulder-clicking",
+      "slug": "shoulder-clicking",
+      "title_ko": "어깨 소리·오버헤드 통증 (Shoulder Clicking · 머리 위 동작 소리·통증 자가 점검)",
+      "aliases": [
+        "어깨 소리",
+        "어깨에서 소리",
+        "어깨 뚝 소리",
+        "어깨 딸깍",
+        "어깨 딸깍 소리",
+        "어깨에서 뚝",
+        "어깨에서 딸깍",
+        "어깨 소리 원인",
+        "어깨 소리 나는 이유",
+        "머리 위로 팔을 들 때 어깨 아픔",
+        "머리 위 팔 들 때 어깨 통증",
+        "팔 들 때 어깨 통증",
+        "오버헤드 동작 어깨 통증",
+        "헤어드라이기 어깨 통증",
+        "헤어드라이기 팔 아픔",
+        "어깨 앞 통증",
+        "어깨 옆 통증",
+        "견봉하 통증",
+        "회전근개 통증",
+        "어깨 걸림",
+        "어깨 잠김",
+        "관절와순",
+        "어깨 불안정",
+        "라운드숄더",
+        "날개뼈 들림",
+        "어깨 으쓱",
+        "Shoulder Clicking",
+        "Shoulder Crepitus",
+        "Overhead Shoulder Pain",
+        "Snapping Shoulder",
+        "Rotator Cuff Related Shoulder Pain"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/shoulder-clicking/",
+      "groble_url": "https://www.groble.im/products/fKamge",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "고무 밴드(튜빙 세트)",
+          "url": "https://link.coupang.com/a/js5nR63fcO"
+        },
+        {
+          "name": "가벼운 아령 1kg 2개",
+          "url": "https://link.coupang.com/a/js5pRM8H6q"
         }
       ],
       "updated_at": "2026-12-29"
