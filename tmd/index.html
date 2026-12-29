@@ -42,6 +42,27 @@
 @media(prefers-reduced-motion:reduce){.geo-answer{transition:none}}
 </style>
 <!-- geo:end -->
+<style id="ia-style">
+/* IA: breadcrumb + 같은 부위 다른 자가체크 (build_ia.py) */
+.ia-crumbs{margin:0;line-height:1.5}
+.ia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0;padding:12px 0 2px;font-size:12.5px;color:#7D8B85;word-break:keep-all}
+.ia-crumbs li{display:inline-flex;align-items:center;gap:8px;margin:0}
+.ia-crumbs li+li::before{content:"\203A";color:#B8B2A4;font-weight:700}
+.ia-crumbs a{color:#155851;text-decoration:none;font-weight:700}
+.ia-crumbs a:hover{text-decoration:underline}
+.ia-crumbs [aria-current]{color:#4E5F58;font-weight:700}
+.ia-same{padding:4px 0 8px;word-break:keep-all}
+.ia-same h2{font-size:clamp(17px,3.6vw,20px);letter-spacing:-.03em;margin:20px 0 4px;color:#1E2B27;line-height:1.35}
+.ia-same .ia-lead{margin:0 0 10px;font-size:12.8px;color:#7D8B85}
+.ia-same-grid{display:grid;gap:8px;grid-template-columns:1fr;margin:0 0 10px}
+@media(min-width:640px){.ia-same-grid{grid-template-columns:1fr 1fr}}
+.ia-same-grid a{display:block;text-decoration:none;background:#FFFFFF;border:1px solid #E8E0D2;border-radius:13px;padding:13px 14px;transition:border-color .2s ease}
+.ia-same-grid a:hover{border-color:#8FB3A2}
+.ia-same-grid b{display:block;font-size:14px;font-weight:800;color:#155851;letter-spacing:-.02em;line-height:1.45}
+.ia-same-grid span{display:block;font-size:12.4px;color:#7D8B85;margin-top:3px;line-height:1.5}
+.ia-same-more{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:800;color:#155851;text-decoration:none}
+.ia-same-more:hover{text-decoration:underline}
+</style>
 </head>
 <body>
 <div class="page">
@@ -49,6 +70,10 @@
   <header class="site">
     <div class="brand"><strong>다정한 하루</strong><span class="dot">|</span><span>물리치료사 미캔러</span></div>
   </header>
+
+  <!-- IA:CRUMB-START -->
+  <nav class="ia-crumbs" aria-label="현재 위치" data-ia="crumbs"><ol><li><a href="/">홈</a></li><li><a href="/directory/">전체 도구</a></li><li><a href="/directory/#face">안면·눈</a></li><li aria-current="page">턱관절 장애(TMD)</li></ol></nav>
+  <!-- IA:CRUMB-END -->
 
   <nav class="crumbs" aria-label="현재 위치">
     <ol>
@@ -482,6 +507,19 @@
     </div>
     <a class="related-more" href="/directory/#face">안면·눈 자가체크 2종 전체 보기 →</a>
   </section>
+
+  <!-- IA:SAME-START -->
+  <section class="ia-same" aria-labelledby="ia-same-title" data-ia="same">
+    <h2 id="ia-same-title">같은 부위 다른 자가체크</h2>
+    <p class="ia-lead">안면·눈 자가체크 2종 중 함께 보면 좋은 도구입니다.</p>
+    <div class="ia-same-grid">
+      <a href="/forehead-lines/"><b>이마 주름·눈가 주름</b><span>이마 주름이 보이면, 먼저 눈꺼풀부터 확인해 보세요 — 이마 주름·눈가 주름 5문항 자가 점검</span></a>
+      <a href="/neck/"><b>비특이적 경부통</b><span>목·어깨 · 목이 뻐근하고 돌리기 힘들 때 · 3분 확인</span></a>
+      <a href="/cervical-radiculopathy/"><b>경추 신경근병증</b><span>목·어깨 · 고개를 젖히면 팔이 찌릿할 때 — 경추 신경근병증 5문항 자가 점검</span></a>
+    </div>
+    <a class="ia-same-more" href="/directory/#face">안면·눈 자가체크 2종 전체 보기 →</a>
+  </section>
+  <!-- IA:SAME-END -->
 
   <div class="disclaimer"><b>꼭 읽어 주세요.</b> 이 페이지는 교육·참고 정보이며 의학적 진단·치료를 대신하지 않습니다. BMJ 2023 국제 진료지침과 대규모 연구를 일상어로 정리했습니다. 입이 잘 안 벌어지거나 잠기는 느낌이 오래 이어지거나, 50세 이상 새 두통·씹을 때 턱 멎음·시력 저하·복시, 발열·심한 부종, 외상 후 개구 불능이 있으면 진료를 먼저 받으세요.</div>
 

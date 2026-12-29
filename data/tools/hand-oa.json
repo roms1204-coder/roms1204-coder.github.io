@@ -1,0 +1,697 @@
+{
+ "schema": 3,
+ "slug": "hand-oa",
+ "status": "live",
+ "lang": "ko",
+ "region": "arm",
+ "nature": "pain",
+ "order": 31,
+ "title": {
+  "short": "손 골관절염 (Hand OA)",
+  "ko": "손 골관절염 (Hand OA · 손가락 마디·엄지 뿌리 CMC-1 자가 점검)",
+  "card": "손 골관절염 5문항 자가 점검"
+ },
+ "alias": [
+  "손 골관절염",
+  "손골관절염",
+  "손 관절염",
+  "손가락 관절염",
+  "손가락 골관절염",
+  "손가락 마디 통증",
+  "손가락 마디 굵어짐",
+  "엄지 뿌리 통증",
+  "엄지뿌리 통증",
+  "엄지 뿌리 골관절염",
+  "엄지 관절염",
+  "엄지 CMC 관절염",
+  "CMC-1 관절염",
+  "무지 CMC 골관절염",
+  "Heberden 결절",
+  "Bouchard 결절",
+  "손가락 마디가 아플 때",
+  "병뚜껑 돌리기 어려움",
+  "집기 어려움",
+  "Hand Osteoarthritis",
+  "Hand OA",
+  "Thumb CMC Osteoarthritis",
+  "Rhizarthrosis"
+ ],
+ "symptoms": [
+  "손가락 마디가 굵어지고 아프거나 엄지 뿌리가 아픈지 5문항으로 확인한다",
+  "진료가 먼저인 신호 6가지와 내 유형, 오늘 해 볼 엄지 물갈퀴 스트레칭을 안내한다"
+ ],
+ "meta": {
+  "title": "손 골관절염 자가 점검 — 손가락 마디가 아프거나 엄지 뿌리가 아플 때 | 다정한 하루",
+  "description": "손가락 마디가 굵어지고 아프거나 엄지 뿌리가 아플 때, 5문항으로 내 유형과 먼저 볼 것을 확인하세요. ACR 2019·EULAR 2018·프랑스 2026 국제 진료지침을 현직 물리치료사가 일상어로 정리했습니다.",
+  "og_title": "손가락 마디가 아프거나, 엄지 뿌리가 아플 때",
+  "og_description": "엄지로 꼭 집기·병뚜껑·스마트폰 반복 사용이 엄지 뿌리와 손가락 마디에 부담을 줍니다. 5문항으로 내 유형과 먼저 볼 것을 확인하세요.",
+  "theme": "#152B47",
+  "canonical": "https://bodychecknote.com/hand-oa/",
+  "webapp_name": "손 골관절염 5문항 자가 점검",
+  "brief": "손 골관절염 5문항 자가 점검"
+ },
+ "reviewed": {
+  "lastReviewed": "2026-12-29",
+  "dateModified": "2026-12-29"
+ },
+ "citation": {
+  "name": "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+  "journal": "Arthritis Care & Research",
+  "year": "2020"
+ },
+ "hero": {
+  "eyebrow": "손 골관절염 3분 자가 점검",
+  "h1_html": "손가락 마디가 아프거나,<br /><em>엄지 뿌리가 아플 때</em>",
+  "lead_html": "엄지로 꼭 집기·병뚜껑·스마트폰 반복 사용이 엄지 뿌리와 손가락 마디에 부담을 줍니다. 5문항으로 내 유형과 먼저 볼 것을 확인해 보세요. <b>국제 진료지침 근거.</b> ACR 2019·EULAR 2018·프랑스 SFR/SOFMER 2026 국제 진료지침과 운동 14편·1,341명 메타분석, 엄지 뿌리 22편·1,962명 네트워크 분석을 현직 물리치료사가 일상어로 정리했습니다. 구체적인 횟수·시간은 표준이 아닌 예시입니다.",
+  "chips": [
+   "5문항 점검",
+   "동작 1가지",
+   "근거 보기"
+  ],
+  "cta_label": "3분 자가 점검 시작하기 ↓"
+ },
+ "bluf_html": "<strong>무엇인가요</strong> — 손가락 마디가 굵어지고 아프거나 엄지 뿌리가 아플 때, 5문항으로 내 유형과 먼저 볼 것을 확인하는 자가 점검 도구입니다.<br /><strong>무엇을 얻나요</strong> — 진료가 먼저인 신호 6가지와, 진료 평가 먼저형·엄지 뿌리·집기 부하형·손가락 마디·가동 저하형 중 내 유형, 오늘 해 볼 엄지 물갈퀴 스트레칭 한 가지를 알려 드립니다.<br /><strong>어디서 행동하나요</strong> — 아래 <b>먼저 확인할 신호</b>와 <b>5문항 자가 점검</b>을 마치고, 결과 카드에서 내 유형과 오늘의 동작을 확인하세요.",
+ "why": {
+  "figure": {},
+  "h2": "손 골관절염, 왜 손가락 마디와 엄지 뿌리 구조를 함께 봐야 하나요?",
+  "intro_html": "손가락 마디가 굵어지고 엄지 뿌리가 아픈 이유를 손 구조·관절 보호·보조기와 ACR 2019·EULAR 2018·프랑스 SFR/SOFMER 2026 국제 진료지침을 일상어로 정리했습니다.",
+  "blocks": [
+   {
+    "no": "①",
+    "heading": "손 골관절염은 어떤 병이고 왜 생기나요?",
+    "answer_html": "<p><b>손 골관절염은 손가락 마디와 엄지 뿌리 관절의 연골·뼈·인대·근육이 함께 변하는 질환입니다.</b></p><p style=\"margin-top:8px\">손 골관절염은 세계에서 가장 흔한 말초 관절염입니다. 손가락 끝마디(DIP)·가운데마디(PIP), 엄지 뿌리(CMC-1)에 잘 생기며, 굵어진 마디는 Heberden·Bouchard 결절입니다. 반복 부하와 노화·여성·유전·비만이 함께 작용해 연골이 얇아지고 골극이 생기며 활막에 염증이 생깁니다. 2050년에는 2020년보다 48.6% 늘 전망입니다.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/01-anatomy-cmc1.png\" alt=\"엄지 뿌리(CMC-1) 안장관절 단면 도해. 아래 큰마름뼈와 위 제1중수골 기저부가 말 안장처럼 맞물리고, 연한 파란색으로 얇아진 연골과 관절 가장자리의 작은 골극, 흰 섬유띠인 부리 인대와 등요골 인대, 붉은 엄지두덩근이 보인다. 곡선 파란 화살표는 집기 시 관절 면에 쌓이는 압축력을 나타낸다\" width=\"1024\" height=\"1024\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">엄지 뿌리(CMC-1) 안장관절. 연한 파란색: 얇아진 연골. 흰 섬유띠: 부리·등요골 인대. 곡선 화살표: 집기 시 압축력.</figcaption></figure>"
+   },
+   {
+    "no": "②",
+    "heading": "엄지 뿌리(CMC-1)는 왜 작은 집기에도 부담이 클까요?",
+    "answer_html": "<p><b>엄지 뿌리는 1 kg 집기에 관절 압축력 평균 12 kg, 강한 쥐기에 최대 120 kg까지 받습니다.</b></p><p style=\"margin-top:8px\">엄지 뿌리는 큰마름뼈와 제1중수골 기저부가 말 안장처럼 맞물려 엄지가 여러 방향으로 움직이고 맞섬할 수 있게 합니다. 하지만 손끝의 작은 힘이 지레처럼 증폭됩니다. 부리 인대가 이완되면 엄지 뿌리가 네모나게 튀어나오고(squaring), 엄지모음근이 짧아져 엄지를 안으로 말아 관절 압력을 키웁니다. 방사선학적 유병률은 80세 여성에서 39.0%까지 올라갑니다.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/04-thumb-orthosis.png\" alt=\"엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 엄지 보조기를 착용한 손이 유리병을 들고 있다. 보조기 경계와 스트랩이 뚜렷하고 엄지 끝과 네 손가락은 자유롭게 드러나 있다\" width=\"1024\" height=\"1024\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">엄지 뿌리(CMC-1)를 잡아 주는 맞춤형 짧은 보조기. 손가락은 자유롭습니다.</figcaption></figure>"
+   },
+   {
+    "no": "③",
+    "heading": "보조기와 도수치료는 어디까지 도움이 되나요?",
+    "answer_html": "<p><b>엄지 뿌리 관절염에는 잘 맞춘 보조기를 활동 시 또는 야간에 3개월 이상 쓰도록 권고하며, 도수치료는 운동의 보조입니다.</b></p><p style=\"margin-top:8px\">보조기는 엄지 뿌리와 첫마디의 움직임을 줄여 집기 시 관절 부하를 낮춥니다. 국제 진료지침은 엄지 뿌리 관절염에 보조기를 강하게 권고하고 3개월 이상 장기 사용을 안내합니다. 7편 분석에서 장기 통증 감소가 중등도였고, 보조기와 운동을 함께 한 경우 비용·일상활동에서 유리했습니다. 도수치료는 악력 0.87 kg의 이득이 있었지만 임상적 차이는 아니어서 운동의 보조로만 씁니다.</p><figure style=\"margin:12px 0 4px;text-align:center\"><img src=\"./assets/03-cmc-traction.png\" alt=\"장갑 낀 치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 부드럽게 엄지 뿌리 관절을 견인·활주하는 모습. 환자의 손은 손바닥이 위로 가게 편히 놓여 있고 다섯 손가락이 보이며, 엄지 끝에서 손목 쪽으로 향하는 곡선 파란 화살표가 그려져 있다\" width=\"1024\" height=\"1024\" loading=\"lazy\" style=\"width:100%;max-width:440px;height:auto;border-radius:12px;border:1px solid var(--line-soft)\" /><figcaption style=\"font-size:12.2px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55\">치료사가 한 손으로 큰마름뼈를 안정하고 다른 손으로 제1중수골을 잡아 <b>엄지 끝을 손목 쪽으로 부드럽게 늘리는(견인)</b> 모습입니다. 화살표: 엄지 끝 → 손목 쪽(견인 방향). 누르거나 비틀어 아프게 하는 동작이 아니며, 집에서 혼자 하는 운동이 아니라 치료실에서 운동·보조기를 돕는 도수치료로 제한적으로 씁니다.</figcaption></figure>"
+   },
+   {
+    "no": "④",
+    "heading": "류마티스 관절염·건선관절염·방아쇠수지와는 어떻게 다른가요?",
+    "answer_html": "<p><b>양손 관절이 대칭으로 붓고 아침에 1시간 넘게 뻣뻣하면 류마티스 관절염을, 손가락이 걸리면 방아쇠수지를 확인합니다.</b></p><p style=\"margin-top:8px\">손 골관절염은 DIP·PIP·엄지 뿌리를 침범하고 아침 경직이 짧습니다. 류마티스 관절염은 MCP·PIP·손목을 대칭으로 침범하고 아침 경직이 길며 전신 피로·염증 수치가 오릅니다. 건선관절염은 DIP 침범·손가락 전체 부종·손톱 변화가 특징입니다. 급성으로 한 관절이 붓고 뜨겁고 열이 나면 화농성 관절염일 수 있어 즉시 진료가 필요합니다.</p><div style=\"overflow-x:auto;margin:8px 0 6px\"><table style=\"width:100%;border-collapse:collapse;font-size:12.4px;line-height:1.5;table-layout:fixed;word-break:keep-all\"><caption style=\"caption-side:top;text-align:left;font-size:12px;color:var(--ink-2);padding:0 0 5px\">손 골관절염과 헷갈리는 다른 원인 비교</caption><thead><tr><th style=\"width:22%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47\">구분</th><th style=\"width:34%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47\">손 골관절염</th><th style=\"width:44%;padding:7px 6px;text-align:left;vertical-align:top;background:#152B47;color:#fff;font-weight:700;border:1px solid #152B47\">헷갈리는 다른 원인</th></tr></thead><tbody><tr><th style=\"padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)\">아픈 부위</th><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">DIP·PIP, 엄지 뿌리</td><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">MCP·PIP·손목 대칭(류마티스) · DIP·손톱 변화(건선) · A1 걸림(방아쇠수지)</td></tr><tr><th style=\"padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)\">아침 경직</th><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">짧다(대개 30분 이내)</td><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">1시간 이상(류마티스) · 없음(방아쇠수지)</td></tr><tr><th style=\"padding:7px 6px;text-align:left;vertical-align:top;background:#F3EBDD;color:#152B47;font-weight:700;border:1px solid var(--line-soft)\">특징 소견</th><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">마디 굵어짐(Heberden·Bouchard 결절), 엄지 뿌리 squaring</td><td style=\"padding:7px 6px;vertical-align:top;border:1px solid var(--line-soft)\">손가락 전체 부종·손톱 함몰 · 급성 열감·발적</td></tr></tbody></table></div><p>엄지 쪽 손목이 아프면 <a href=\"https://bodychecknote.com/wrist-check/\">드퀘르벵 건초염</a>, 손가락이 걸리면 <a href=\"https://bodychecknote.com/trigger-finger/\">방아쇠수지</a>, 밤에 저리면 <a href=\"https://bodychecknote.com/cts/\">손목터널증후군</a> 자가 점검을 보세요.</p>"
+   }
+  ]
+ },
+ "alert": {
+  "title": "지금은 자가 관리보다 진료가 먼저입니다",
+  "intro_html": "하나라도 해당하면 자가 관리를 멈추고 해당 진료과에 바로 연락하세요. 손 골관절염 자가 관리만으로 버티지 말고 류마티스내과·정형외과·수부외과·신경과에서 확인하세요.",
+  "items": [
+   "<b>급성 열감·발적·발열</b> — 화농성 관절염 등 응급일 수 있습니다. 즉시 진료를 받으세요.",
+   "<b>외상 후 변형·운동 불능</b> — 골절·탈구일 수 있습니다. 응급 영상 검사가 필요합니다.",
+   "<b>야간통·체중감소·덩이·설명 없는 변형</b> — 류마티스내과·정형외과 진료를 받으세요.",
+   "<b>양손 대칭 부종·긴 아침 경직</b> — 류마티스내과에서 류마티스 관절염·건선관절염을 확인하세요.",
+   "<b>손가락 저림·힘 빠짐</b> — 신경과·정형외과에서 손목터널증후군·신경 압박을 확인하세요.",
+   "<b>꾸준한 관리에도 악화</b> — 류마티스내과·수부외과 진료를 받으세요."
+  ],
+  "urgent_html": "급성으로 한 관절이 심하게 붓고 뜨겁고 빨개지며 열이 나거나 외상 후 변형·운동 불능이 있으면 즉시 진료를 받으세요.",
+  "outro_html": "해당 항목을 해제하면 자가 점검을 다시 진행할 수 있습니다."
+ },
+ "flags_sub_html": "하나라도 해당하면 자가 관리보다 진료가 먼저입니다. 해당 항목이 없으면 그대로 5문항으로 넘어가세요.",
+ "flags": [
+  {
+   "id": 1,
+   "text": "급성으로 한 관절이 심하게 붓고 뜨겁고 빨개지며 열이 난다",
+   "note": "화농성 관절염 등 — 즉시 진료를 받으세요"
+  },
+  {
+   "id": 2,
+   "text": "외상 후 손가락이 휘거나 움직이지 못한다",
+   "note": "골절·탈구 — 응급 영상 검사가 필요합니다"
+  },
+  {
+   "id": 3,
+   "text": "밤에 자다 깰 정도의 통증·체중감소·덩이·설명 없는 변형",
+   "note": "종양·감염·염증성 질환 — 류마티스내과·정형외과 진료"
+  },
+  {
+   "id": 4,
+   "text": "양손 여러 관절이 대칭으로 붓고 아침에 1시간 이상 뻣뻣하다",
+   "note": "류마티스 관절염·건선관절염 — 류마티스내과 진료"
+  },
+  {
+   "id": 5,
+   "text": "손가락이 저리고 밤에 더 심하거나 힘이 빠진다",
+   "note": "손목터널증후군·신경 압박 — 신경과·정형외과 진료"
+  },
+  {
+   "id": 6,
+   "text": "꾸준히 관리해도 좋아지지 않거나 계속 나빠진다",
+   "note": "류마티스내과·수부외과 진료를 받으세요"
+  }
+ ],
+ "quiz": {
+  "intro_html": "지금과 가장 가까운 답을 골라 주세요.",
+  "questions": [
+   {
+    "id": "q1",
+    "no": 1,
+    "title": "아침에 손이 붓거나 뻣뻣한가요?",
+    "options": [
+     {
+      "v": "a",
+      "label": "양손 여러 관절이 대칭으로 붓고 아침에 1시간 넘게 뻣뻣하다"
+     },
+     {
+      "v": "b",
+      "label": "아침에 30분 넘게 뻣뻣하거나 손가락이 붓는다"
+     },
+     {
+      "v": "c",
+      "label": "아침에 거의 뻣뻣하지 않고 붓지도 않는다"
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "no": 2,
+    "title": "통증이 주로 어디에 있나요?",
+    "options": [
+     {
+      "v": "a",
+      "label": "엄지 뿌리(손목 쪽 엄지 밑)가 아프고 집기·병뚜껑 돌리기가 어렵다"
+     },
+     {
+      "v": "b",
+      "label": "손가락 끝마디·가운데마디가 굵고 아프며 주먹 쥐기가 뻣뻣하다"
+     },
+     {
+      "v": "c",
+      "label": "통증이 여러 곳으로 번지고 어디가 주된 곳인지 애매하다"
+     }
+    ]
+   },
+   {
+    "id": "q3",
+    "no": 3,
+    "title": "엄지로 꼭 집는 습관이 있나요?",
+    "options": [
+     {
+      "v": "a",
+      "label": "엄지와 검지 끝으로 꼭 집거나(병뚜껑·봉지) 스마트폰·뜨개질·키보드를 오래 쓴다"
+     },
+     {
+      "v": "b",
+      "label": "손가락을 자주 꺾거나 무거운 것을 한 손으로 든다"
+     },
+     {
+      "v": "c",
+      "label": "해당 없음"
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "no": 4,
+    "title": "어떤 일을 한 뒤 더 아픈가요?",
+    "options": [
+     {
+      "v": "a",
+      "label": "집기·비틀기·스마트폰 사용 후 엄지 뿌리가 아프다"
+     },
+     {
+      "v": "b",
+      "label": "주먹을 쥐거나 손가락을 굽힐 때 마디가 아프다"
+     },
+     {
+      "v": "c",
+      "label": "해당 없음"
+     }
+    ]
+   },
+   {
+    "id": "q5",
+    "no": 5,
+    "title": "손가락을 누르거나 굽힐 때 어떤가요?",
+    "options": [
+     {
+      "v": "a",
+      "label": "손가락 끝·가운데 마디를 누르거나 굽힐 때 아프고 굵어졌다"
+     },
+     {
+      "v": "b",
+      "label": "엄지 뿌리(손목 쪽 엄지 밑)를 누르거나 벌릴 때 아프다"
+     },
+     {
+      "v": "c",
+      "label": "해당 없음"
+     }
+    ]
+   }
+  ],
+  "fields": [
+   "stiff",
+   "site",
+   "habit",
+   "activity",
+   "press"
+  ],
+  "answer_scores": {
+   "q1": {
+    "a": 2,
+    "b": 1,
+    "c": 0
+   },
+   "q2": {
+    "a": 0,
+    "b": 1,
+    "c": 2
+   },
+   "q3": {
+    "a": 0,
+    "b": 1,
+    "c": 2
+   },
+   "q4": {
+    "a": 0,
+    "b": 1,
+    "c": 2
+   },
+   "q5": {
+    "a": 0,
+    "b": 1,
+    "c": 2
+   }
+  },
+  "type_rule": [
+   {
+    "type": "A",
+    "when": "(a.q1==='a'?2:(a.q1==='b'?1:0))+(a.q2==='c'?2:0)>=2"
+   },
+   {
+    "type": "C",
+    "when": "((a.q2==='b'?2:0)+(a.q4==='b'?2:0)+(a.q5==='a'?2:0)) > ((a.q2==='a'?2:0)+(a.q3==='a'?2:(a.q3==='b'?1:0))+(a.q4==='a'?2:0)+(a.q5==='b'?1:0))"
+   },
+   {
+    "type": "B",
+    "when": "true"
+   }
+  ],
+  "results": {
+   "A": {
+    "badge": "A",
+    "color": "#A23F2E",
+    "name": "진료 평가 먼저형",
+    "desc": "양손 대칭 부종·긴 아침 경직처럼 염증성 관절염을 확인해야 하는 유형 — 자가 관리보다 진료 평가가 먼저입니다",
+    "lines": [
+     "<b>지금은 자가 관리보다 진료 평가가 먼저</b>입니다. 류마티스내과에서 관절 상태와 염증 검사를 확인하세요.",
+     "확인할 것: 양손 대칭 부종, 아침에 1시간 넘는 뻣뻣함, 손가락 전체 부종·손톱 변화.",
+     "급성으로 붓고 뜨겁고 열이 나거나, 외상 후 변형·운동 불능, 밤에 자다 깰 통증·체중감소가 있으면 즉시 진료를 받으세요.",
+     "진료 전까지는 강한 집기·반복 엄지 사용을 줄이고, 손을 따뜻하게 유지하세요."
+    ],
+    "warn": "양손 여러 관절이 대칭으로 붓거나 아침 경직이 길게 이어지면 빠르게 진료를 받으세요."
+   },
+   "B": {
+    "badge": "B",
+    "color": "#152B47",
+    "name": "엄지 뿌리·집기 부하형",
+    "desc": "엄지 뿌리(CMC-1) 통증과 집기 부하가 중심인 유형 — 관절 보호·맞춤 보조기·엄지 안정화가 중심입니다",
+    "lines": [
+     "오늘의 중심은 <b>엄지 뿌리(CMC-1)에 몰리는 집기 부하를 나누는 것</b>입니다. 아래 4번 엄지 물갈퀴 스트레칭부터 시작하세요.",
+     "병뚜껑은 오프너로, 무거운 것은 양손으로, 좁고 강한 끝집기를 줄이세요.",
+     "엄지 뿌리 관절염은 잘 맞춘 보조기를 통증 있는 활동 시 또는 야간에 3개월 이상 착용하는 것이 권고됩니다.",
+     "정확한 횟수·시간과 주차별 진행표, 기록표는 홈케어 안내서(PDF)에 있습니다."
+    ],
+    "warn": "급성으로 붓고 뜨겁고 열이 나거나 손가락이 저리면 습관 관리만으로 버티지 말고 진료를 받으세요.",
+    "cta_line": "엄지 뿌리·집기 부하형 — 주차별 진행표와 단계별 루틴의 횟수·시간이 담긴 14쪽 안내서 · 3,000원",
+    "result_cta": {
+     "lead": "B형에 맞는 다음 순서가 담긴 14쪽 안내서",
+     "sub": "엄지 뿌리 구조 도해 · 12주 주차별 진행표 · 1·2단계 루틴 · 경과 기록표",
+     "btn": "14쪽 홈케어 안내서 보기 — 3,000원 →"
+    }
+   },
+   "C": {
+    "badge": "C",
+    "color": "#155851",
+    "name": "손가락 마디·가동 저하형",
+    "desc": "손가락 마디가 굵고 뻣뻣하며 주먹 쥐기가 불편한 유형 — 가동범위·온열·관절 보호가 중심입니다",
+    "lines": [
+     "오늘의 중심은 <b>손가락 마디의 뻣뻣함을 풀고 부하를 나누는 것</b>입니다. 아래 4번 엄지 물갈퀴 스트레칭부터 시작하세요.",
+     "손가락을 천천히 폈다 굽히며 통증 없는 범위에서 부드럽게 움직이고, 따뜻한 물로 손을 데웁니다.",
+     "주먹을 꽉 쥐거나 무거운 것을 한 손으로 드는 일을 줄이고, 굵은 손잡이 도구를 쓰세요.",
+     "정확한 횟수·시간과 주차별 진행표, 기록표는 홈케어 안내서(PDF)에 있습니다."
+    ],
+    "warn": "급성 열감·발적·발열, 외상 후 변형, 밤에 자다 깰 통증이 생기면 진료를 받으세요.",
+    "cta_line": "손가락 마디·가동 저하형 — 주차별 진행표와 단계별 루틴의 횟수·시간이 담긴 14쪽 안내서 · 3,000원",
+    "result_cta": {
+     "lead": "C형에 맞는 다음 순서가 담긴 14쪽 안내서",
+     "sub": "손 골관절염 감별표 · 12주 주차별 진행표 · 1·2단계 루틴 · 경과 기록표",
+     "btn": "14쪽 홈케어 안내서 보기 — 3,000원 →"
+    }
+   }
+  },
+  "labels": {
+   "loc": [
+    "없음",
+    "30분 넘음",
+    "1시간 넘음·대칭 부종"
+   ],
+   "when": [
+    "엄지 뿌리",
+    "손가락 마디",
+    "여러 곳·애매"
+   ],
+   "dur": [
+    "끝집기·반복 사용",
+    "꺾기·한 손 들기",
+    "없음"
+   ],
+   "other": {
+    "a": "집기·비틀기",
+    "b": "주먹·굽히기",
+    "c": "없음"
+   },
+   "sign": {
+    "a": "눌렀을 때 손가락 마디",
+    "b": "눌렀을 때 엄지 뿌리",
+    "c": "눌렀을 때 해당 없음"
+   },
+   "other_field": "악화 활동",
+   "prefix": {
+    "loc": "아침 뻣뻣함 ",
+    "when": "통증 부위 ",
+    "dur": "집기 습관 "
+   }
+  },
+  "notes": {
+   "A": "<b>판매·제휴 안내는 이 유형에서 보여 드리지 않습니다.</b> 관절 상태와 염증 여부를 확인하는 것이 먼저입니다.",
+   "stiffB": "<b>아침에 30분 넘게 뻣뻣하다면</b> 양손 대칭 부종·손가락 전체 부종이 있는지 확인하고, 이어지면 류마티스내과에 문의하세요.",
+   "siteA": "<b>엄지 뿌리가 아프면</b> 끝집기를 줄이고, 보조기를 활동 시 또는 야간에 3개월 이상 착용해 보세요.",
+   "siteB": "<b>손가락 마디가 굵고 아프면</b> 통증 없는 범위에서 손가락을 천천히 부드럽게 움직이고, 따뜻한 물로 손을 데워 시작하세요.",
+   "habit": "<b>엄지 끝집기·반복 사용은</b> 하루 중 몇 번인지 세어 보면 알아차리기 쉬워집니다.",
+   "activityA": "<b>엄지로 집거나 비틀기 전에</b> 양손·오프너·큰 손잡이로 바꿔 보세요.",
+   "press": "<b>엄지 뿌리를 세게 누르거나 비틀지 마세요.</b> 통증이 이어지면 진료를 받으세요."
+  },
+  "note_rules": [
+   {
+    "when": "a.q1==='b'",
+    "key": "stiffB"
+   },
+   {
+    "when": "a.q2==='a'",
+    "key": "siteA"
+   },
+   {
+    "when": "a.q2==='b'",
+    "key": "siteB"
+   },
+   {
+    "when": "a.q3!=='c'",
+    "key": "habit"
+   },
+   {
+    "when": "a.q4==='a'",
+    "key": "activityA"
+   },
+   {
+    "when": "a.q5==='b'||a.q2==='a'",
+    "key": "press"
+   }
+  ],
+  "func_note": {
+   "B": "<b>오늘의 엄지 물갈퀴 스트레칭을 먼저 해 보고</b> 아래 4번 맛보기에서 방향과 주의점을 확인하세요. 정확한 횟수·시간과 주차별 진행표는 홈케어 안내서에 있습니다.",
+   "C": "<b>오늘의 엄지 물갈퀴 스트레칭을 먼저 해 보고</b> 아래 4번 맛보기에서 방향과 주의점을 확인하세요. 정확한 횟수·시간과 주차별 진행표는 홈케어 안내서에 있습니다."
+  },
+  "sub": {
+   "A": "지금은 자가 관리보다 진료 평가가 먼저인 구간입니다",
+   "B": "지금은 엄지 뿌리의 집기 부하와 관절 보호를 챙기는 것이 중심인 구간입니다",
+   "C": "지금은 손가락 마디의 가동범위와 뻣뻣함을 풀어 주는 것이 중심인 구간입니다",
+   "default": "지금은 엄지 뿌리의 집기 부하와 관절 보호를 챙기는 것이 중심인 구간입니다"
+  }
+ },
+ "one_move": {
+  "h2": "오늘 해 볼 것 — 엄지 물갈퀴 스트레칭",
+  "sub_html": "반대 손으로 엄지 끝을 잡아 벌리는 동작.",
+  "figure": {
+   "src": "./assets/02-thumb-web-stretch.png",
+   "alt": "한 손을 손바닥이 보이게 펴 들고, 반대 손으로 엄지 끝을 가볍게 잡아 엄지를 손바닥에서 떼어 바깥으로 벌려 늘리는 모습. 다섯 손가락이 구분되고 엄지와 검지 사이 물갈퀴가 드러나 있으며, 엄지 끝에서 몸 쪽으로 향하는 곡선 파란 화살표가 그려져 있다",
+   "w": 1024,
+   "h": 1024,
+   "caption_html": "반대 손으로 엄지 끝을 잡고 엄지를 벌립니다. 화살표: 엄지 끝 → 몸 쪽(벌리는 방향)."
+  },
+  "steps_html": [
+   "한 손을 손바닥이 보이게 폅니다.",
+   "반대 손으로 엄지 끝을 가볍게 잡습니다.",
+   "엄지를 손바닥에서 떼어 편안한 끝까지 벌립니다.",
+   "당김만 느끼는 지점에서 잠시 머문 뒤 천천히 놓습니다."
+  ],
+  "caution_html": "엄지 물갈퀴가 좁아지고 엄지모음근이 짧아지면 엄지가 안으로 말려 엄지 뿌리 압력이 커집니다. <b>당기지 않고 편안하게 벌리는 것</b>이 핵심입니다. 통증이 있거나 붓고 뜨거우면 하지 말고 진료를 받으세요. 통증을 참고 세게 당기거나 엄지 뿌리를 비틀지 않습니다.",
+  "locked_html": "<b>정확한 횟수·시간</b>과 <b>주차별 진행표</b>·기록표는 홈케어 안내서(PDF)에 있습니다."
+ },
+ "sales": {
+  "groble_url": "https://www.groble.im/products/W9bwvT",
+  "price": 3000,
+  "price_label": "3,000원",
+  "pages": 14,
+  "visible": true,
+  "kicker": "홈케어 안내서 · PDF · A4 14쪽",
+  "title": "손 골관절염 12주 홈케어 안내서",
+  "desc_html": "손가락 마디가 굵어지고 아프거나 엄지 뿌리(손목 쪽 엄지 밑)가 아플 때, 손가락 마디·엄지 뿌리에 부담을 주는 습관부터 정리하는 12주 자가 관리 안내서입니다. 손 골관절염이 생기는 3가지 길, 감별표, 중재별 근거 정리, 12주 주차별 진행표, 1·2단계 루틴의 횟수·시간과 주의점, 출력용 경과 기록표를 A4 14쪽에 담았습니다.",
+  "cta_label": "14쪽 홈케어 안내서 보기 — 3,000원 →",
+  "preview_label": "총 14쪽 · 바로 소장 PDF",
+  "toc": [
+   {
+    "pg": "p.01–03",
+    "text": "표지·사용법·목차 · 먼저 확인 — 엄지 뿌리 구조와 진료가 먼저인 신호"
+   },
+   {
+    "pg": "p.04–06",
+    "text": "생기는 3가지 길 · 감별표 · 중재별 근거"
+   },
+   {
+    "pg": "p.07–11",
+    "text": "1일 차 관절 보호 · 12주 주차별 진행표 ①·② · 1·2단계 루틴"
+   },
+   {
+    "pg": "p.12–14",
+    "text": "통증 허용 기준·진료 의뢰 기준 · 출력용 경과 기록표 · 흔한 실수·Q&A"
+   }
+  ],
+  "includes": [
+   "생기는 3가지 길 요약표",
+   "12주 주차별 진행표 ①·②(횟수·시간·통증 기준)",
+   "1·2단계 루틴 그림과 주의점",
+   "출력용 경과 기록표 · 진료 의뢰 기준"
+  ],
+  "preview": {
+   "thumbs": [
+    {
+     "src": "../assets/preview/hand-oa/hand-oa-p02-blur.png",
+     "alt": "홈케어 안내서 사용법·목차 쪽 미리보기(흐림)",
+     "cap": "목차와 구성",
+     "pv": "p.02 · 미리보기"
+    },
+    {
+     "src": "../assets/preview/hand-oa/hand-oa-p07-blur.png",
+     "alt": "홈케어 안내서 생활 습관 체크표 쪽 미리보기(흐림)",
+     "cap": "생활 습관 체크표",
+     "pv": "p.07 · 미리보기"
+    },
+    {
+     "src": "../assets/preview/hand-oa/hand-oa-p13-blur.png",
+     "alt": "홈케어 안내서 출력용 12주 경과 기록표 쪽 미리보기(흐림)",
+     "cap": "출력용 기록표",
+     "pv": "p.13 · 미리보기"
+    }
+   ]
+  },
+  "sticky": {
+   "title": "손 골관절염 홈케어 안내서 PDF · 3,000원",
+   "kicker_tpl": "{badge}형 · {name}",
+   "btn": "PDF 보기"
+  },
+  "faq_extra": [],
+  "price_anchor_line": "도수치료(비급여 중간금액 약 10만 원)의 1/30 수준",
+  "price_anchor_note": "※ 진료가 필요하면 전문의 진료가 먼저이며, 이 안내서는 집에서 참고하는 자료입니다.",
+  "preview_cta_label": "같은 안내서 3,000원으로 보기 →",
+  "result_cta_note": "결제 후 그로블에서 PDF 즉시 다운로드 · 진료를 대신하지 않는 참고용 안내서"
+ },
+ "bundle": {
+  "visible": false
+ },
+ "coupang": [
+  {
+   "id": "thumb-splint",
+   "name": "엄지 스파이카 부목·보호대",
+   "tag": "엄지 뿌리·손목 보호 보조",
+   "desc": "엄지와 손목을 중립 자세로 받쳐 주는 보호대입니다. 엄지 뿌리·손목에 몰리는 부하를 줄이는 보조 용품이며 통증을 없애 주는 제품이 아닙니다. 제품 설명서와 의료진 안내를 따르세요.",
+   "why_html": "엄지로 집거나 비틀 때 엄지 뿌리와 손목에 부하가 몰리므로, 활동 중 움직임을 줄여 주는 보호대를 보조로 쓸 수 있습니다. 효과를 약속하는 제품이 아니며 꼭 필요한 것은 아닙니다.",
+   "url": "https://link.coupang.com/a/joABmzl0tE",
+   "visible": true,
+   "btn": "쿠팡에서 가격·사이즈 보기 →"
+  },
+  {
+   "id": "finger-heatpack",
+   "name": "손가락 냉온 찜질팩",
+   "tag": "손가락 온열·냉찜질 보조",
+   "desc": "손가락 마디를 따뜻하게 또는 차갑게 데워 주는 찜질팩입니다. 피부가 뜨겁지 않은 온도로 쓰고 화상·냉동 화상에 주의하세요.",
+   "why_html": "온열은 뻣뻣함을 낮추는 보조 방법이고, 급성으로 붓고 뜨거울 때는 냉찜질을 씁니다. 치료 효과를 약속하는 제품이 아니며 꼭 필요한 것은 아닙니다.",
+   "url": "https://link.coupang.com/a/jqekyhpV48",
+   "visible": true,
+   "btn": "쿠팡에서 가격 보기 →"
+  }
+ ],
+ "ad_note": "구매 링크가 포함된 제휴 광고입니다. 구매 시 일정 수수료가 발생할 수 있으며, 가격과 조건은 판매처에서 확인해 주세요.",
+ "disclaimer_html": "<b>꼭 읽어 주세요.</b> 이 페이지는 교육·참고 정보이며 의학적 진단·치료를 대신하지 않습니다. ACR 2019·EULAR 2018·프랑스 SFR/SOFMER 2026 국제 진료지침과 대규모 연구를 일상어로 정리했습니다. 급성 열감·발적·발열, 외상 후 변형·운동 불능, 밤에 자다 깰 통증·체중감소·덩이, 양손 대칭 부종·긴 아침 경직, 손가락 저림·힘 빠짐이 있으면 진료를 먼저 받으세요.",
+ "footer_line2": "최종 검수 2026-12-29 · 현직 물리치료사(대한민국 면허 보유) · 이 페이지는 참고용 정보이며, 개인 상태에 대한 판단은 의료진에게 확인하세요.",
+ "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "evidence": {
+  "sub_html": "어려운 말은 일상어로 풀었습니다. 논문 제목과 학술지·연도를 여기에 모아 두었으니 필요할 때 확인하세요.",
+  "items": [
+   {
+    "kind": "미국 국제 진료지침 · GRADE",
+    "title": "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+    "body_html": "<b>Arthritis Care & Research, 2020</b> — 손·고관절·무릎 골관절염에 대해 운동, 자기효능감·자기관리 프로그램, 엄지 뿌리 관절염의 손 보조기, 먹는 소염진통제에 강한 권고를 내렸습니다. 국소 소염진통제·관절 안 스테로이드 주사·콘드로이틴 설페이트는 조건부 찬성, 글루코사민·비스포스포네이트에는 강한 반대입니다."
+   },
+   {
+    "kind": "유럽 국제 진료지침",
+    "title": "2018 update of the EULAR recommendations for the management of hand osteoarthritis",
+    "body_html": "<b>Annals of the Rheumatic Diseases, 2019</b> — 교육·작업공학·활동 속도 조절·보조기기, 손 운동, 엄지 뿌리 보조기(3개월 이상 장기), 국소 소염진통제를 1차로 두었습니다. 관절 안 스테로이드는 일반적으로 쓰지 않되 통증 있는 손가락 마디에는 고려하고, 항류마티스 약은 권하지 않습니다."
+   },
+   {
+    "kind": "프랑스 국제 진료지침",
+    "title": "French Societies of Rheumatology and of Physical and Rehabilitation Medicine recommendations for the management of people living with hand osteoarthritis",
+    "body_html": "<b>Joint Bone Spine, 2026</b> — 운동·작업공학 조언·보조기기·보조기·온열을 권고하고, 레이저·전기치료·침·테이핑은 권하지 않습니다. 국소·먹는 소염진통제, 아세트아미노펜, 콘드로이틴, 염증성 통증성 지간관절의 관절 안 스테로이드를 선택적으로 다룹니다."
+   },
+   {
+    "kind": "체계적 문헌고찰 · 신규 무작위 비교 연구 65편",
+    "title": "Efficacy and safety of non-pharmacological, pharmacological and surgical treatments for hand osteoarthritis in 2024: a systematic review",
+    "body_html": "<b>RMD Open, 2025</b> — 손 운동은 장기 통증이 소폭, 엄지 보조기는 중등도로 줄었고, 보조기기는 장기 기능을 중등도 확실성으로 개선했습니다. 국소 소염진통제는 기능 개선에 아주 작은 효과가 높은 확실성으로 확인됐고, 대부분 중재의 확실성은 낮음~매우 낮음이었습니다."
+   },
+   {
+    "kind": "운동 체계적 문헌고찰·메타분석 · 14편·1,341명",
+    "title": "The Effectiveness of Exercise-Based Rehabilitation in People With Hand Osteoarthritis: A Systematic Review With Meta-analysis",
+    "body_html": "<b>Journal of Orthopaedic & Sports Physical Therapy, 2024</b> — 운동은 단기 통증·기능·악력·뻣뻣함을 개선했지만, 장기 추적에서는 추가 효과가 없었습니다. 즉시 효과는 분명하나 유지 루틴이 필요합니다."
+   },
+   {
+    "kind": "엄지 뿌리 네트워크 메타분석 · 22편·1,962명",
+    "title": "What Are the Most Clinically Effective Nonoperative Interventions for Thumb Carpometacarpal Osteoarthritis? An Up-to-date Systematic Review and Network Meta-analysis",
+    "body_html": "<b>Clinical Orthopaedics and Related Research, 2025</b> — 단기 통증에는 다중모달과 손 운동이, 중기 통증·기능에는 단단한 CMC-MCP 보조기가 유리했습니다. 손 운동은 단기 악력을 21파운드 늘렸습니다."
+   },
+   {
+    "kind": "Cochrane 리뷰 · 7편",
+    "title": "Exercise for hand osteoarthritis",
+    "body_html": "<b>Cochrane Database of Systematic Reviews, 2017</b> — 운동은 통증·뻣뻣함을 소폭 개선했고, 절대 개선은 통증 0.5점·뻣뻣함 0.7점, 필요 치료 인원 9명이었습니다. 6·12개월 추적에서는 효과가 지속되지 않았습니다."
+   },
+   {
+    "kind": "오타와 패널 지침 · 10편",
+    "title": "The Ottawa Panel guidelines on programmes involving therapeutic exercise for the management of hand osteoarthritis",
+    "body_html": "<b>Clinical Rehabilitation, 2018</b> — 가동범위·등장성·등척성·기능 운동을 조합한 프로그램이 통증·뻣뻣함·기능·악력·집기력에 긍정적이었습니다."
+   },
+   {
+    "kind": "다기관 무작위 비교 · 166명",
+    "title": "Effectiveness of exercise therapy in patients with thumb carpometacarpal osteoarthritis: A multicenter, randomized controlled trial",
+    "body_html": "<b>Osteoarthritis and Cartilage, 2026</b> — 보조기와 운동을 함께 한 경우 보조기 단독과 달리 통증을 더 줄이지는 못했지만, 수술 전환 4.9% 대 9.4%, 사회적 비용 37% 절감, 일상활동·작업능력·만족도에서 유리했습니다."
+   },
+   {
+    "kind": "2023 EULAR 분류기준",
+    "title": "2023 EULAR classification criteria for hand osteoarthritis",
+    "body_html": "<b>Annals of the Rheumatic Diseases, 2024</b> — 연구용 분류기준으로, 전체 손 골관절염 9/15점, 손가락 마디·엄지 뿌리 8/15점 이상이면 분류합니다. 민감도 0.57~0.78, 특이도 0.60~0.78이었습니다."
+   },
+   {
+    "kind": "진단 권고",
+    "title": "EULAR evidence-based recommendations for the diagnosis of hand osteoarthritis: report of a task force of ESCISIT",
+    "body_html": "<b>Annals of the Rheumatic Diseases, 2009</b> — 병력·촉진·가동범위·방사선을 조합해 확인합니다. Heberden 결절만으로는 20%였지만, 40세 초과·가족력·방사선 관절 간격 협소가 함께 있으면 88%였습니다."
+   },
+   {
+    "kind": "엄지 CMC grind 검사",
+    "title": "Diagnostic value of clinical grind test for carpometacarpal osteoarthritis of the thumb",
+    "body_html": "<b>Journal of Hand Therapy, 2010</b> — 54명·70엄지에서 민감도 42~53%, 특이도 80~93%였습니다. 양성이면 확인에 유용하지만 음성으로 배제할 수는 없었습니다."
+   },
+   {
+    "kind": "엄지 CMC pressure-shear 검사",
+    "title": "The diagnostic clinical value of thumb metacarpal grind, pressure-shear, flexion, and extension tests for carpometacarpal osteoarthritis",
+    "body_html": "<b>Journal of Hand Therapy, 2019</b> — 104명·127엄지에서 pressure-shear 검사의 민감도 99%, 특이도 95%로 가장 우수했습니다. grind 검사는 64%와 100%, 굴곡·신전 검사는 민감도가 낮았습니다."
+   },
+   {
+    "kind": "미국 손치료사 협회 합의",
+    "title": "Assessment and treatment of nonsurgical thumb carpometacarpal joint osteoarthritis: A modified Delphi-based consensus paper of the American Society of Hand Therapists",
+    "body_html": "<b>Journal of Hand Therapy, 2023</b> — 안정된 ‘C’ 자세, 긴장된 내전근 이완, 안정화근 강화를 비수술 치료의 핵심으로 제시했습니다."
+   },
+   {
+    "kind": "세계 질병부담 연구(GBD 2021)",
+    "title": "Global, regional, and national burden of osteoarthritis, 1990-2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021",
+    "body_html": "<b>The Lancet Rheumatology, 2023</b> — 2020년 전 세계 골관절염 유병은 5억 9,500만 명(7.6%)이었고, 손 골관절염은 2050년 2억 7,900만 명으로 48.6% 늘 것으로 전망했습니다."
+   },
+   {
+    "kind": "엄지 뿌리 유병률 메타분석 · 16편",
+    "title": "The prevalence of radiographic thumb base osteoarthritis: a meta-analysis",
+    "body_html": "<b>Osteoarthritis and Cartilage, 2021</b> — 50세 남 5.8%·여 7.3%, 80세 남 33.1%·여 39.0%였고, 나이 1세당 위험은 1.06배, 여성은 1.30배였습니다."
+   },
+   {
+    "kind": "생체역학 연구",
+    "title": "Biomechanical analysis of static forces in the thumb during hand function",
+    "body_html": "<b>Journal of Bone and Joint Surgery (American), 1977</b> — 1 kg 단순 집기 시 관절 압축력은 평균 IP 3 kg, MCP 5.4 kg, CMC-1 12.0 kg이었고, 강한 쥐기 시 CMC-1은 최대 120 kg까지 생겼습니다."
+   },
+   {
+    "kind": "보조기 네트워크 메타분석 · 11편·619명",
+    "title": "Comparative Effectiveness of Orthoses for Thumb Osteoarthritis: A Systematic Review and Network Meta-analysis",
+    "body_html": "<b>Archives of Physical Medicine and Rehabilitation, 2021</b> — 모든 보조기가 위약보다 통증을 줄였고, 통증에는 긴 열가소성 CMC-MCP 보조기, 기능에는 짧은 CMC 보조기가 가장 높은 순위였습니다."
+   },
+   {
+    "kind": "도수치료 메타분석 · 5편",
+    "title": "Effectiveness of manual therapy in patients with thumb carpometacarpal osteoarthritis: a systematic review and meta-analysis",
+    "body_html": "<b>Physiotherapy Theory and Practice, 2022</b> — 악력 0.87 kg, 압통역치 0.64 kg/cm²의 통계적 이득이 있었지만 임상적으로 중요한 차이는 아니었습니다."
+   },
+   {
+    "kind": "비수술 중재 체계적 고찰 · 17편·무작위 34편",
+    "title": "Efficacy of Nonsurgical Interventions for Trapeziometacarpal (Thumb Base) Osteoarthritis: A Systematic Review",
+    "body_html": "<b>Arthritis Care & Research, 2020</b> — 맞춤 열가소성 엄지 보조기, 손 운동과 신경 가동이 유리했고, 관절 안 스테로이드 주사는 생리식염수와 차이가 없었습니다."
+   }
+  ],
+  "note_html": "이 주제에는 ACR 2019·EULAR 2018·프랑스 2026 국제 진료지침이 있어, 같은 시기에 나온 체계적 문헌고찰·메타분석과 함께 정리했습니다. 효과 크기와 함께 <b>근거의 수준(높음 · 보통 · 낮음 · 매우 낮음)</b>을 같이 보아야 하며, 이 페이지는 그 결론을 일상어로 옮긴 것입니다. 개별 상황에 대한 판단은 의료진의 몫입니다."
+ },
+ "related": {
+  "lead_html": "팔꿈치·손목·손 자가체크 6종 중 함께 보면 좋은 도구입니다.",
+  "same": [
+   {
+    "href": "/wrist-check/",
+    "title": "드퀘르벵 건초염",
+    "desc": "아기 안을 때·마우스 잡을 때 엄지 쪽 손목이 찌릿하다면 — 엄지 쪽 손목 통증 3분 자가체크"
+   },
+   {
+    "href": "/trigger-finger/",
+    "title": "방아쇠수지",
+    "desc": "아침에 손가락이 굽은 채 굳거나 펼 때 걸린다면 — 손가락이 딸깍 걸릴 때 3분 자가체크"
+   },
+   {
+    "href": "/cts/",
+    "title": "손목터널증후군(CTS)",
+    "desc": "밤에 손이 저려 깨거나 엄지·검지·중지가 저리다면 — 손목터널증후군 3분 확인"
+   }
+  ],
+  "more_href": "/directory/#arm",
+  "more_label": "팔꿈치·손목·손 자가체크 6종 전체 보기 →"
+ },
+ "faq": [
+  {
+   "q": "환불은 어떻게 되나요?",
+   "a": "그로블 자료형 상품 기준으로, 다운로드 전에는 환불 규정에 따라 환불할 수 있고, 파일을 열람하거나 다운로드한 뒤에는 환불이 제한될 수 있습니다. 파일 오류·접근 불가 등은 운영팀 확인 후 조치됩니다. 자세한 기준은 <a href=\"https://www.groble.im/help/faq\" target=\"_blank\" rel=\"noopener\">그로블 자주 묻는 질문</a>에서 확인하세요."
+  },
+  {
+   "q": "결제는 어떻게 하나요?",
+   "a": "그로블 결제 페이지에서 카드나 간편결제로 결제하며, 결제가 끝나면 PDF 파일로 바로 받습니다. 배송되는 실물 상품은 없습니다."
+  },
+  {
+   "q": "나에게 맞나요?",
+   "a": "양손 대칭 부종·1시간 넘는 아침 경직처럼 진료가 먼저인 신호가 없는 B형(엄지 뿌리·집기 부하형)·C형(손가락 마디·가동 저하형)을 위한 자료입니다. A형(진료 평가 먼저형)이거나 위의 진료가 먼저인 신호 6가지에 해당하면 이 안내서보다 진료가 먼저입니다."
+  },
+  {
+   "q": "진료를 대신하나요?",
+   "a": "아닙니다. 교육·참고 정보이며 의학적 진단·치료를 대신하지 않습니다. 급성 열감·발적·발열, 외상 후 변형·운동 불능, 밤에 자다 깰 통증·체중감소·덩이, 양손 대칭 부종·긴 아침 경직, 손가락 저림·힘 빠짐이 있으면 진료를 먼저 받으세요."
+  },
+  {
+   "q": "무료 글과 무엇이 다른가요?",
+   "a": "무료 웹은 원인과 안전 신호, 오늘 해 볼 엄지 물갈퀴 스트레칭 한 가지의 방향과 주의점까지만 다룹니다. 홈케어 안내서에는 엄지 뿌리 해부 확인, 감별표, 주차별 진행표, 단계별 루틴의 횟수·시간, 통증 기준, 진료 의뢰 기준, 출력용 경과 기록표, 참고 문헌이 들어 있습니다."
+  }
+ ],
+ "coupang_title": "함께 쓰면 좋은 도구 — 꼭 필요한 건 아닙니다",
+ "coupang_sub_html": "꼭 필요한 건 아닙니다. 활동 중 엄지를 받쳐 주는 보조와 손가락 온열·냉온 보조로만 참고하세요.",
+ "coupang_notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "coupang_notice_extra": "(구매 가격은 동일합니다.)"
+}
