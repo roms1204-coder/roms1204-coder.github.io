@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T12:15:08+09:00",
+  "updated_at": "2026-12-29T10:08:58+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 35,
+  "count": 36,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1240,6 +1240,56 @@
         }
       ],
       "updated_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-29-hand-oa",
+      "slug": "hand-oa",
+      "title_ko": "손 골관절염 (Hand OA · 손가락 마디·엄지 뿌리 CMC-1 자가 점검)",
+      "aliases": [
+        "손 골관절염",
+        "손골관절염",
+        "손 관절염",
+        "손가락 관절염",
+        "손가락 골관절염",
+        "손가락 마디 통증",
+        "손가락 마디 굵어짐",
+        "엄지 뿌리 통증",
+        "엄지뿌리 통증",
+        "엄지 뿌리 골관절염",
+        "엄지 관절염",
+        "엄지 CMC 관절염",
+        "CMC-1 관절염",
+        "무지 CMC 골관절염",
+        "Heberden 결절",
+        "Bouchard 결절",
+        "손가락 마디가 아플 때",
+        "병뚜껑 돌리기 어려움",
+        "집기 어려움",
+        "Hand Osteoarthritis",
+        "Hand OA",
+        "Thumb CMC Osteoarthritis",
+        "Rhizarthrosis"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/hand-oa/",
+      "groble_url": "https://www.groble.im/products/W9bwvT",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "엄지 스파이카 부목·보호대",
+          "url": "https://link.coupang.com/a/joABmzl0tE"
+        },
+        {
+          "name": "손가락 냉온 찜질팩",
+          "url": "https://link.coupang.com/a/jqekyhpV48"
+        }
+      ],
+      "updated_at": "2026-12-29"
     }
   ]
 }
