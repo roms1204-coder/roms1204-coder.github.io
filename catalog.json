@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T08:03:33+09:00",
+  "updated_at": "2026-12-30T10:03:29+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 37,
+  "count": 38,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1345,6 +1345,54 @@
         {
           "name": "가벼운 아령 1kg 2개",
           "url": "https://link.coupang.com/a/js5pRM8H6q"
+        }
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-hallux-valgus",
+      "slug": "hallux-valgus",
+      "title_ko": "무지외반증 (Hallux Valgus · 엄지발가락 바깥굽음·엄지뿌리 볼록 자가 점검)",
+      "aliases": [
+        "무지외반증",
+        "무지 외반증",
+        "엄지발가락 휨",
+        "엄지발가락 바깥굽음",
+        "엄지발가락 휘어짐",
+        "엄지발가락 통증",
+        "엄지뿌리 볼록",
+        "엄지뿌리 통증",
+        "엄지뿌리 안쪽 융기",
+        "발 안쪽 뼈 볼록",
+        "발가락 회전",
+        "발톱 안쪽",
+        "신발에 쓸려 아픔",
+        "하이힐 발 통증",
+        "좁은 신발 발 통증",
+        "발바닥 앞쪽 통증",
+        "발가락 벌리개",
+        "무지강직증",
+        "엄지뿌리 관절염",
+        "종자골염",
+        "발가락 사이 신경종",
+        "둘째 발가락 겹침",
+        "Hallux Valgus",
+        "Bunion",
+        "Hallux Valgus Self-Check"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/hallux-valgus/",
+      "groble_url": "https://www.groble.im/products/d3TisY",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 서포트 기능성 인솔",
+          "url": "https://link.coupang.com/a/jqABxs4Fz2"
         }
       ],
       "updated_at": "2026-12-30"
