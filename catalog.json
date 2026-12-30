@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T10:03:29+09:00",
+  "updated_at": "2026-12-30T20:56:20+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 38,
+  "count": 39,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1384,6 +1384,56 @@
       "status": "live",
       "web_url": "https://bodychecknote.com/hallux-valgus/",
       "groble_url": "https://www.groble.im/products/d3TisY",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "아치 서포트 기능성 인솔",
+          "url": "https://link.coupang.com/a/jqABxs4Fz2"
+        }
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-high-arch-dorsal-pain",
+      "slug": "high-arch-dorsal-pain",
+      "title_ko": "높은 발등·발등 압박통 (High Arch · Dorsal Foot Pain · 배측 골돌출·요족 자가 점검)",
+      "aliases": [
+        "높은 발등",
+        "발등 높음",
+        "요족",
+        "요족발",
+        "요족 발",
+        "발등 통증",
+        "발등 아픔",
+        "발등 뼈 볼록",
+        "발등 뼈 튀어나옴",
+        "발등 돌출",
+        "배측 골돌출",
+        "발등 압박통",
+        "신발 끈 발등 통증",
+        "운동화 끈 발등",
+        "발등 눌림",
+        "발등 신발 쓸림",
+        "부주상골",
+        "새끼발가락 벌리기",
+        "발바닥 바깥쪽 저림",
+        "피로골절",
+        "중족부 관절염",
+        "High Arch",
+        "Pes Cavus",
+        "Dorsal Boss",
+        "High Arch Foot Pain",
+        "Dorsal Foot Pain",
+        "High Arch Self-Check"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/high-arch-dorsal-pain/",
+      "groble_url": "https://www.groble.im/products/acEYpJ",
       "youtube_url": null,
       "tiktok_url": null,
       "insta_url": null,
