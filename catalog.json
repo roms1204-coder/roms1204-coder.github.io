@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T09:05:59+09:00",
+  "updated_at": "2026-12-31T09:57:58+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 39,
+  "count": 40,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1446,6 +1446,57 @@
         }
       ],
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-fibromyalgia",
+      "slug": "fibromyalgia",
+      "title_ko": "섬유근육통 (Fibromyalgia · 만성 전신 통증·피로 자가 점검)",
+      "aliases": [
+        "섬유근육통",
+        "섬유 근육통",
+        "섬유근육통 증상",
+        "섬유근육통 원인",
+        "섬유근육통 자가진단",
+        "섬유근육통 자가 점검",
+        "온몸이 아픔",
+        "온몸이 계속 아픔",
+        "온몸 통증",
+        "만성 전신 통증",
+        "전신 통증",
+        "전신이 아플 때",
+        "늘 피곤함",
+        "자도 개운하지 않음",
+        "잠을 자도 피곤",
+        "통증 경보",
+        "통증 경보가 예민해진 상태",
+        "중추성 민감화",
+        "섬유근육통 운동",
+        "섬유근육통 치료",
+        "섬유근육통 약",
+        "섬유근육통 12주",
+        "만성 통증 피로",
+        "Fibromyalgia",
+        "Fibromyalgia Syndrome",
+        "FMS",
+        "Chronic Widespread Pain",
+        "Fibromyalgia Self-Check"
+      ],
+      "part": "내장기·전신",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/fibromyalgia/",
+      "groble_url": "https://www.groble.im/products/RULgzG",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "두꺼운 요가매트 (10mm 이상 NBR)",
+          "url": "https://link.coupang.com/a/jyypuGTq1s"
+        }
+      ],
+      "updated_at": "2026-12-31"
     }
   ]
 }
