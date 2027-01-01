@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T10:00:13+09:00",
+  "updated_at": "2027-01-01T21:08:29+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1487,16 +1487,16 @@
       "groble_url": "https://www.groble.im/products/RULgzG",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhptpbOo0SZ/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/Dhpt7hamROH",
+      "tistory_url": "https://book-start.tistory.com/31",
       "coupang_links": [
         {
           "name": "두꺼운 요가매트 (10mm 이상 NBR)",
           "url": "https://link.coupang.com/a/jyypuGTq1s"
         }
       ],
-      "updated_at": "2026-12-31"
+      "updated_at": "2027-01-01"
     },
     {
       "id": "2027-01-01-cervicogenic-headache",
