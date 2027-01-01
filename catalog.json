@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T09:07:24+09:00",
+  "updated_at": "2027-01-01T10:00:13+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 40,
+  "count": 41,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1497,6 +1497,61 @@
         }
       ],
       "updated_at": "2026-12-31"
+    },
+    {
+      "id": "2027-01-01-cervicogenic-headache",
+      "slug": "cervicogenic-headache",
+      "title_ko": "경부성 두통 (Cervicogenic Headache · 목에서 오는 두통 자가 점검)",
+      "aliases": [
+        "경부성 두통",
+        "경부성두통",
+        "경부성 두통 증상",
+        "경부성 두통 원인",
+        "경부성 두통 자가진단",
+        "경부성 두통 자가 점검",
+        "목에서 오는 두통",
+        "경추성 두통",
+        "뒤통수 두통",
+        "한쪽 뒤통수 두통",
+        "뒷머리 두통",
+        "관자 두통",
+        "이마 두통",
+        "눈 뒤 두통",
+        "목을 움직이면 두통",
+        "고개 숙이면 두통",
+        "오래 앉으면 두통",
+        "거북목 두통",
+        "화면 두통",
+        "컴퓨터 두통",
+        "스마트폰 두통",
+        "목 뻣뻣 두통",
+        "편두통",
+        "긴장형 두통",
+        "후두신경통",
+        "두통 구분",
+        "두통 일지",
+        "두통이 자주",
+        "머리가 아픈 이유",
+        "Cervicogenic Headache",
+        "CGH",
+        "Cervicogenic Headache Self-Check"
+      ],
+      "part": "신경",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/cervicogenic-headache/",
+      "groble_url": "https://www.groble.im/products/4VSrBV",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "경추 베개 (목 지지 베개)",
+          "url": "https://link.coupang.com/a/jwa67PKvHE"
+        }
+      ],
+      "updated_at": "2027-01-01"
     }
   ]
 }

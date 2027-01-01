@@ -150,11 +150,14 @@
   <section class="card" id="exCard">
     <h2 class="section-h"><span class="num-badge" aria-hidden="true">4</span>{{ tool.one_move.h2 }}</h2>
     {% if tool.one_move.sub_html %}<p class="sub">{{ tool.one_move.sub_html|safe }}</p>{% endif %}
-    <div class="ex">
+    {% set mv_fig = tool.one_move.figure if (tool.one_move.figure and tool.one_move.figure.src) else none %}
+    <div class="ex{% if not mv_fig %} ex--text{% endif %}">
+      {% if mv_fig %}
       <figure class="figure">
-        <img src="{{ tool.one_move.figure.src }}" alt="{{ tool.one_move.figure.alt }}" width="{{ tool.one_move.figure.w }}" height="{{ tool.one_move.figure.h }}" loading="lazy" />
-        <figcaption>{{ tool.one_move.figure.caption_html|safe }}</figcaption>
+        <img src="{{ mv_fig.src }}" alt="{{ mv_fig.alt }}" width="{{ mv_fig.w }}" height="{{ mv_fig.h }}" loading="lazy" />
+        <figcaption>{{ mv_fig.caption_html|safe }}</figcaption>
       </figure>
+      {% endif %}
       <div>
         <ol class="steps">{% for s in tool.one_move.steps_html %}<li>{{ s|safe }}</li>{% endfor %}</ol>
         <p class="caution">{{ tool.one_move.caution_html|safe }}</p>

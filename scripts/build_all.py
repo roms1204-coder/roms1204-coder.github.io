@@ -113,9 +113,11 @@ def validate_tool(t: dict) -> None:
         fn = fig.split("/")[-1]
         if not (ASSETS / "tools" / slug / fn).exists():
             fail(f"{slug}: Why 도해 없음 assets/tools/{slug}/{fn}")
-    mv = t["one_move"]["figure"]["src"].split("/")[-1]
-    if not (ASSETS / "tools" / slug / mv).exists():
-        fail(f"{slug}: 1동작 도해 없음 assets/tools/{slug}/{mv}")
+    mv_fig = t["one_move"].get("figure") or {}
+    if mv_fig.get("src"):
+        mv = mv_fig["src"].split("/")[-1]
+        if not (ASSETS / "tools" / slug / mv).exists():
+            fail(f"{slug}: 1동작 도해 없음 assets/tools/{slug}/{mv}")
     # P0-1 목차 마스킹(운동명 금지) — 누수 검사와 별개로 데이터 단계에서 한 번 더
     banned = re.compile(r"글루트\s*브리지|클램셸|스텝\s*다운|데드\s*버그|버드\s*독|미니\s*스쿼트")
     for row in t["sales"].get("toc", []):

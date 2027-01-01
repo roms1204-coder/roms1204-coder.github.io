@@ -235,6 +235,7 @@ h1 em{font-style:normal;color:var(--terra)}
 
 /* ── 4번 맛보기(1동작) ── */
 .ex{display:grid;gap:14px}
+.ex.ex--text{grid-template-columns:1fr}
 .ex .figure{margin:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:8px}
 .ex .figure img{width:100%;height:auto;display:block;border-radius:9px}
 .ex .figure figcaption{font-size:13px;color:var(--ink-2);padding:7px 4px 2px;line-height:1.55}
