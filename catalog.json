@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T21:08:29+09:00",
+  "updated_at": "2027-01-02T09:19:57+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1542,16 +1542,16 @@
       "groble_url": "https://www.groble.im/products/4VSrBV",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhrBHdLAS7_/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhrCRmmmaH0",
+      "tistory_url": "https://book-start.tistory.com/32",
       "coupang_links": [
         {
           "name": "경추 베개 (목 지지 베개)",
           "url": "https://link.coupang.com/a/jwa67PKvHE"
         }
       ],
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02T09:19:57+09:00"
     }
   ]
 }
