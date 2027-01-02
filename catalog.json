@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T10:01:18+09:00",
+  "updated_at": "2027-01-02T21:54:47+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -1598,16 +1598,16 @@
       "groble_url": "https://www.groble.im/products/9tsZRh",
       "youtube_url": null,
       "tiktok_url": null,
-      "insta_url": null,
-      "threads_url": null,
-      "tistory_url": null,
+      "insta_url": "https://www.instagram.com/p/DhsXsrNI-fn/",
+      "threads_url": "https://www.threads.com/@body.check.note/post/DhsX96BGc6j",
+      "tistory_url": "https://book-start.tistory.com/33",
       "coupang_links": [
         {
           "name": "두꺼운 요가매트 (10mm 이상 NBR)",
           "url": "https://link.coupang.com/a/jyypuGTq1s"
         }
       ],
-      "updated_at": "2027-01-02"
+      "updated_at": "2027-01-02T21:55:00+09:00"
     }
   ]
 }
