@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T09:19:57+09:00",
+  "updated_at": "2027-01-02T10:01:18+09:00",
   "parts": [
     "관절·근육",
     "신경",
@@ -12,7 +12,7 @@
     "live",
     "rnd_pending"
   ],
-  "count": 41,
+  "count": 42,
   "items": [
     {
       "id": "2026-12-11-wrist-check",
@@ -1552,6 +1552,62 @@
         }
       ],
       "updated_at": "2027-01-02T09:19:57+09:00"
+    },
+    {
+      "id": "2027-01-02-adolescent-idiopathic-scoliosis",
+      "slug": "adolescent-idiopathic-scoliosis",
+      "title_ko": "청소년기 척추 옆굽음 (Adolescent Idiopathic Scoliosis · 성장기 척추측만증 자가 점검)",
+      "aliases": [
+        "청소년기 척추 옆굽음",
+        "청소년기 척추옆굽음",
+        "척추 옆굽음",
+        "척추옆굽음",
+        "척추측만증",
+        "청소년기 척추측만증",
+        "청소년기 특발성 척추측만증",
+        "특발성 척추측만증",
+        "척추측만증 자가진단",
+        "척추측만증 자가 점검",
+        "척추측만증 증상",
+        "척추측만증 원인",
+        "척추측만증 운동",
+        "척추측만증 보조기",
+        "척추측만증 검사",
+        "척추측만증 12주",
+        "등 한쪽이 볼록",
+        "등 한쪽 볼록",
+        "어깨 높이 다름",
+        "어깨 높이가 다르다",
+        "앞으로 숙이면 등 높이 차이",
+        "갈비뼈 혹",
+        "날개뼈가 튀어나옴",
+        "허리 주름 높이 차이",
+        "몸통 회전",
+        "척추가 휘어짐",
+        "성장기 척추",
+        "청소년 척추",
+        "척추 옆굽음 운동",
+        "Adolescent Idiopathic Scoliosis",
+        "AIS",
+        "Scoliosis",
+        "Scoliosis Self-Check"
+      ],
+      "part": "관절·근육",
+      "status": "live",
+      "web_url": "https://bodychecknote.com/adolescent-idiopathic-scoliosis/",
+      "groble_url": "https://www.groble.im/products/9tsZRh",
+      "youtube_url": null,
+      "tiktok_url": null,
+      "insta_url": null,
+      "threads_url": null,
+      "tistory_url": null,
+      "coupang_links": [
+        {
+          "name": "두꺼운 요가매트 (10mm 이상 NBR)",
+          "url": "https://link.coupang.com/a/jyypuGTq1s"
+        }
+      ],
+      "updated_at": "2027-01-02"
     }
   ]
 }
